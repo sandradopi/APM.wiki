@@ -10,6 +10,6 @@
 
 **Descripción breve del proyecto y funcionalidades básicas:**
 
-La aplicación ofrecerá a los usuarios una serie de eventos, así como conciertos y festivales, acordes a los gustos musicales y preferencias geográficas de estos. Los usuarios podrán apuntarse y asistir a estos eventos y una vez asistido al evento se podrá valorar con una puntuación e incluso añadiendo elementos multimedia sobre este. 
+La aplicación ofrecerá a los usuarios que se han dado de alta en la plataforma una serie de eventos musicales, que han sido creados por otros usuarios o recuperados a partir de Facebook, acordes a los gustos musicales y preferencias geográficas de estos. Los usuarios podrán apuntarse, visualizar donde tendrán lugar y asistir finalmente a estos eventos. Una vez finalizado, se podrá valorar con una puntuación e incluso añadiendo elementos multimedia sobre este. 
 
 Además nos ofrece una visión más general de los eventos a través de un mapa, donde podremos buscar los eventos de cualquier temática musical que van a tener lugar en una zona en concreto. A mayores, cada evento dispondrá de un muro donde los usuarios podrán dejar una serie de comentarios sobre este y, una vez apuntado a un evento, el usuario recibirá una serie de notificaciones sobre este (p.e: el día anterior al evento se le avisará al usuario que mañana deberá asistir a este).
