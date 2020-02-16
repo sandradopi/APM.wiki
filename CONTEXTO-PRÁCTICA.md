@@ -31,6 +31,7 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
  * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Jose.
 
 **Estudio del estado del arte:**
+
 **1. EventBrite:**
 * Recomienda eventos en tu zona
 * Permite buscar eventos por hora, lugar y tipo de evento
