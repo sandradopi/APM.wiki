@@ -13,3 +13,8 @@
 La aplicación ofrecerá a los usuarios que se han dado de alta en la plataforma una serie de eventos musicales, que han sido creados por otros usuarios o recuperados a partir de Facebook, acordes a los gustos musicales y preferencias geográficas de estos. Los usuarios podrán apuntarse, visualizar donde tendrán lugar y asistir finalmente a estos eventos. Una vez finalizado, se podrá valorar con una puntuación e incluso añadiendo elementos multimedia sobre este. 
 
 Además nos ofrece una visión más general de los eventos a través de un mapa, donde podremos buscar los eventos de cualquier temática musical que van a tener lugar en una zona en concreto. A mayores, cada evento dispondrá de un muro donde los usuarios apuntados podrán dejar una serie de comentarios sobre este y además este usuario recibirá una serie de notificaciones sobre los eventos en los que va a participar (p.e: el día anterior al evento se le avisará al usuario que mañana deberá asistir a este).
+
+**Target:**
+* Género: Esta aplicación va dirigida a cualquier género, ya que cualquier persona del género que sea va a querer asistir a eventos musicales.
+* Rango de edad: Está pensada para personas entre un rango de edad de 16 a 35 años. Está dirigida a gente joven, que suele ser el perfil de usuario en la mayoría de los casos que suele asistir a festivales de música, conciertos y fiestas.
+* Estatus socio-económico: En este caso el rango es muy amplio, ya que se ofrecerán desde conciertos gratis en algún bar, como festivales o conciertos de alto coste.
