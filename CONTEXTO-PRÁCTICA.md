@@ -43,4 +43,4 @@ En caso de ser organizador de eventos permite:
 * Validar los códigos de barras de las entradas
 * Ver estadísticas de asistencia y ventas
 
-⁨[[DOC/⁨eventbrite⁩/IMG_1500.PNG]]
+![](DOC/⁨eventbrite⁩/IMG_1500.PNG)
