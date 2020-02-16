@@ -22,10 +22,10 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
 **Distribución equitativa de funcionalidades:**
 * Funcionalidades comunes a todo grupo: Diseño de Interfaces
 * Funcionalidades que requieren sub-grupos:
-* * Conexión y Gestión de la BD: Josefina y Daniel
-* * Geolocalización: Estela y Daniel
+ * Conexión y Gestión de la BD: Josefina y Daniel
+ * Geolocalización: Estela y Daniel
 * Funcionalidades individuales:
-* * Login y operaciones CRUD de Perfiles: Sandra
-* * Operaciones CRUD de Eventos: Josefina
-* * Suscripciones a Eventos y Valoración de estos: Manuel
-* * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Manuel
+ * Login y operaciones CRUD de Perfiles: Sandra
+ * Operaciones CRUD de Eventos: Josefina
+ * Suscripciones a Eventos y Valoración de estos: Manuel
+ * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Manuel
