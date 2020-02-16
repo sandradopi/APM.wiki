@@ -49,13 +49,13 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1504.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1505.PNG)
 
-**2. TicketMaster: **
+**2. TicketMaster:**
 * Recomienda eventos en tu zona
 * Permite buscar eventos por tipo de evento
 * Gestionar la compra de entradas y almacenarlas
 * Notificaciones cuando salgan a la venta las entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
