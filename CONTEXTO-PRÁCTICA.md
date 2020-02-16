@@ -42,4 +42,5 @@ En caso de ser organizador de eventos permite:
 * Disponer de una lista de asistentes
 * Validar los códigos de barras de las entradas
 * Ver estadísticas de asistencia y ventas
-![](file:///Users/artur/Desktop/IMG_1500.PNG)
+
+⁨[[APM⁩/DOC/⁨eventbrite⁩/IMG_1500.PNG]]
