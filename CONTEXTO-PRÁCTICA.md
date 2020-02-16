@@ -20,11 +20,11 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
 * Estatus socio-económico: En este caso el rango es muy amplio, ya que se ofrecerán desde conciertos gratis en algún bar, como festivales o conciertos de alto coste.
 
 **Distribución equitativa de funcionalidades:**
-* Funcionalidades comunes a todo grupo: Diseño de Interfaces
-* Funcionalidades que requieren sub-grupos:
+1. Funcionalidades comunes a todo grupo: Diseño de Interfaces
+2. Funcionalidades que requieren sub-grupos:
  * Conexión y Gestión de la BD: Josefina y Daniel
  * Geolocalización: Estela y Daniel
-* Funcionalidades individuales:
+3. Funcionalidades individuales:
  * Login y operaciones CRUD de Perfiles: Sandra
  * Operaciones CRUD de Eventos: Josefina
  * Suscripciones a Eventos y Valoración de estos: Manuel
