@@ -34,7 +34,7 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
 
 **1. EventBrite:**
 * Recomienda eventos en tu zona
-* Permite buscar eventos por hora, lugar y tipo de evento
+* Permite buscar eventos por hora, lugar y categoría
 * Ver a que eventos asisten tus amigos
 * Gestionar la compra de entradas y almacenarlas
 * Compartir eventos
