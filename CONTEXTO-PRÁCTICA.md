@@ -31,12 +31,13 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
  * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Jose.
 
 **Estudio del estado del arte:**
-1. EventBrite: 
+**1. EventBrite: **
 * Recomienda eventos en tu zona
-* Permite buscar eventos
+* Permite buscar eventos por hora, lugar y tipo de evento
 * Ver a que eventos asisten tus amigos
 * Gestionar la compra de entradas y almacenarlas
 * Compartir eventos
+* Seguir a locales
 
 En caso de ser organizador de eventos permite:
 * Disponer de una lista de asistentes
@@ -47,3 +48,14 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1500.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1504.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1505.PNG)
+
+**2. TicketMaster: **
+* Recomienda eventos en tu zona
+* Permite buscar eventos por tipo de evento
+* Gestionar la compra de entradas y almacenarlas
+* Notificaciones cuando salgan a la venta las entradas
+
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
