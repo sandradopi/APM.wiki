@@ -52,9 +52,9 @@ En caso de ser organizador de eventos permite:
 
 **2. TicketMaster:**
 * Recomienda eventos en tu zona
-* Permite buscar eventos por tipo de evento
-* Gestionar la compra de entradas y almacenarlas
-* Notificaciones cuando salgan a la venta las entradas
+* Permite buscar eventos por categoría, artista y lugar
+* Gestionar la compra de entradas y almacenarlas, es su principal funcionalidad
+* Activación de notificaciones con cuenta atrás para la salida a la venta de entradas
 
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
