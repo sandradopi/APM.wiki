@@ -42,4 +42,8 @@ En caso de ser organizador de eventos permite:
 * Disponer de una lista de asistentes
 * Validar los códigos de barras de las entradas
 * Ver estadísticas de asistencia y ventas
+
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1500.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1501.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1504.PNG)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1505.PNG)
