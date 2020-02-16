@@ -29,3 +29,16 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
  * Operaciones CRUD de Eventos: Josefina.
  * Suscripciones a Eventos y Valoración de estos: Manuel.
  * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Jose.
+
+**Estudio del estado del arte:**
+1. EventBrite: 
+* Recomienda eventos en tu zona
+* Permite buscar eventos
+* Ver a que eventos asisten tus amigos
+* Gestionar la compra de entradas y almacenarlas
+* Compartir eventos
+
+En caso de ser organizador de eventos permite:
+* Disponer de una lista de asistentes
+* Validar los códigos de barras de las entradas
+* Ver estadísticas de asistencia y ventas
