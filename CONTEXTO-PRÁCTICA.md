@@ -18,3 +18,14 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
 * Género: Esta aplicación va dirigida a cualquier género, ya que cualquier persona del género que sea va a querer asistir a eventos musicales.
 * Rango de edad: Está pensada para personas entre un rango de edad de 16 a 35 años. Está dirigida a gente joven, que suele ser el perfil de usuario en la mayoría de los casos que suele asistir a festivales de música, conciertos y fiestas.
 * Estatus socio-económico: En este caso el rango es muy amplio, ya que se ofrecerán desde conciertos gratis en algún bar, como festivales o conciertos de alto coste.
+
+**Distribución equitativa de funcionalidades:**
+* Funcionalidades comunes a todo grupo: Diseño de Interfaces
+* Funcionalidades que requieren sub-grupos:
+* * Conexión y Gestión de la BD: Josefina y Daniel
+* * Geolocalización: Estela y Daniel
+* Funcionalidades individuales:
+* * Login y operaciones CRUD de Perfiles: Sandra
+* * Operaciones CRUD de Eventos: Josefina
+* * Suscripciones a Eventos y Valoración de estos: Manuel
+* * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Manuel
