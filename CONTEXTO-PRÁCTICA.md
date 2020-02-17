@@ -62,5 +62,4 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
 
 **Arquitectura:**
-
-![](DOC/Arquitectura.png)
+![](https://github.com/sandradopi/APM/blob/master/DOC/Arquitectura.png)
