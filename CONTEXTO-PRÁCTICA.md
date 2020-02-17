@@ -30,6 +30,8 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
  * Suscripciones a Eventos y Valoración de estos: Manuel.
  * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Jose.
 
+**Arquitectura:**
+![](https://github.com/sandradopi/APM/blob/master/DOC/Arquitectura.png)
 **Estudio del estado del arte:**
 
 **1. EventBrite:**
@@ -60,6 +62,3 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
-
-**Arquitectura:**
-![](https://github.com/sandradopi/APM/blob/master/DOC/Arquitectura.png)
