@@ -116,3 +116,7 @@ En caso de ser organizador de eventos permite:
 * Búsqueda de eventos a los que asisten tus amigos
 * Compra de tickets inmediata
 
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city2.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city3.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg)
