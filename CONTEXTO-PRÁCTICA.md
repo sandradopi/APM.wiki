@@ -73,4 +73,22 @@ En caso de ser organizador de eventos permite:
 * Chat privado con tus amigos
 * Gestiona la venta de entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/WhatsApp Image 2020-02-19 at 10.32.208.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image1.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image2.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image3.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image4.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image5.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image6.jpeg)
+
+**4. Stubhub: entradas de eventos:**
+* Recomienda eventos según tus gustos (artistas favoritos y localización)
+* Subscripciones a eventos y artistas (Me gusta)
+* Permite compartir eventos en Facebook
+* Compra y venta de entradas
+
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image1.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image2.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image3.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image4.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image5.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image6.jpeg)
