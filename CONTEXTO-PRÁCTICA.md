@@ -62,3 +62,15 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
+
+**3. Wegow Conciertos:**
+* Recomienda eventos según tus gustos (género, artistas y localización)
+* Permite conexión con spotify para mejorar sistema de recomendación
+* Subscripciones a eventos (Voy a ir / Me interesa / No me interesa)
+* Seguir a artistas
+* Añadir amigos a tu red y ver que eventos les interesan
+* Chat público de personas que van a asistir a un concierto
+* Chat privado con tus amigos
+* Gestiona la venta de entradas
+
+![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/WhatsApp Image 2020-02-19 at 10.32.208.jpeg)
