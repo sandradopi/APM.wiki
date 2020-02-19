@@ -92,3 +92,20 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image4.jpeg)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image5.jpeg)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image6.jpeg)
+
+**5. EventSeeker:**
+* Recibir notificaciones de eventos de tus artistas favoritos
+* Recomendaciones de artistas y eventos
+* Ver vídeos y calendarios completos de grupos
+* Comprar los tickets de forma inmediata
+* Descubrir eventos por todo el mundo
+* Creación de un calendario personalizado en base a gustos y localización
+
+**6. All Events in City:**
+* Avisos por correo de eventos en tu ciudad
+* Chat con asistentes a los mismos eventos
+* Creación de un calendario personalizado
+* Proporciona un listado de los eventos más populares en todo el mundo o en tu ciudad
+* Búsqueda de eventos a los que asisten tus amigos
+* Compra de tickets inmediata
+
