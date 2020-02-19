@@ -101,6 +101,13 @@ En caso de ser organizador de eventos permite:
 * Descubrir eventos por todo el mundo
 * Creación de un calendario personalizado en base a gustos y localización
 
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker1.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker2.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker3.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker4.jpeg)
+![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker5.jpeg)
+
+
 **6. All Events in City:**
 * Avisos por correo de eventos en tu ciudad
 * Chat con asistentes a los mismos eventos
