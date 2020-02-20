@@ -220,9 +220,9 @@ datos recogidos de Spotify.
 * Sugerir artistas, eventos o localizaciones no disponibles en la aplicación ("feedback" de los usuarios).
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-main.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-list.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-main.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-list.jpg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-upconming.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-menu.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-upconming.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-menu.jpg" width="300px"/>
 </p>
