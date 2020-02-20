@@ -245,3 +245,46 @@ datos recogidos de Spotify.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-upcoming.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-menu.jpg" width="300px"/>
 </p>
+
+**11. Xceed:**
+* Escoger ciudad en la que buscar eventos
+* Ver clubs y discotecas de la ciudad elegida.
+* Ver fiestas, eventos y festivales programados en cada ciudad o club, filtrado por gustos musicales, de ambiente, proximidad y amigos asistenetes.
+* Consultar precios de entradas y mesas VIP con botellas.
+* Posibilidad de compra de entrada anticipada, mesa VIP con botella o apuntarte en la lista gratis de invitados.
+* Guardar eventos en favoritos para poder acceder a ellos en cualquier momento.
+* Búsqueda de eventos a través de mapa.
+* Búsqueda de eventos por nombre.
+* Sistema de notificaciones.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/popular.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/mapa.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/genero.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/busqueda.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/favorito.png" width="300px"/>
+</p>
+
+**12. Orquestas de Galicia:**
+* Calendario con todos los eventos de orquestas y grupos en Galicia.
+* Listado de orquestas, grupos, trios y duos en Galicia.
+* Búsqueda de eventos a través de mapa.
+* Posibilidad de ver vídeos sobre eventos anteriores
+* Información sobre altas y bajas de artistas de las diferentes orquestas.
+* Información sobre el ranking de las orquestas siguiendo un sistema de puntos
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/principal1.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/principal2.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/calendario.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/mapa.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/lista.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/fichajes.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/ranking.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/videos.png" width="300px"/>
+</p>
