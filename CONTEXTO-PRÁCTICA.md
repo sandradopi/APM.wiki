@@ -61,10 +61,13 @@ En caso de ser organizador de eventos permite:
 * Gestionar la compra de entradas y almacenarlas es su principal funcionalidad
 * Activación de notificaciones con cuenta atrás para la salida a la venta de entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG)
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG" width="300px"/>
+</p>
 
 **3. Wegow Conciertos:**
 * Recomienda eventos según tus gustos (género, artistas y localización)
@@ -76,12 +79,16 @@ En caso de ser organizador de eventos permite:
 * Chat privado con tus amigos
 * Gestiona la venta de entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image1.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image2.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image3.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image4.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image5.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image6.jpeg)
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image2.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image4.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image5.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image6.jpeg" width="300px"/>
+</p>
 
 **4. Stubhub: entradas de eventos:**
 * Recomienda eventos según tus gustos (artistas favoritos y localización)
@@ -89,12 +96,16 @@ En caso de ser organizador de eventos permite:
 * Permite compartir eventos en Facebook
 * Compra y venta de entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image1.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image2.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image3.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image4.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image5.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image6.jpeg)
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image2.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image4.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image5.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image6.jpeg" width="300px"/>
+</p>
 
 **5. EventSeeker:**
 * Recibir notificaciones de eventos de tus artistas favoritos
@@ -104,12 +115,15 @@ En caso de ser organizador de eventos permite:
 * Descubrir eventos por todo el mundo
 * Creación de un calendario personalizado en base a gustos y localización
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker1.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker2.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker3.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker4.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker5.jpeg)
-
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker2.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker4.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker5.jpeg" width="300px"/>
+</p>
 
 **6. All Events in City:**
 * Avisos por correo de eventos en tu ciudad
@@ -119,11 +133,13 @@ En caso de ser organizador de eventos permite:
 * Búsqueda de eventos a los que asisten tus amigos
 * Compra de tickets inmediata
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city2.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city3.jpeg)
-![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg)
-
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city2.jpeg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg" width="300px"/>
+</p>
 
 **7. Bandsintown:**
 * Establecer la ubicación, con la posibilidad de utilizar la ubicación actual (ubicación dinámica, en función de dónde esté el usuario).
