@@ -58,7 +58,7 @@ En caso de ser organizador de eventos permite:
 * Gestionar la compra de entradas y almacenarlas es su principal funcionalidad
 * Activación de notificaciones con cuenta atrás para la salida a la venta de entradas
 
-![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG | width=100)
+![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG)
@@ -120,3 +120,15 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city2.jpeg)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city3.jpeg)
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg)
+
+
+**6. Bandsintown:**
+* Avisos por correo de eventos en tu ciudad
+* Chat con asistentes a los mismos eventos
+* Creación de un calendario personalizado
+* Proporciona un listado de los eventos más populares en todo el mundo o en tu ciudad
+* Búsqueda de eventos a los que asisten tus amigos
+* Compra de tickets inmediata
+
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" width="200px"/>
+
