@@ -122,7 +122,7 @@ En caso de ser organizador de eventos permite:
 ![](https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg)
 
 
-**6. Bandsintown:**
+**7. Bandsintown:**
 * Establecer la ubicación, con la posibilidad de utilizar la ubicación actual (ubicación dinámica, en función de dónde esté el usuario).
 * Buscar eventos cercanos a la ubicación establecida.
 * Escuchar parte de una canción representativa de un artista.
@@ -173,3 +173,10 @@ En caso de ser organizador de eventos permite:
 * Posibilidad de compartir un evento a través de otras aplicaciones, entre las que se incluyen aplicaciones de mensajería y redes sociales.
 * Visualizar los eventos de un artista.
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Artists.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Concerts.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Locations.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Locations_menu.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Plans.png" width="300px"/>
+</p>
