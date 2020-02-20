@@ -130,5 +130,8 @@ En caso de ser organizador de eventos permite:
 * Búsqueda de eventos a los que asisten tus amigos
 * Compra de tickets inmediata
 
-<img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" align="center" width="300px"/>
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" width="300px"/>
+</p>
+
 
