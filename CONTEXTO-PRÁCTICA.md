@@ -192,6 +192,8 @@ datos recogidos de Spotify.
 * Planificación de avisos a eventos a través de Google Calendar.
 * Guardar/marcar eventos como favoritos.
 * Recomendación de eventos en función de eventos favoritos.
+* Personalización de perfil e interacción con otros perfiles.
+* Indicar asistencia a eventos, con posibilidad de especificar si ésta es individual o en grupo.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-intro.jpg" width="300px"/>
@@ -202,4 +204,25 @@ datos recogidos de Spotify.
   <br>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-search.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-event.jpg" width="300px"/>
+</p>
+
+
+**10. Streo**
+* Búsqueda de conciertos por zona/ubicación.
+* Búsqueda de eventos por artista.
+* Opciones de filtrado de eventos (por región, ciudad, género musical, etc).
+* Búsqueda de eventos según sean en directo, futuros o pasados.
+* Posibilidad de subir contenido multimedia a la aplicación.
+* Visualización de contenido multimedia relativo a eventos pasados.
+* Perfil y funciones sociales: posibilidad de configurar "playlists" de eventos favoritos y compartilas con otros perfiles.
+* Seguir perfiles de artistas, eventos u organizadores.
+* Suscripción a eventos y obtención de notificaciones relativas a los mismos.
+* Sugerir artistas, eventos o localizaciones no disponibles en la aplicación ("feedback" de los usuarios).
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-main.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-list.jpg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-upconming.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/streo-menu.jpg" width="300px"/>
 </p>
