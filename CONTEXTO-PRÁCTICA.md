@@ -147,8 +147,13 @@ En caso de ser organizador de eventos permite:
 * Vincular aplicación con otras cuentas de otras aplicaciones o con la biblioteca del teléfono, de forma que se encuentren artistas a los que poder tener en cuenta. 
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda.png" width="300px"/><br>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda_Lugar.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Artistas.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Conciertos_Lugar.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Menu_Configuracion.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Publicaciones.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Ubicacion.png" width="300px"/>
 </p>
 
 **8. Songkick**
