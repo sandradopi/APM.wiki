@@ -180,3 +180,26 @@ En caso de ser organizador de eventos permite:
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Locations_menu.png" width="300px"/><br>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Plans.png" width="300px"/>
 </p>
+
+**9. DICE: Entradas a conciertos**
+* Recomendación de eventos musicales en función de una ubicación seleccionada.
+* Búsqueda de eventos por palabras clave.
+* Recomendación de eventos musicales según preferencias de género o artista basándose en 
+datos recogidos de Spotify.
+* Reserva y/o compra de entradas a eventos musicales a través de la aplicación.
+* Devolución de entradas y reintegros a través de la aplicación.
+* Listas de espera a eventos, actualizadas en tiempo real en función de las asistencias/reintegros percibidos.
+* Planificación de avisos a eventos a través de Google Calendar.
+* Guardar/marcar eventos como favoritos.
+* Recomendación de eventos en función de eventos favoritos.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-intro.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-main.jpg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-location.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-spotify.jpg" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-search.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-event.jpg" width="300px"/>
+</p>
