@@ -147,7 +147,8 @@ En caso de ser organizador de eventos permite:
 * Vincular aplicación con otras cuentas de otras aplicaciones o con la biblioteca del teléfono, de forma que se encuentren artistas a los que poder tener en cuenta. 
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda.png" width="300px"/>
 </p>
 
 **8. Songkick**
