@@ -174,9 +174,9 @@ En caso de ser organizador de eventos permite:
 * Visualizar los eventos de un artista.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Artists.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Concerts.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Locations.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Locations_menu.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Songkick_Plans.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Artists.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Concerts.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Locations.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Locations_menu.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Plans.png" width="300px"/>
 </p>
