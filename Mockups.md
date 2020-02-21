@@ -1,0 +1,1 @@
+En esta página se incluyen los distintos _mockups_ de la aplicación.
