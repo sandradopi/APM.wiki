@@ -30,5 +30,5 @@ Además nos ofrece una visión más general de los eventos a través de un mapa,
  * Suscripciones a Eventos y Valoración de estos: Manuel.
  * Creación del muro de comentarios, Notificaciones de los eventos y Extracción de eventos de Facebook: Jose.
 
-**Arquitectura:**
+## Arquitectura
 ![](https://github.com/sandradopi/APM/blob/master/DOC/Arquitectura.png)
