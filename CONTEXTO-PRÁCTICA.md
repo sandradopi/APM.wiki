@@ -1,3 +1,5 @@
+## Información del proyecto
+
 **Nombre del Equipo:** FindMyRhythm
 
 **Miembros, roles y funcionalidades:**
