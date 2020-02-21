@@ -1,5 +1,3 @@
-# Estado del arte
-
 **1. EventBrite:**
 * Recomienda eventos en tu zona
 * Permite buscar eventos por hora, lugar y categoría
