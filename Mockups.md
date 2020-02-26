@@ -21,3 +21,18 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/8.png" width="300px"/>
 </p>
 
+* La información de los perfiles puede ser consultada y modificada a través de una vista de ajustes:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/9.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/10.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/12.png" width="300px"/>
+</p>
+
+* Los usuarios pueden acceder a los perfiles de los organizadores para consultar información relativa a los mismos, como las valoraciones de otros usuarios o la dirección de su local:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/13.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/14.png" width="300px"/>
+</p>
