@@ -60,3 +60,31 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/21.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/22.png" width="300px"/>
 </p>
+
+* Los usuarios podrán buscar eventos tanto por nombre como por localización, así como aplicar distintos filtros de búsqueda:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/21.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/22.png" width="300px"/>
+</p>
+
+* A través del menú principal se puede acceder a todas las funcionalidades antes comentadas: perfiles, ajustes, buscador de eventos, etc.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/30.png" width="300px"/>
+</p>
+
+* Los perfiles organizadores podrán crear eventos, a través de la vista de creación de eventos, indicando información relativa a los mismos (nombre, fecha, dirección, aforo, precio de las entradas...).
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/25.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/26.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/27.png" width="300px"/>
+</p>
+
+* Finalmente, los usuarios podrán recibir notificaciones de eventos en los que están interesados, así como sugerencias de eventos que les podrían gustar, personalizados en función de la información de su perfil:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/28.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/29.png" width="300px"/>
+</p>
