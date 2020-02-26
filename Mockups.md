@@ -36,3 +36,27 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/13.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/14.png" width="300px"/>
 </p>
+
+* Dentro de la vista del perfil de usuario, estos pueden acceder a los eventos próximos a los que tiene pensado asistir un usuario, así como también ver los eventos pasados a los que ha asistido:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/15.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/16.png" width="300px"/>
+</p>
+
+* Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista mostrará una descripción del evento, así como su ubicación en un mapa. Si el evento requiere de un pago previo (adquisición de una entrada, típicamente) o cuenta con un aforo limitado, esta información también se mostrará al usuario. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/17.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/20.png" width="300px"/>
+  <br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/18.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/19.png" width="300px"/>
+</p>
+
+* Para el caso antes mencionado de eventos que requieran de la compra de una entrada, la aplicación permitirá realizar dicha compra. En la vista de compra de entradas el usuario podrá seleccionar tanto la cantidad, como la zona del recinto para la que quiere las entradas:
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/21.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/22.png" width="300px"/>
+</p>
