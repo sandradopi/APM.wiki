@@ -28,7 +28,7 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/9.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/10.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/12.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/33.png" width="300px"/>
 </p>
 
 * Los usuarios pueden acceder a los perfiles de los organizadores para consultar información relativa a los mismos, como las valoraciones de otros usuarios o la dirección de su local:
