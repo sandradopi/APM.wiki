@@ -53,7 +53,7 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/19.png" width="300px"/>
 </p>
 
-* Para el caso antes mencionado de eventos que requieran de la compra de una entrada, la aplicación permitirá realizar dicha compra. En la vista de compra de entradas el usuario podrá seleccionar tanto la cantidad, como la zona del recinto para la que quiere las entradas:
+* Para el caso antes mencionado de eventos que requieran de la compra de una entrada, es decir, eventos a los que aún no nos hemos apuntado y aún no han tenido lugar, la aplicación permitirá realizar dicha compra. En la vista de compra de entradas el usuario podrá seleccionar tanto la cantidad, como la zona del recinto para la que quiere las entradas:
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/21.png" width="300px"/>
