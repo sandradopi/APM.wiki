@@ -36,7 +36,7 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/14.png" width="300px"/>
 </p>
 
-* Dentro de la vista del perfil de usuario, estos pueden acceder a los eventos próximos a los que tiene pensado asistir un usuario, así como también ver los eventos pasados a los que ha asistido:
+* Dentro de la vista del perfil de usuario, estos pueden acceder a los eventos próximos a los que tiene pensado asistir un usuario, así como también ver los eventos pasados a los que ha asistido, donde se puede diferenciar entre los eventos ya valorados y los pendientes de valorar:
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/15.png" width="300px"/>
