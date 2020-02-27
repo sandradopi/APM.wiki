@@ -26,8 +26,6 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/9.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/10.png" width="300px"/>
-  <br>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/33.png" width="300px"/>
 </p>
 
