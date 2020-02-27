@@ -43,7 +43,7 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/16.png" width="300px"/>
 </p>
 
-* Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista mostrará una descripción del evento, así como su ubicación en un mapa. Si el evento requiere de un pago previo (adquisición de una entrada, típicamente) o cuenta con un aforo limitado, esta información también se mostrará al usuario. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración:
+* Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista en el caso de un evento al que estamos apuntados mostrará una descripción del evento, así como su ubicación en un mapa y una cuenta atrás. Desde el punto de vista de un organizador de un evento se muestra el precio de adquisición de una entrada y el aforo limitado a este que pueden editar en cualquier comento. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración incluyendo tanto un comentario como añadir elementos multimedia:
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/17.png" width="300px"/>
