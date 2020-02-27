@@ -19,7 +19,7 @@ En esta página se incluyen los distintos _mockups_ de la aplicación.
   <br>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/6.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/7.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/8.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/mockups/32.png" width="300px"/>
 </p>
 
 * La información de los perfiles puede ser consultada y modificada a través de una vista de ajustes:
