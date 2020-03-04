@@ -29,7 +29,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesOrg.jpeg" width="300px"/>
 </p>
 
-* En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados.
+* En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados (indicando para estos últimos si ya han sido valorados o no)
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Proximos.jpeg" width="300px"/>
