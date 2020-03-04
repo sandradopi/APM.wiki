@@ -15,8 +15,8 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations2.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/genres.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/userLog.png" width="300px"/>
 </p>
@@ -24,7 +24,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * Si accede como organización, se le preguntará por información adicional sobre ésta, que será enseñada a los usuarios cuando se les notifique de sus eventos creados.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
 </p>
 
 
