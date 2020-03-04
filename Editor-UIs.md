@@ -28,3 +28,10 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesOrg.jpeg" width="300px"/>
 </p>
+
+* En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Proximos.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Pasados.jpeg" width="300px"/>
+</p>
