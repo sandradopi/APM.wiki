@@ -6,6 +6,28 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/LoginFacebook.png" width="300px"/>
 </p>
 
+* Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentrod de la aplicación.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.png" width="300px"/>
+</p>
+
+* Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations2.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/genres.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/userLog.png" width="300px"/>
+</p>
+
+* Si accede como organización, se le preguntará por información adicional sobre ésta, que será enseñada a los usuarios cuando se les notifique de sus eventos creados.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.png" width="300px"/>
+</p>
+
+
 * Los usuarios pueden acceder a los perfiles de los organizadores para consultar información relativa a los mismos como puede ser la media de valoraciones de los eventos realizados, una breve descripción, su dirección, los próximos eventos organizados, los eventos organizados por ese usuario que ya han tenido lugar, y finalmente las valoraciones de los usuarios.
 
 <p align="center">
