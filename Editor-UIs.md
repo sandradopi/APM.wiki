@@ -9,7 +9,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentrod de la aplicación.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.PNG" width="300px"/>
 </p>
 
 * Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
