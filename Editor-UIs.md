@@ -36,6 +36,15 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 </p>
 
+* Desde el perfil de un organizador se podrá crear un nuevo evento. Para ello debe cubrir información sobre el mismo (lugar, precio, fecha, nombre...).
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento1.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento2.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento3.jpg" width="300px"/>
+
+</p>
+
 * Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
 
 <p align="center">
@@ -56,4 +65,10 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Proximo.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Pasados.jpg" width="300px"/>
+</p>
+
+* Los usuarios también podrán acceder a un listado de eventos recomendados para ellos
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.png" width="300px"/>
 </p>
