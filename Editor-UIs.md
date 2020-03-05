@@ -70,5 +70,5 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * Los usuarios también podrán acceder a un listado de eventos recomendados para ellos
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
