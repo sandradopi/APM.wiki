@@ -31,8 +31,8 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * Los usuarios pueden acceder a los perfiles de los organizadores para consultar información relativa a los mismos como puede ser la media de valoraciones de los eventos realizados, una breve descripción, su dirección, los próximos eventos organizados, los eventos organizados por ese usuario que ya han tenido lugar, y finalmente las valoraciones de los usuarios.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilOrg.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrg.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilOrg.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrg.jpg" width="300px"/>
 
 </p>
 
