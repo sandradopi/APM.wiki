@@ -6,7 +6,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/LoginFacebook.png" width="300px"/>
 </p>
 
-* Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentrod de la aplicación.
+* Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentro de la aplicación.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.PNG" width="300px"/>
