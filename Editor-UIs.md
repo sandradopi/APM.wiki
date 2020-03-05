@@ -44,7 +44,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/busqueda.png" width="300px"/>
 </p>
 
-* Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese neccesario.
+* Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
