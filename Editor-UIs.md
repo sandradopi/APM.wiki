@@ -73,6 +73,8 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
 
+* Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista en el caso de un evento al que estamos apuntados mostrará una descripción del evento, así como su ubicación en un mapa y una cuenta atrás. Desde el punto de vista de un organizador de un evento se muestra el precio de adquisición de una entrada y el aforo limitado a este que pueden editar en cualquier comento. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración incluyendo tanto un comentario como añadir elementos multimedia:
+
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento-organizador.png" width="300px"/>
