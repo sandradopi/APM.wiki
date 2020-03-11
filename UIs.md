@@ -1,5 +1,4 @@
 En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio: 
-* El usuario podrá autenticarse a través de Google y Facebook dependiendo del botón que utilice.
 **Login.java:** Es la actividad que va a permitir al usuario loguearse en el sistema a través de Google o Facebook. Esta actividad te redirige a un pop-up de Google para rellenar tus datos en caso de elegir esa opción, o a la página de Facebook, donde una vez logueado el usuario con sus credenciales, este vuelve a la aplicación. Si es la primera vez que el usuario accede a nuestra aplicación, este será enviado a la actividad **Profile.java**. 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/Login1.png" width="300px"/>
