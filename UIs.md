@@ -53,9 +53,12 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilOrg.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrg.jpg" width="300px"/>
-
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag1.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag2.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag3.jpg" width="300px"/>
+</p>
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrgFrag.jpg" width="300px"/>
 </p>
 
 ---
