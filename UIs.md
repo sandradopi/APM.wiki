@@ -35,6 +35,7 @@ Una vez que el usuario se autentique, se le enseñara una pantalla en la que pod
 ---
 ## Descripción de la funcionalidad
 Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
+
 ## Componentes y Transiciones
 * **Location.java:** Se accederá a esta actividad una vez se haya escogido la opción de crear un perfil de tipo usuario. En esta pantalla, el usario escogerá las localidades en las que está interesado. Está compuesta por un AutoComplete buscador, dándole la opción de guardar la localidad de su ubicación actual. En caso de que el usuario pulse la ubicación actual, será preguntado por los permisos para activar GPS y acceder a los datos. A medida que vaya escogiendo localidades, estas iran apareciendo en pantalla, dándole al usuario la opción de pulsarlas para eliminarlas. Finalmente, tendrá un botón para pasar a la siguiente actividad de la creación de perfil que es Genres pasando la información de las localidades para posteriormente guardar toda la información en la base de datos.
 **1. OnCreate():** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
@@ -48,6 +49,7 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 ---
 ## Descripción de la funcionalidad
+
 ## Componentes y Transiciones
 * **Genres.java:** Se accede a esta actividad al pulsar el botón "next" de Locations. Genres es una actividad que esta formada por una serie de CardViews represenantdo los diferentes géneros musicales a los que el usuario se puede subscribir. Estos géneros serán marcados con un borde amarillo cuando sean seleccionados y no tendrán este borde cuando estén sin seleccionar. Cuando se pulse el botón "next" pasará a la actividad UserLog. A esta actividad se le pasarán una lista tanto de los géneros como de las localidades subscritas que provienen de la actividad Locations. Para mantener el control sobre los géneros seleccionados se utilizará un ArrayList<String>() al que se le irán añadiendo o eliminando géneros asi el usuario vaya seleccionando o deseleccionando géneros.
 
