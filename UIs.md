@@ -23,9 +23,7 @@ En esta tarea se va a realizar la autenticación del usuario a través de Google
 Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentro de la aplicación.
 
 ## Componentes y Transiciones
-* **Profile.java:** Se accederá a esta actividad cuando se haga el login de usuario por primera vez para crear un perfil tanto de organización como de usuario. Esta actividad contiene dos botones, uno para crear perfil de organizador y otro para crear el perfil de usuario.
-
-Si el usuario pulsa el botón de organización, se creará un Intent para pasar a la actividad OrganizationLog para crear posteriormente un perfil de organización. En el caso de que pulse el botón de usuario, se pasará a una serie de actividades para la creación del perfil de usuario. En primera instancia, el intent creado pasará a la actividad Location.class. 
+* **Profile.java:** Se accederá a esta actividad cuando se haga el login de usuario por primera vez para crear un perfil tanto de organización como de usuario. Esta actividad contiene dos botones, uno para crear perfil de organizador y otro para crear el perfil de usuario. Si el usuario pulsa el botón de organización, se creará un Intent para pasar a la actividad OrganizationLog para crear posteriormente un perfil de organización. En el caso de que pulse el botón de usuario, se pasará a una serie de actividades para la creación del perfil de usuario. En primera instancia, el intent creado pasará a la actividad Location.class. 
 
 1.- **OnCreate:** En este método se asigna una variable para los dos botones de la pantalla y se les añaden listeners para cuando el usuario pulse en ellos. 
 
