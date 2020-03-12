@@ -227,8 +227,8 @@ Haciendo "click" sobre un evento se accede a la vista de información del evento
 ## Componentes y transiciones
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/DOC/Transiciones/EventProfileTransitions.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/DOC/UIs/perfil-evento.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/DOC/UIs/perfil-evento-organizador.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/DOC/UIs/perfil-evento-finalizado.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/EventProfileTransitions.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento-organizador.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento-finalizado.png" width="300px"/>
 </p>
