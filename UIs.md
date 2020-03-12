@@ -133,7 +133,7 @@ En esta actividad se podrá observar el perfil de un usuario organizador de even
 </p>
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosconFragmento.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
 </p>
 
 
