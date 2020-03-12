@@ -2,12 +2,14 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 * **Login.java:** Es la actividad que va a permitir al usuario loguearse en el sistema a través de Google o Facebook. Esta actividad te redirige a un pop-up de Google para rellenar tus datos en caso de elegir esa opción, o a la página de Facebook, donde una vez logueado, este vuelve a la aplicación. Si es la primera vez que el usuario accede a nuestra aplicación, este será enviado a la actividad **Profile.java**. 
 
-**OnCreate:** Comenzamos estableciendo el diseño xml para esta actividad, establecemos la toolbar, ya que en el caso del Login es diferente al resto de la app.
+1. **OnCreate:** Comenzamos estableciendo el diseño xml para esta actividad, establecemos la toolbar, ya que en el caso del Login es diferente al resto de la app.
 Luego para poder iniciar sesión con Google configuramos el Google Sign-In para solicitar los datos del usuario necesarios para nuestra aplicación, como es el caso de la dirección de correo (requestEmail). Posteriormente se crea un objeto GoogleSignInClient con  las opciones que especificamos anteriormente. Por último, establecemos el botón de logueo de google con sus propiedades.
+
 En cuanto a la parte de autenticación de Facebook, registramos la devolución de llamada en CallbackManager.Factory.create(), establecemos el botón de logueo con Facebook, luego para responder al resultado de inicio de sesión,  registramos la devolución de llamada con la clase LoginButton y si todo se realiza correctamente el LoginResult tendrá el nuevo token de acceso.
+
 Finalmente, en cuanto a Firebase, inicializamos la instancia FirebaseAuth.
 
-**OnStart:** Verificaremos si un usuario ya inició sesión en su aplicación con Google. 
+2. **OnStart:** Verificaremos si un usuario ya inició sesión en su aplicación con Google. 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Login.png" width="500px"/>
 </p>
