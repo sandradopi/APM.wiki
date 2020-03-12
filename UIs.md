@@ -83,7 +83,7 @@ Si accede como organización, se le preguntará por información adicional sobre
 ## Componentes y transiciones
 **OrganizationLog.java:** Actividad a la que se accede pulsando el botón "organización" de la actividad Profile. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de organizadores. Estos campos son: Nombre del local, usuario, correo, biografía y localización de la organización. A este último, se le añadira una opción de revoger la localización usando la ubicación actual a través del GPS. Si deciden utilizar esta opción, la aplicación pedirá permiso al usuario para acceder a la información de GPS (Si no ha dado permiso ya anteriormente) y recogerá su ubicación actual. Todos los campos deberán ser rellenados para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este organizador en la tabla de organizadores con toda la información introducida. Una vez creado el organizador, se pasará a la actividad OrgProfile.
 
-**1. OnCreate: **En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
+**1. OnCreate**:En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
 **2. OnPause:** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
 
@@ -95,8 +95,10 @@ Si accede como organización, se le preguntará por información adicional sobre
 ---
 ## Descripción de la funcionalidad
 En esta tarea se podrá observar el perfil de un usuario organizador de eventos, donde será visible sus datos básicos, las listas de los eventos creados que aún no ha tenido lugar, de eventos ya finalizados y las valoraciones que los usuarios que han asistido a los eventos. También se podrán crear nuevos eventos y editar los datos del organizador.
+
 ## Componentes y transiciones
 **OrgProfile.java:** Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información aparecerá en pantalla el fragmento **DialogInfoOrg.java** en primer plano, quedando **OrgProfile.java** en segundo plano, para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. Luego dependiendo del tab que pulse el usuario le mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragmentOrg.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragmentOrg.java** y finalmente en el caso de tocar "Valoraciones", aparecerá el fragmento **ValorationEventsFragment.java**. Por último, si estamos en "Próximos" y clickeamos un evento, nos enviará a la actividad **PerfilEventoOrganizador.java**, en caso de estar en "Pasados" y clickear un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**.
+
 **1. OnCreate():** Comenzamos indicando el diseño xml para esta actividad, añadimos la toolbar, establecemos cada página (Eventos Próximos, Eventos Pasados y Valoraciones) del viewPager (la lista inferior de la pantalla ) como un Fragmento y por último establecemos las propiedades de los botones y sus respectivos comportamientos.
 
 <p align="center">
