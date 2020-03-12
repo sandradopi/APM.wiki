@@ -151,8 +151,8 @@ Al finalizar la creación del evento, se iniciará un servicio con Firebase, la 
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/UsuarioProfileDiagram.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximoConFragmento.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
 </p>
 
 
