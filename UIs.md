@@ -77,7 +77,7 @@ del tipo timePickerDialog, que deja en segundo plano a la actividad.
 de fecha y hora (onCLickListeners).
 2. OnStop(): Se guarda en memoria la información cubierta en los campos.
 3. OnRestart(): Se carga de la memoria la información almacenada de los campos.
-
+Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
 
 ---
 
@@ -130,7 +130,7 @@ de fecha y hora (onCLickListeners).
 
 **EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
 
-1. OnCreate(): Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correpsondiente.
+1. OnCreate(): Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspsondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 
 * Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista en el caso de un evento al que estamos apuntados mostrará una descripción del evento, así como su ubicación en un mapa y una cuenta atrás. Desde el punto de vista de un organizador de un evento se muestra el precio de adquisición de una entrada y el aforo limitado a este que pueden editar en cualquier comento. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración incluyendo tanto un comentario como añadir elementos multimedia:
 
