@@ -1,7 +1,9 @@
 En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos y, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo).
 
 ---
-
+### Descripción de la funcionalidad
+En esta actividad se muestra el logo de la aplicación y además se podrá llevar a cabo el proceso de Login a través de Google o Facebook, dependiendo del botón que clickee el usuario.
+### Actividades relacionadas
 * **Login.java:** Es la actividad que va a permitir al usuario loguearse en el sistema a través de Google o Facebook. Esta actividad te redirige a un pop-up de Google para rellenar tus datos en caso de elegir esa opción, o a la página de Facebook, donde una vez logueado, este vuelve a la aplicación. Si es la primera vez que el usuario accede a nuestra aplicación, este será enviado a la actividad **Profile.java**. 
 
 1. **OnCreate:** Comenzamos estableciendo el diseño xml para esta actividad, establecemos la toolbar, ya que en el caso del Login es diferente al resto de la app. Luego para poder iniciar sesión con _**Google**_ configuramos el Google Sign-In para solicitar los datos del usuario necesarios para nuestra aplicación, como es el caso de la dirección de correo (requestEmail). Posteriormente se crea un objeto GoogleSignInClient con  las opciones que especificamos anteriormente. Por último, establecemos el botón de logueo de google con sus propiedades. En cuanto a la parte de autenticación de _**Facebook**_, registramos la devolución de llamada en CallbackManager.Factory.create(), establecemos el botón de logueo con Facebook, luego para responder al resultado de inicio de sesión,  registramos la devolución de llamada con la clase LoginButton y si todo se realiza correctamente el LoginResult tendrá el nuevo token de acceso. Finalmente, en cuanto a _**Firebase**_, inicializamos la instancia FirebaseAuth.
@@ -10,6 +12,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Login.png" width="500px"/>
 </p>
+### UIs
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/Login1.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/LoginGoogle.png" width="300px"/>
@@ -45,13 +48,16 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 
 ---
-
+### Descripción de la funcionalidad
+En esta actividad se podrá observar el perfil de un usuario organizador de eventos, donde podrá visualizar su información básica, la lista de eventos que van a tener lugar y de eventos ya finalizados, una lista con las valoraciones que han realizado los usuarios que han asistido a eventos creados por este usuario organizador, crear nuevos eventos y finalmente poder editar sus datos personales en ajustes.
+### Actividades relacionadas
 * **OrgProfile.java:** Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información aparecerá en pantalla el fragmento **DialogInfoOrg.java** en primer plano, quedando **OrgProfile.java** en segundo plano, para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. Luego dependiendo del tab que pulse el usuario le mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragmentOrg.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragmentOrg.java** y finalmente en el caso de tocar "Valoraciones", aparecerá el fragmento **ValorationEventsFragment.java**. Por último, si estamos en "Próximos" y clickeamos un evento, nos enviará a la actividad **PerfilEventoOrganizador.java**, en caso de estar en "Pasados" y clickear un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**.
 1. **OnCreate():** Comenzamos indicando el diseño xml para esta actividad, añadimos la toolbar, establecemos cada página (Eventos Próximos, Eventos Pasados y Valoraciones) del viewPager (la lista inferior de la pantalla ) como un Fragmento y por último establecemos las propiedades de los botones y sus respectivos comportamientos.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
 </p>
+### UIs
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag1.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag2.png" width="300px"/>
