@@ -1,4 +1,4 @@
-En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos y, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo): 
+En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos y, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo).
 
 ---
 
@@ -16,11 +16,15 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/LoginFacebook.png" width="300px"/>
 </p>
 
+---
+
 * Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentro de la aplicación.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.PNG" width="300px"/>
 </p>
+
+---
 
 * Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
 
@@ -31,12 +35,16 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/userLog.png" width="300px"/>
 </p>
 
+---
+
 * Si accede como organización, se le preguntará por información adicional sobre ésta, que será enseñada a los usuarios cuando se les notifique de sus eventos creados.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
 </p>
 
+
+---
 
 * **OrgProfile.java:** Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información aparecerá en pantalla el fragmento **DialogInfoOrg.java** en primer plano, quedando **OrgProfile.java** en segundo plano, para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. Luego dependiendo del tab que pulse el usuario le mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragmentOrg.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragmentOrg.java** y finalmente en el caso de tocar "Valoraciones", aparecerá el fragmento **ValorationEventsFragment.java**. Por último, si estamos en "Próximos" y clickeamos un evento, nos enviará a la actividad **PerfilEventoOrganizador.java**, en caso de estar en "Pasados" y clickear un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**.
 1. **OnCreate():** Comenzamos indicando el diseño xml para esta actividad, añadimos la toolbar, establecemos cada página (Eventos Próximos, Eventos Pasados y Valoraciones) del viewPager (la lista inferior de la pantalla ) como un Fragmento y por último establecemos las propiedades de los botones y sus respectivos comportamientos.
@@ -50,6 +58,8 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 </p>
 
+---
+
 * Desde el perfil de un organizador se podrá crear un nuevo evento. Para ello debe cubrir información sobre el mismo (lugar, precio, fecha, nombre...).
 
 <p align="center">
@@ -59,6 +69,8 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 </p>
 
+---
+
 * Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
 
 <p align="center">
@@ -67,12 +79,16 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/busqueda.png" width="300px"/>
 </p>
 
+---
+
 * Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesOrg.jpeg" width="300px"/>
 </p>
+
+---
 
 * En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados (indicando para estos últimos si ya han sido valorados o no).
 
@@ -84,6 +100,9 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Proximo.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Pasados.jpg" width="300px"/>
 </p>
+
+
+---
 
 * Los usuarios también podrán acceder a un listado de eventos recomendados para ellos
 
