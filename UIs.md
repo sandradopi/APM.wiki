@@ -36,8 +36,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 </p>
 
 
-* OrgProfile.java: Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información nos enviará al componente **DialogInfoOrg.java** para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. 
-
+* **OrgProfile.java:** Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información aparecerá en pantalla el fragmento **DialogInfoOrg.java** en primer plano, quedando **OrgProfile.java:** en segundo plano, para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. Luego dependiendo del tab que pulse el usuario le mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragmentOrg.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragmentOrg.java** y finalmente en el caso de tocar "Valoraciones", aparecerá el fragmento "ValorationEventsFragment.java".
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
 </p>
