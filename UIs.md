@@ -163,7 +163,13 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 ## Componentes y transiciones
 **MenuDrawerActivity**: Esta es la actividad base que extienden todas las actividades que van a tener el menú lateral. Principalmente, en ella se establecen la vista de navegación (NavigationView) y el *drawer* necesario para el correcto funcionamiento del menú durante la interacción (DrawerLayout). Desde este menú se puede ir acceder a 5 actividades distintas, en el caso de los usuarios (4 en el caso de los organizadores). Estas actividades son **AjustesUsuario** (o **AjustesOrganizador**), **SearchActivity**, **EventosRecomendados**, **Notificaciones** (por implementar), y **PerfilUsuario** (u **OrgProfile**).
 
-**SearchActivity**: 
+**SearchActivity**: Esta actividad es la que permitirá realizar las búsquedas de los eventos utilizando diferentes criterios, pero principalmente la localización y el nombre. En ella se muestra una caja de texto para introducir las palabras de búsqueda, una lista con los resultados y un mapa. Este mapa es un fragmento (SupportMapFragment), tal y como se indica en la imagen, y su principal función es representar la localización de los eventos resultado de la búsqueda. Cuando se selecciona un evento de la lista, da comienzo la actividad PerfilEvento, que presenta la correspondiente a ese evento.
+
+    1. onCreate: en este método de la actividad SearchActivity se llama al método onCreate de la superclase (**MenuDrawerActivity**), donde se carga todo lo relativo al menú, y posteriormente se carga el layout con el contenido específico de esta actvididad: la caja de texto para realizar las búsquedas, la lista para mostrar los resultados y el mapa para indicar las localizaciones de los eventos de forma gráfica. También se puede utilizar el mapa para explorar los eventos resultado de la búsqueda o resultado de la aplicación de ciertos filtros.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/MenuDrawerActivity.png" width="300px"/>
+</p>
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_organizador.png" width="300px"/>
