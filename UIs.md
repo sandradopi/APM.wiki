@@ -95,6 +95,9 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 * En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados (indicando para estos últimos si ya han sido valorados o no).
 
 **PerfilUsuario.java:** Es la actividad que muestra el perfil de los usuarios. Al hacer click sobre el icono de ajustes, nos enviará a la actividad **AjustesUsuario.java** donde podremos ver y modificar la información relacionada con el usuario. Luego dependiendo del tab que se pulse, se mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragment.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragment.java**. Por último, si estamos en "Próximos" y hacemos click en un evento, nos enviará a la actividad **PerfilEvento.java** la cual mostrará la información de un evento que aún no ha tomado lugar, en caso de estar en la pestaña "Pasados" y pulsamos sobre un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**, que muestra información relacionada con un evento pasado.
+
+1. OnCreate(): Comenzamos indicando el diseño xml para esta actividad, añadimos la toolbar, establecemos cada pestaña (Eventos Próximos, Eventos Pasados) del viewPager (la lista inferior de la pantalla ) como un Fragmento y por último establecemos las propiedades de los botones y sus respectivos comportamientos.
+
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/UsuarioProfileDiagram.png" width="500px"/>
 </p>
