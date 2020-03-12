@@ -36,7 +36,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 </p>
 
 
-* Los usuarios pueden acceder a los perfiles de los organizadores para consultar información relativa a los mismos como puede ser la media de valoraciones de los eventos realizados, una breve descripción, su dirección, los próximos eventos organizados, los eventos organizados por ese usuario que ya han tenido lugar, y finalmente las valoraciones de los usuarios.
+* OrgProfile.java: Es la actividad que muestra el perfil de los organizadores. Si clickeamos en el icono de información nos enviará al componente **DialogInfoOrg.java** para poder mirar su media de valoraciones, descripción y dirección. Si pulsamos sobre el icono de ajustes, nos enviará a la actividad **AjustesOrganizador.java** donde podremos ver y modificar sus ajustes. Si pulsamos sobre el botón flotante con el símbolo "+" nos enviará a la actividad **CrearEvento.java** dónde el organizador podrá crear nuevos eventos. 
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
