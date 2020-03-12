@@ -138,7 +138,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 ## Componentes y transiciones
 * **MenuDrawerActivity**: Esta es la actividad base que extienden todas las actividades que van a tener el menú lateral. Principalmente, en ella se establecen la vista de navegación (NavigationView) y el *drawer* necesario para el correcto funcionamiento del menú durante la interacción (DrawerLayout). Desde este menú se puede ir acceder a 5 actividades distintas, en el caso de los usuarios (4 en el caso de los organizadores). Estas actividades son **AjustesUsuario** (o **AjustesOrganizador**), **SearchActivity**, **EventosRecomendados**, **Notificaciones** (por implementar), y **PerfilUsuario** (u **OrgProfile**).
 
-**SearchActivity**: 
+* **SearchActivity**: 
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_organizador.png" width="300px"/>
@@ -179,6 +179,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 ---
 ## Descripción de la funcionalidad
 Los usuarios también podrán acceder a un listado de eventos recomendados para ellos
+
 ## Componentes y transiciones
 * **EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
 
@@ -186,8 +187,10 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
+
 ## Descripción de la funcionalidad
 Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista en el caso de un evento al que estamos apuntados mostrará una descripción del evento, así como su ubicación en un mapa y una cuenta atrás. Desde el punto de vista de un organizador de un evento se muestra el precio de adquisición de una entrada y el aforo limitado a este que pueden editar en cualquier comento. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración incluyendo tanto un comentario como añadir elementos multimedia:
+
 ## Componentes y transiciones
 
 <p align="center">
