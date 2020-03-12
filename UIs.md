@@ -78,6 +78,10 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 **SearchActivity**: Esta actividad es la que permitirá realizar las búsquedas de los eventos utilizando diferentes criterios, pero principalmente la localización y el nombre. En ella se muestra una caja de texto para introducir las palabras de búsqueda, una lista con los resultados y un mapa. Este mapa es un fragmento (**SupportMapFragment**), tal y como se indica en la imagen, y su principal función es representar la localización de los eventos resultado de la búsqueda. Cuando se selecciona un evento de la lista, da comienzo la actividad **PerfilEvento**, que presenta la correspondiente a ese evento.
 
 <p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/MenuDrawerActivity.png" width="500px"/>
+</p>
+
+<p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_organizador.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_usuario.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/busqueda_fragmento.png" width="300px"/>
