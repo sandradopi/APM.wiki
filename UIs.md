@@ -137,7 +137,9 @@ Al finalizar la creación del evento, se iniciará un servicio con Firebase, la 
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento3.jpg" width="300px"/>
 
 </p>
+
 ---
+
 ## Descripción de la funcionalidad
 Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
 
@@ -159,7 +161,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 
 **1. onCreate():** Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
 
-**2. onStop():** En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
+**2. onStop(): **En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
@@ -188,7 +190,7 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
 
 ## Componentes y transiciones
 **EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
-**1. OnCreate():** Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspsondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
+**1. OnCreate():** Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
