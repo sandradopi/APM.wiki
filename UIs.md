@@ -149,6 +149,10 @@ de fecha y hora (onCLickListeners).
 Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
 
 <p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/CrearEvento.png" width="500px"/>
+</p>
+
+<p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento1.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento2.jpg" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento3.jpg" width="300px"/>
@@ -219,6 +223,10 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
 **1. OnCreate():** Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Recomendados.png" width="500px"/>
 </p>
 
 ## Descripción de la funcionalidad
