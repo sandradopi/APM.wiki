@@ -118,15 +118,6 @@ En esta tarea se podrá observar el perfil de un usuario organizador de eventos,
 ## Descripción de la funcionalidad
 Desde el perfil de un organizador se podrá crear un nuevo evento. Para ello debe cubrir información sobre el mismo (lugar, precio, fecha, nombre...).
 ## Componentes y transiciones
-<p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento1.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento2.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento3.jpg" width="300px"/>
-
-</p>
-## Descripción de la funcionalidad
-
-## Componentes y transiciones
 **CrearEvento.java**: Es la actividad que muestra el formulario a cubrir para poder crear un evento.
 La mayoriía de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
 datePickerDialog, dejando en segundo plano a la actividad. En el caso de la hora es similar, se abre un diálogo
@@ -140,6 +131,12 @@ de fecha y hora (onCLickListeners).
 **3. OnRestart():** Se carga de la memoria la información almacenada de los campos.
 Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento1.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento2.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/crearEvento3.jpg" width="300px"/>
+
+</p>
 ---
 ## Descripción de la funcionalidad
 Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
