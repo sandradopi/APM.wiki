@@ -57,7 +57,7 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 ---
 ## Descripción de la funcionalidad
-
+En esta actividad el usuario deberá elegir los géneros musicales por los que está interesado para luego tenerlos en cuenta a la hora de realizar las recomendaciones.
 ## Componentes y Transiciones
 **Genres.java:** Se accede a esta actividad al pulsar el botón "next" de Locations. Genres es una actividad que esta formada por una serie de CardViews represenantdo los diferentes géneros musicales a los que el usuario se puede subscribir. Estos géneros serán marcados con un borde amarillo cuando sean seleccionados y no tendrán este borde cuando estén sin seleccionar. Cuando se pulse el botón "next" pasará a la actividad UserLog. A esta actividad se le pasarán una lista tanto de los géneros como de las localidades subscritas que provienen de la actividad Locations. Para mantener el control sobre los géneros seleccionados se utilizará un ArrayList<String>() al que se le irán añadiendo o eliminando géneros asi el usuario vaya seleccionando o deseleccionando géneros.
 
@@ -75,6 +75,7 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 ---
 ## Descripción de la funcionalidad
+Actividad utilizada para rellenar la información necesaria del usuario para poder crear su cuenta.
 ## Componentes y Transiciones
 **UserLog.java:** Actividad a la que se accede pulsando el botón "next" de Genres. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de usuario. Estos campos son: Nombre, usuario, correo, biografía y fecha de nacimiento. El usuario necesitará rellenar todos los campos para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este usuario con toda la información introducida tanto en esta actividad como los géneros musicales y localidades escogidas en las actividades anteriores. Una vez creado el usuario, se pasará a la actividad PerfilUsuario.
 
@@ -185,6 +186,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 
 ---
 ## Descripción de la funcionalidad
+En esta actividad el usuario podrá editar sus datos personales.
 ## Componentes y transiciones
 **AjustesUsuario.java** y **AjustesOrganizador.java:** Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario. La diferencia entre ambas es únicamente la información que se le pide al usuario. 
 
@@ -199,6 +201,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 
 ---
 ## Descripción de la funcionalidad
+En esta actividad el usuario podrá observar sus datos básicos, así como la lista de eventos a los que va a ir y los eventos a los que ya fue, donde se pueden diferenciar los eventos que ya ha valorado o los que están pendientes de valorar.
 ## Componentes y transiciones
 **PerfilUsuario.java:** Es la actividad que muestra el perfil de los usuarios. Al hacer click sobre el icono de ajustes, nos enviará a la actividad **AjustesUsuario.java** donde podremos ver y modificar la información relacionada con el usuario. Luego dependiendo del tab que se pulse, se mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragment.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragment.java**. Por último, si estamos en "Próximos" y hacemos click en un evento, nos enviará a la actividad **PerfilEvento.java** la cual mostrará la información de un evento que aún no ha tomado lugar, en caso de estar en la pestaña "Pasados" y pulsamos sobre un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**, que muestra información relacionada con un evento pasado.
 
