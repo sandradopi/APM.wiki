@@ -69,6 +69,16 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 </p>
 
+**CrearEvento.java**: Es la actividad que muestra el formulario a cubrir para poder crear un evento.
+La mayoriía de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
+datePickerDialog, dejando en segundo plano a la actividad. En el caso de la hora es similar, se abre un diálogo
+del tipo timePickerDialog, que deja en segundo plano a la actividad.
+1. OnCreate(): Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
+de fecha y hora (onCLickListeners).
+2. OnStop(): Se guarda en memoria la información cubierta en los campos.
+3. OnRestart(): Se carga de la memoria la información almacenada de los campos.
+
+
 ---
 
 * Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
