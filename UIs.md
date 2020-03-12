@@ -23,7 +23,7 @@ En esta tarea se va a realizar la autenticación del usuario a través de Google
 Una vez que el usuario se autentique, se le enseñara una pantalla en la que podrá elegir si quiere crearse un perfil como usuario o como organizador dentro de la aplicación.
 
 ## Componentes y Transiciones
-**Profile.java** Se accederá a esta actividad cuando se haga el login de usuario por primera vez para crear un perfil tanto de organización como de usuario. Esta actividad contiene dos botones, uno para crear perfil de organizador y otro para crear el perfil de usuario.
+**Profile.java:** Se accederá a esta actividad cuando se haga el login de usuario por primera vez para crear un perfil tanto de organización como de usuario. Esta actividad contiene dos botones, uno para crear perfil de organizador y otro para crear el perfil de usuario.
 
 Si el usuario pulsa el botón de organización, se creará un Intent para pasar a la actividad OrganizationLog para crear posteriormente un perfil de organización. En el caso de que pulse el botón de usuario, se pasará a una serie de actividades para la creación del perfil de usuario. En primera instancia, el intent creado pasará a la actividad Location.class. 
 
@@ -36,13 +36,13 @@ Si el usuario pulsa el botón de organización, se creará un Intent para pasar 
 
 ---
 ## Descripción de la funcionalidad
-* Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
+Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
 ## Componentes y Transiciones
-* **Location.java** Se accederá a esta actividad una vez se haya escogido la opción de crear un perfil de tipo usuario. En esta pantalla, el usario escogerá las localidades en las que está interesado. Está compuesta por un AutoComplete buscador, dándole la opción de guardar la localidad de su ubicación actual. En caso de que el usuario pulse la ubicación actual, será preguntado por los permisos para activar GPS y acceder a los datos. A medida que vaya escogiendo localidades, estas iran apareciendo en pantalla, dándole al usuario la opción de pulsarlas para eliminarlas. Finalmente, tendrá un botón para pasar a la siguiente actividad de la creación de perfil que es Genres pasando la información de las localidades para posteriormente guardar toda la información en la base de datos.
+**Location.java:** Se accederá a esta actividad una vez se haya escogido la opción de crear un perfil de tipo usuario. En esta pantalla, el usario escogerá las localidades en las que está interesado. Está compuesta por un AutoComplete buscador, dándole la opción de guardar la localidad de su ubicación actual. En caso de que el usuario pulse la ubicación actual, será preguntado por los permisos para activar GPS y acceder a los datos. A medida que vaya escogiendo localidades, estas iran apareciendo en pantalla, dándole al usuario la opción de pulsarlas para eliminarlas. Finalmente, tendrá un botón para pasar a la siguiente actividad de la creación de perfil que es Genres pasando la información de las localidades para posteriormente guardar toda la información en la base de datos.
 
-1.- **OnCreate()** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
+1.- **OnCreate():** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
 
-2.- **OnPause().** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
+2.- **OnPause():** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations2.png" width="300px"/>
@@ -52,13 +52,11 @@ Si el usuario pulsa el botón de organización, se creará un Intent para pasar 
 ---
 ## Descripción de la funcionalidad
 ## Componentes y Transiciones
-**Genres.java** Se accede a esta actividad al pulsar el botón "next" de Locations. Genres es una actividad que esta formada por una serie de CardViews represenantdo los diferentes géneros musicales a los que el usuario se puede subscribir. Estos géneros serán marcados con un borde amarillo cuando sean seleccionados y no tendrán este borde cuando estén sin seleccionar. Cuando se pulse el botón "next" pasará a la actividad UserLog. A esta actividad se le pasarán una lista tanto de los géneros como de las localidades subscritas que provienen de la actividad Locations.
+**Genres.java:** Se accede a esta actividad al pulsar el botón "next" de Locations. Genres es una actividad que esta formada por una serie de CardViews represenantdo los diferentes géneros musicales a los que el usuario se puede subscribir. Estos géneros serán marcados con un borde amarillo cuando sean seleccionados y no tendrán este borde cuando estén sin seleccionar. Cuando se pulse el botón "next" pasará a la actividad UserLog. A esta actividad se le pasarán una lista tanto de los géneros como de las localidades subscritas que provienen de la actividad Locations. Para mantener el control sobre los géneros seleccionados se utilizará un ArrayList<String>() al que se le irán añadiendo o eliminando géneros asi el usuario vaya seleccionando o deseleccionando géneros.
 
-Para mantener el control sobre los géneros seleccionados se utilizará un ArrayList<String>() al que se le irán añadiendo o eliminando géneros asi el usuario vaya seleccionando o deseleccionando géneros.
+1.- **OnCreate:**. En este método se asignan todas las variables correspondientes a las cardViews de los diferentes géneros y a la ImageView que va a funcionar como un botón. Además, todos estos elementos se subscriben OnClickListener.
 
-1.- **OnCreate.**. En este método se asignan todas las variables correspondientes a las cardViews de los diferentes géneros y a la ImageView que va a funcionar como un botón. Además, todos estos elementos se subscriben OnClickListener.
-
-2.- **OnPause.** En este método se guardan en memoria los géneros escogidos por el usuario por si este decidiera volver posteriormente y realizar algún cambio.
+2.- **OnPause:** En este método se guardan en memoria los géneros escogidos por el usuario por si este decidiera volver posteriormente y realizar algún cambio.
 
 
 <p align="center">
@@ -68,11 +66,11 @@ Para mantener el control sobre los géneros seleccionados se utilizará un Array
 ---
 ## Descripción de la funcionalidad
 ## Componentes y Transiciones
-**UserLog.java** Actividad a la que se accede pulsando el botón "next" de Genres. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de usuario. Estos campos son: Nombre, usuario, correo, biografía y fecha de nacimiento. El usuario necesitará rellenar todos los campos para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este usuario con toda la información introducida tanto en esta actividad como los géneros musicales y localidades escogidas en las actividades anteriores. Una vez creado el usuario, se pasará a la actividad PerfilUsuario.
+**UserLog.java:** Actividad a la que se accede pulsando el botón "next" de Genres. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de usuario. Estos campos son: Nombre, usuario, correo, biografía y fecha de nacimiento. El usuario necesitará rellenar todos los campos para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este usuario con toda la información introducida tanto en esta actividad como los géneros musicales y localidades escogidas en las actividades anteriores. Una vez creado el usuario, se pasará a la actividad PerfilUsuario.
 
-1.- **OnCreate.** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
+1.- **OnCreate:** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
-2.- **OnPause.** En este método la actividad termina la conexión con la base de datos.
+2.- **OnPause:** En este método la actividad termina la conexión con la base de datos.
 
 
 <p align="center">
@@ -83,11 +81,11 @@ Para mantener el control sobre los géneros seleccionados se utilizará un Array
 ## Descripción de la funcionalidad
 Si accede como organización, se le preguntará por información adicional sobre ésta, que será enseñada a los usuarios cuando se les notifique de sus eventos creados.
 ## Componentes y transiciones
-**OrganizationLog.java** Actividad a la que se accede pulsando el botón "organización" de la actividad Profile. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de organizadores. Estos campos son: Nombre del local, usuario, correo, biografía y localización de la organización. A este último, se le añadira una opción de revoger la localización usando la ubicación actual a través del GPS. Si deciden utilizar esta opción, la aplicación pedirá permiso al usuario para acceder a la información de GPS (Si no ha dado permiso ya anteriormente) y recogerá su ubicación actual. Todos los campos deberán ser rellenados para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este organizador en la tabla de organizadores con toda la información introducida. Una vez creado el organizador, se pasará a la actividad OrgProfile.
+**OrganizationLog.java:** Actividad a la que se accede pulsando el botón "organización" de la actividad Profile. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de organizadores. Estos campos son: Nombre del local, usuario, correo, biografía y localización de la organización. A este último, se le añadira una opción de revoger la localización usando la ubicación actual a través del GPS. Si deciden utilizar esta opción, la aplicación pedirá permiso al usuario para acceder a la información de GPS (Si no ha dado permiso ya anteriormente) y recogerá su ubicación actual. Todos los campos deberán ser rellenados para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este organizador en la tabla de organizadores con toda la información introducida. Una vez creado el organizador, se pasará a la actividad OrgProfile.
 
-1.- **OnCreate.** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
+1.- **OnCreate:** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
-2.- **OnPause.** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
+2.- **OnPause:** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
@@ -130,10 +128,10 @@ Desde el perfil de un organizador se podrá crear un nuevo evento. Para ello deb
 La mayoriía de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
 datePickerDialog, dejando en segundo plano a la actividad. En el caso de la hora es similar, se abre un diálogo
 del tipo timePickerDialog, que deja en segundo plano a la actividad.
-1. OnCreate(): Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
+**1. OnCreate():** Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
 de fecha y hora (onCLickListeners).
-2. OnStop(): Se guarda en memoria la información cubierta en los campos.
-3. OnRestart(): Se carga de la memoria la información almacenada de los campos.
+**2. OnStop():** Se guarda en memoria la información cubierta en los campos.
+**3. OnRestart():** Se carga de la memoria la información almacenada de los campos.
 Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
 
 ---
@@ -187,7 +185,7 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
 ## Componentes y transiciones
 **EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
 
-1. OnCreate(): Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspsondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
+**1. OnCreate():** Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspsondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
