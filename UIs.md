@@ -97,8 +97,12 @@ Para mantener el control sobre los géneros seleccionados se utilizará un Array
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilOrg.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrg.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFarg1.png" width="500px"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFarg2.png" width="500px"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFarg3.png" width="500px"/>
+</p>
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/InfoOrgFrag.png" width="300px"/>
 
 </p>
 
