@@ -119,14 +119,14 @@ En esta tarea se podrá observar el perfil de un usuario organizador de eventos,
 Desde el perfil de un organizador se podrá crear un nuevo evento. Para ello debe cubrir información sobre el mismo (lugar, precio, fecha, nombre...).
 ## Componentes y transiciones
 **CrearEvento.java**: Es la actividad que muestra el formulario a cubrir para poder crear un evento.
-La mayoriía de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
+La mayoría de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
 datePickerDialog, dejando en segundo plano a la actividad. En el caso de la hora es similar, se abre un diálogo
 del tipo timePickerDialog, que deja en segundo plano a la actividad.
 
 **1. OnCreate():** Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
 de fecha y hora (onCLickListeners).
 
-**1. OnStop():**Se guarda en memoria la información cubierta en los campos.
+**2. onStop():** Se guarda en memoria la información cubierta en los campos.
 
 **3. OnRestart():** Se carga de la memoria la información almacenada de los campos.
 Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
@@ -161,7 +161,7 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 
 **1. onCreate():** Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
 
-**2. onStop(): **En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
+**2. onStop():** En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
@@ -190,6 +190,7 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
 
 ## Componentes y transiciones
 **EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
+
 **1. OnCreate():** Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
