@@ -126,7 +126,7 @@ del tipo timePickerDialog, que deja en segundo plano a la actividad.
 **1. OnCreate():** Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
 de fecha y hora (onCLickListeners).
 
-**2. onStop():** Se guarda en memoria la información cubierta en los campos.
+**2. OnStop():** Se guarda en memoria la información cubierta en los campos.
 
 **3. OnRestart():** Se carga de la memoria la información almacenada de los campos.
 Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
@@ -159,9 +159,9 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
 ## Componentes y transiciones
 **AjustesUsuario.java** y **AjustesOrganizador.java:** Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario. La diferencia entre ambas es únicamente la información que se le pide al usuario. 
 
-**1. onCreate():** Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
+**1. OnCreate():** Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
 
-**2. onStop():** En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
+**2. OnStop():** En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
