@@ -39,9 +39,9 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 ## Componentes y Transiciones
 **Location.java:** Se accederá a esta actividad una vez se haya escogido la opción de crear un perfil de tipo usuario. En esta pantalla, el usario escogerá las localidades en las que está interesado. Está compuesta por un AutoComplete buscador, dándole la opción de guardar la localidad de su ubicación actual. En caso de que el usuario pulse la ubicación actual, será preguntado por los permisos para activar GPS y acceder a los datos. A medida que vaya escogiendo localidades, estas iran apareciendo en pantalla, dándole al usuario la opción de pulsarlas para eliminarlas. Finalmente, tendrá un botón para pasar a la siguiente actividad de la creación de perfil que es Genres pasando la información de las localidades para posteriormente guardar toda la información en la base de datos.
 
-**1. OnCreate():** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
+**1. OnCreate:** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
 
-**2. OnPause():** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
+**2. OnStop:** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations2.png" width="300px"/>
@@ -56,7 +56,7 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 **1.  OnCreate:** En este método se asignan todas las variables correspondientes a las cardViews de los diferentes géneros y a la ImageView que va a funcionar como un botón. Además, todos estos elementos se subscriben OnClickListener.
 
-**2. OnPause:** En este método se guardan en memoria los géneros escogidos por el usuario por si este decidiera volver posteriormente y realizar algún cambio.
+**2. OnStop:** En este método se guardan en memoria los géneros escogidos por el usuario por si este decidiera volver posteriormente y realizar algún cambio.
 
 
 <p align="center">
@@ -70,7 +70,7 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 **1. OnCreate:** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
-**2. OnPause:** En este método la actividad termina la conexión con la base de datos.
+**2. OnStop:** En este método la actividad termina la conexión con la base de datos.
 
 
 <p align="center">
@@ -85,7 +85,7 @@ Si accede como organización, se le preguntará por información adicional sobre
 
 **1. OnCreate**:En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
-**2. OnPause:** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
+**2. OnStop:** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
