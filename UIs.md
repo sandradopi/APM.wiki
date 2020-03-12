@@ -69,23 +69,13 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 </p>
 
-**CrearEvento.java**: Es la actividad que muestra el formulario a cubrir para poder crear un evento.
-La mayoriía de campos se cubren con texto. En el caso de la fecha, al clickar, se abre un diálogo del tipo
-datePickerDialog, dejando en segundo plano a la actividad. En el caso de la hora es similar, se abre un diálogo
-del tipo timePickerDialog, que deja en segundo plano a la actividad.
-1. OnCreate(): Se indica el diseño xml para esta actividad, se añade la toolbar y se añaden los comportamientos
-de fecha y hora (onCLickListeners).
-2. OnStop(): Se guarda en memoria la información cubierta en los campos.
-3. OnRestart(): Se carga de la memoria la información almacenada de los campos.
-Al finalizar la creación del evento, se iniciará un servicio con Firebase, la base de datos, para registrar el nuevo evento creado.
-
 ---
 
 * Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicación en la que este se produce. Además, dispondrán de un menú lateral a través del cual se podrá transitar entre las diferentes opciones y pantallas disponibles (perfil del usuario, pantalla de eventos recomendados, etc.). Las cuentas de organizadores de eventos dispondrán del mismo menú, pero restringido, es decir, sin algunas de sus secciones (e.g. Recomendados).
 
 **MenuDrawerActivity**: Esta es la actividad base que extienden todas las actividades que van a tener el menú lateral. Principalmente, en ella se establecen la vista de navegación (NavigationView) y el *drawer* necesario para el correcto funcionamiento del menú durante la interacción (DrawerLayout). Desde este menú se puede ir acceder a 5 actividades distintas, en el caso de los usuarios (4 en el caso de los organizadores). Estas actividades son **AjustesUsuario** (o **AjustesOrganizador**), **SearchActivity**, **EventosRecomendados**, **Notificaciones** (por implementar), y **PerfilUsuario** (u **OrgProfile**).
 
-**SearchActivity**: 
+**SearchActivity**: Esta actividad es la que permitirá realizar las búsquedas de los eventos utilizando diferentes criterios, pero principalmente la localización y el nombre. En ella se muestra una caja de texto para introducir las palabras de búsqueda, una lista con los resultados y un mapa. Este mapa es un fragmento (**SupportMapFragment**), tal y como se indica en la imagen, y su principal función es representar la localización de los eventos resultado de la búsqueda. Cuando se selecciona un evento de la lista, da comienzo la actividad **PerfilEvento**.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_organizador.png" width="300px"/>
@@ -127,10 +117,6 @@ Al finalizar la creación del evento, se iniciará un servicio con Firebase, la 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
 </p>
-
-**EventosRecomendados.java**: Es la actividad que muestra los eventos recomendados para cada usuario.
-
-1. OnCreate(): Se indica el diseño xml para esa actividad, se añade la toolbar y se añade la ListView, con su adaptador correspsondiente. Se deberá solicitar un servicio a FireBase, la base de datos, para obtener la información de todos los eventos mostrados al usuario.
 
 * Haciendo "click" sobre un evento se accede a la vista de información del evento. Esta vista en el caso de un evento al que estamos apuntados mostrará una descripción del evento, así como su ubicación en un mapa y una cuenta atrás. Desde el punto de vista de un organizador de un evento se muestra el precio de adquisición de una entrada y el aforo limitado a este que pueden editar en cualquier comento. En el caso de eventos ya finalizados, permitirá al usuario acceder a la lista de valoraciones y aportar su propia valoración incluyendo tanto un comentario como añadir elementos multimedia:
 
