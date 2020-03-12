@@ -85,7 +85,7 @@ En esta sección se van a añadir el diseño de las pantallas realizadas desde e
 
 ---
 
-* Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario.
+** AjustesUsuario.java** y **AjustesOrganizador.java:** Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario. La diferencia entre ambas es únicamente la información que se le pide al usuario. 
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
