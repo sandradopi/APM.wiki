@@ -27,6 +27,9 @@ Una vez que el usuario se autentique, se le enseñara una pantalla en la que pod
 
 **1. OnCreate:** En este método se asigna una variable para los dos botones de la pantalla y se les añaden listeners para cuando el usuario pulse en ellos. 
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/profile.png" width="500px"/>
+</p>
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/profile.PNG" width="300px"/>
@@ -44,6 +47,10 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 **2. OnStop:** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
 
 <p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/location.png" width="500px"/>
+</p>
+
+<p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations2.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/locations.png" width="300px"/>
 </p>
@@ -58,6 +65,9 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 **2. OnStop:** En este método se guardan en memoria los géneros escogidos por el usuario por si este decidiera volver posteriormente y realizar algún cambio.
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/genres.png" width="500px"/>
+</p>
 
 <p align="center">
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/genres.png" width="300px"/>
@@ -72,6 +82,9 @@ Si accede como usuario de la aplicación, se le preguntará por las localizacion
 
 **2. OnStop:** En este método la actividad termina la conexión con la base de datos.
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/userlog.png" width="500px"/>
+</p>
 
 <p align="center">
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/userLog.png" width="300px"/>
@@ -86,6 +99,10 @@ Si accede como organización, se le preguntará por información adicional sobre
 **1. OnCreate**:En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
 **2. OnStop:** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/organizationlog.png" width="500px"/>
+</p>
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
