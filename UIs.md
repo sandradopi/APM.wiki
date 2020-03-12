@@ -1,4 +1,4 @@
-En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos e indicar, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo): 
+En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos y, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo): 
 
 ---
 
