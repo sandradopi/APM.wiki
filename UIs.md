@@ -25,7 +25,7 @@ Una vez que el usuario se autentique, se le enseñara una pantalla en la que pod
 ## Componentes y Transiciones
 * **Profile.java:** Se accederá a esta actividad cuando se haga el login de usuario por primera vez para crear un perfil tanto de organización como de usuario. Esta actividad contiene dos botones, uno para crear perfil de organizador y otro para crear el perfil de usuario. Si el usuario pulsa el botón de organización, se creará un Intent para pasar a la actividad OrganizationLog para crear posteriormente un perfil de organización. En el caso de que pulse el botón de usuario, se pasará a una serie de actividades para la creación del perfil de usuario. En primera instancia, el intent creado pasará a la actividad Location.class. 
 
-1.- **OnCreate:** En este método se asigna una variable para los dos botones de la pantalla y se les añaden listeners para cuando el usuario pulse en ellos. 
+1. **OnCreate:** En este método se asigna una variable para los dos botones de la pantalla y se les añaden listeners para cuando el usuario pulse en ellos. 
 
 
 <p align="center">
@@ -37,7 +37,6 @@ Una vez que el usuario se autentique, se le enseñara una pantalla en la que pod
 Si accede como usuario de la aplicación, se le preguntará por las localizaciones y géneros musicales de los eventos de los que queire ser notificado. Además, se le pedirá que añada información adicional para crearle un perfil completo asociado.
 ## Componentes y Transiciones
 * **Location.java:** Se accederá a esta actividad una vez se haya escogido la opción de crear un perfil de tipo usuario. En esta pantalla, el usario escogerá las localidades en las que está interesado. Está compuesta por un AutoComplete buscador, dándole la opción de guardar la localidad de su ubicación actual. En caso de que el usuario pulse la ubicación actual, será preguntado por los permisos para activar GPS y acceder a los datos. A medida que vaya escogiendo localidades, estas iran apareciendo en pantalla, dándole al usuario la opción de pulsarlas para eliminarlas. Finalmente, tendrá un botón para pasar a la siguiente actividad de la creación de perfil que es Genres pasando la información de las localidades para posteriormente guardar toda la información en la base de datos.
-
 1. **OnCreate():** En este método se asignan las variables correspondientes a el AutoCompleteTextView, al que se le asigna un adaptador custom para que siempre aparezca la opción de la coger la ubicación actual del usuario independientemente del texto introducido por el usuario; a las localidades existentes, a los TextView de las localidades y a el boton para ir a la siguiente actividad que va a ser un ImageView. Además, se crean los listeners correspondientes para todos estos elementos.
 
 2. **OnPause():** En este método se deberían guardar en memoria las localidades escogidas por el usuario por si el este decidiera volver a esta actividad a posteriori para realizar algún cambio. Además, deberá de desconectarse del GPS para no seguir haciendo lecturas.
