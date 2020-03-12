@@ -67,6 +67,8 @@ Para mantener el control sobre los géneros seleccionados se utilizará un Array
 
 1.- **OnCreate.** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
 
+2.- **OnPause.** En este método la actividad termina la conexión con la base de datos.
+
 
 <p align="center">
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/userLog.png" width="300px"/>
@@ -74,6 +76,12 @@ Para mantener el control sobre los géneros seleccionados se utilizará un Array
 
 ---
 * Si accede como organización, se le preguntará por información adicional sobre ésta, que será enseñada a los usuarios cuando se les notifique de sus eventos creados.
+
+* **OrganizationLog.java** Actividad a la que se accede pulsando el botón "organización" de la actividad Profile. Esta actividad esta compuesta de unos EditText para rellenar los datos finales del perfil de organizadores. Estos campos son: Nombre del local, usuario, correo, biografía y localización de la organización. A este último, se le añadira una opción de revoger la localización usando la ubicación actual a través del GPS. Si deciden utilizar esta opción, la aplicación pedirá permiso al usuario para acceder a la información de GPS (Si no ha dado permiso ya anteriormente) y recogerá su ubicación actual. Todos los campos deberán ser rellenados para poder avanzar a la siguiente actividad. Cuando todos los campos estén rellenados, el usuario podrá darle al botón "next". Cuando esto ocurra, se creará un servicio para conectarse a la base de datos e insertar un nuevo perfil asociado a este organizador en la tabla de organizadores con toda la información introducida. Una vez creado el organizador, se pasará a la actividad OrgProfile.
+
+1.- **OnCreate.** En este método se asignan todas las variables correspondientes a los EditText que debe de rellenar el usuario y el botón para añadir el usuario a la base de datos y pasar a la siguiente actividad.
+
+2.- **OnPause.** En este método la actividad termina la conexión con la base de datos y se desconecta del GPS si este ha sido utilizado para coger la localización de la organización.
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/orglogin.PNG" width="300px"/>
@@ -133,9 +141,9 @@ Al finalizar la creación del evento, se iniciará un servicio con Firebase, la 
 
 **AjustesUsuario.java** y **AjustesOrganizador.java:** Los usuarios (y organizadores) podrán acceder a los ajustes de su perfil para modificarlos si fuese necesario. La diferencia entre ambas es únicamente la información que se le pide al usuario. 
 
-1. **onCreate():** Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
+1. onCreate(): Los pasos que se siguen en este método son: indicar el diseño xml para esta actividad, y establecer las propiedades de los botones y sus respectivos comportamientos.
 
-2. **onStop():** En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
+2. onStop(): En este método es necesario guardar en memoria los datos mostrados en pantalla si estos han sido modificados, para poder así recuperarlos si la aplicación vuelve al estado "Started".
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/AjustesUsuario.jpeg" width="300px"/>
@@ -144,16 +152,15 @@ Al finalizar la creación del evento, se iniciará un servicio con Firebase, la 
 
 ---
 
+* En el perfil de usuario se mostrarán dos pestañas: eventos próximos y pasados (indicando para estos últimos si ya han sido valorados o no).
+
 **PerfilUsuario.java:** Es la actividad que muestra el perfil de los usuarios. Al hacer click sobre el icono de ajustes, nos enviará a la actividad **AjustesUsuario.java** donde podremos ver y modificar la información relacionada con el usuario. Luego dependiendo del tab que se pulse, se mostrará en la zona de las listas de eventos un fragmento u otro, si toca "Próximos" aparecerá el fragmento **NextEventsFragment.java**, si toca "Pasados" aparecerá el fragmento **PastEventsFragment.java**. Por último, si estamos en "Próximos" y hacemos click en un evento, nos enviará a la actividad **PerfilEvento.java** la cual mostrará la información de un evento que aún no ha tomado lugar, en caso de estar en la pestaña "Pasados" y pulsamos sobre un evento, se nos enviará a la actividad **PerfilEventoFinalizado.java**, que muestra información relacionada con un evento pasado.
-
-1. **OnCreate():** Comenzamos indicando el diseño xml para esta actividad, añadimos la toolbar, establecemos cada página (Eventos Próximos, Eventos Pasados) del viewPager (la lista inferior de la pantalla ) como un Fragmento y por último establecemos las propiedades de los botones y sus respectivos comportamientos.
-
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/UsuarioProfileDiagram.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Proximo.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_Pasados.jpg" width="300px"/>
 </p>
 
 
