@@ -132,8 +132,8 @@ En esta actividad se podrá observar el perfil de un usuario organizador de even
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/UsuarioProfileDiagram.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximoConFragmento.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosconFragmento.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosconFragmento.png" width="300px"/>
 </p>
 
 
