@@ -236,8 +236,19 @@ Haciendo "click" sobre un evento se accede a la vista de información del evento
 
 ## Componentes y transiciones
 
+**PerfilEvento.java:** En esta actividad se muestra el perfil de los eventos con la información de interés para los usuarios normales de la aplicación: nombre y descripción del evento, localización en un mapa y cuenta atrás para el inicio del evento (en caso de estar apuntados a dicho evento). A través del botón superior, los usuarios podrán apuntarse a los eventos, activando el cronómetro y cambiando el estado y apariencia del botón a "apuntado". El mapa utilizado en esta vista para ubicar el evento está presente a través de un fragment (MapSupportFragment).
+
+**PerfilEventoOrganizador.java:** Es la actividad que muestra el perfil de los eventos, pero en este caso con la información necesaria para los usuarios organizadores: aforo y precio de las entradas, nombre y descripción y ubicación en el mapa. El botón para editar un evento, representado a través del icono del lápiz, permite al organizador modificar el precio y el aforo del evento. Del mismo modo que la actividad anterior, ésta dispone de un fragmento para mostrar la ubicación del evento en un mapa (MapSupportFragment).
+
+**PerfilEventoFinalizado.java:** En esta actividad se muestra el perfil de los eventos que ya han tenido lugar, mostrando el nombre y descripción de los mismos, así como una lista de valoraciones aportadas por los usuarios que asistieron. El botón para apuntarse al evento permanecerá inhabilitado, mostrando el mensaje de "finalizado". Esta vista también cuenta con un botón para que los usuarios puedan aportar sus valoraciones. La parte inferior de la vista consiste en la lista de valoraciones, la cual se trata de un fragmento, el **ValorationEventsFragment.java**, que se cargará en el layout previsto para ello a través de la clase **ScoreAdapter.java**.
+
+
+**1. OnCreate():** Todas las actividades anteriores inician este método del mismo modo, esto es, se indica el diseño xml de cada una de ellas y se carga la toolbar. Las actividades de **PerfilEvento.java** y **PerfilEventoOrganizador.java** obtienen la referencia al fragmento del mapa, que utilizarán para ubicar la localización de los eventos en el mismo (sobreescribiendo el método onMapReady). Por su parte, la actividad de **PerfilEventoFinalizado.java** obtiene la referencia del ViewPager en el que se carga el fragmento **ValorationEventsFragment.java** antes comentado. Finalmente, todas las actividades añaden un método onClick para los distintos botones que contienen, con el comportamiento de dichos botones.
+
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/EventProfileTransitions.png" width="600px"/>
+</p>
+<p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento-organizador.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento-finalizado.png" width="300px"/>
