@@ -12,7 +12,9 @@ En esta actividad se muestra el logo de la aplicación y además se podrá lleva
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Login.png" width="500px"/>
 </p>
+
 ### UIs
+
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/Login1.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/LoginGoogle.png" width="300px"/>
@@ -57,7 +59,9 @@ En esta actividad se podrá observar el perfil de un usuario organizador de even
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Perfil.png" width="500px"/>
 </p>
+
 ### UIs
+
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag1.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag2.png" width="300px"/>
