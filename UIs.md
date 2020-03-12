@@ -171,6 +171,8 @@ Los usuarios pueden hacer búsquedas por el nombre del evento y por la ubicació
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/MenuDrawerActivity.png" width="500px"/>
 </p>
 
+
+## UIs
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_organizador.png" width="300px"/>
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/menu_usuario.png" width="300px"/>
