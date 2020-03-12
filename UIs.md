@@ -1,4 +1,4 @@
-En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos e indicar, si es el caso, los fragmentos por los que está formado el componente: 
+En esta sección se van a añadir el diseño de las pantallas realizadas desde el editor de UIs de Android Studio, su división teórica en componentes de la App, la relación entre ellos e indicar, si es el caso, los fragmentos por los que está formado el componente (estos en los diagramas se representarán de color rojo): 
 
 * **Login.java:** Es la actividad que va a permitir al usuario loguearse en el sistema a través de Google o Facebook. Esta actividad te redirige a un pop-up de Google para rellenar tus datos en caso de elegir esa opción, o a la página de Facebook, donde una vez logueado, este vuelve a la aplicación. Si es la primera vez que el usuario accede a nuestra aplicación, este será enviado a la actividad **Profile.java**. 
 
