@@ -14,6 +14,7 @@ En esta Actividad para poder utilizar los siguientes fragmentos se han tenido qu
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag3.png" width="300px"/>
 </p>
 En cuanto al fragmento que visualiza un diálogo con datos básicos del organizador, se han llevado a cabo los siguientes cambios:
+
 1. Se ha creado la clase **OrganizerInfoDialog.java** que extiende de DialogFragment.
 2. Devolvemos el el FragmentManager para interactuar con el fragmento asociado con la actividad.
 3. Al la operación _**dialogo.show()**_ le pasamos el FragmentManager, de esta forma cada vez que se pulse el botón, este mostrará el dialogo, que ha sido implementado como un fragmento.
