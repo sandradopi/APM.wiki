@@ -5,8 +5,8 @@ En esta Actividad para poder utilizar los fragmentos se han tenido que realizar 
  * En caso de pulsar "PASADOS" -> **PastEventsFragmentOrg.java**
  * En caso de pulsar "VALORACIONES" -> **EventsRatingsFragment.java**
 2. Cada uno de los Fragmentos citados anteriormente extiende de la clase **Fragment**.
-3. Establezca el PagerAdapter que proporcionará las vistas: _viewPager.setAdapter(sectionsPagerAdapter);_
-4. Y finalmente hacemos que los cambios en el TabLayout se reflejen automáticamente en el ViewPager: _tabs.setupWithViewPager(viewPager);_
+3. Establezca el PagerAdapter que proporcionará las vistas: **_viewPager.setAdapter(sectionsPagerAdapter);_**
+4. Y finalmente hacemos que los cambios en el TabLayout se reflejen automáticamente en el ViewPager: **_tabs.setupWithViewPager(viewPager);_**
 
 <p align="center">
  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/OrgFrag1.png" width="300px"/>
