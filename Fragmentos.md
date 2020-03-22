@@ -1,5 +1,5 @@
 ## OrganizerProfileActivity.java
-En esta Actividad para poder utilizar los fragmentos a continuación, se han llevado a cabo los siguientes cambios:
+En esta Actividad para poder utilizar los fragmentos se han tenido que realizar los siguientes cambios:
 1. Se ha creado un **FragmentPagerAdapter** que va a permitir representar cada página de los diferentes Tabs como un Fragmento. Dependiendo en que Tab se pulse, se mostrarán los siguientes Fragmentos:
  *  En caso de pulsar "PRÓXIMOS" -> **NextEventsFragmentOrg** 
  * En caso de pulsar "PASADOS" -> **PastEventsFragmentOrg**
