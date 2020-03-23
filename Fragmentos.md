@@ -25,7 +25,7 @@ En cuanto al fragmento que visualiza un diálogo con datos básicos del organiza
 </p>
 
 ## UserProfileActivity.java
-En esta Actividad para poder utilizar los siguientes fragmentos se han tenido que realizar los siguientes cambios:
+En esta Actividad para poder utilizar los siguientes fragmentos se han tenido que realizar los siguientes cambios (mismo proceso que en la actividad previa (**OrganizerProfileActivity.java**):
 1. Se ha creado una clase **SectionsPagerAdapter.java** que extiende de FragmentPagerAdapter que permite representar cada página de los diferentes Tabs como un Fragmento. Dependiendo en que Tab se pulse, se mostrarán los siguientes Fragmentos:
  *  En caso de pulsar "PRÓXIMOS" -> **NextEventsFragment.java** 
  * En caso de pulsar "PASADOS" -> **PastEventsFragment.java**
