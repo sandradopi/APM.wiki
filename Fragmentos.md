@@ -23,3 +23,17 @@ En cuanto al fragmento que visualiza un diálogo con datos básicos del organiza
 
 
 </p>
+
+## UserProfileActivity.java
+En esta Actividad para poder utilizar los siguientes fragmentos se han tenido que realizar los siguientes cambios:
+1. Se ha creado una clase **SectionsPagerAdapter.java** que extiende de FragmentPagerAdapter que permite representar cada página de los diferentes Tabs como un Fragmento. Dependiendo en que Tab se pulse, se mostrarán los siguientes Fragmentos:
+ *  En caso de pulsar "PRÓXIMOS" -> **NextEventsFragment.java** 
+ * En caso de pulsar "PASADOS" -> **PastEventsFragment.java**
+2. Cada uno de los Fragmentos citados anteriormente extiende de la clase **Fragment**.
+3. Establezca el PagerAdapter que proporcionará las vistas: **_viewPager.setAdapter(sectionsPagerAdapter);_**
+4. Y finalmente hacemos que los cambios en el TabLayout se reflejen automáticamente en el ViewPager: **_tabs.setupWithViewPager(viewPager);_**
+
+<p align="center">
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
+</p>
