@@ -34,6 +34,6 @@ En esta Actividad para poder utilizar los siguientes fragmentos se han tenido qu
 4. Y finalmente hacemos que los cambios en el TabLayout se reflejen automáticamente en el ViewPager: **_tabs.setupWithViewPager(viewPager);_**
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
 </p>
