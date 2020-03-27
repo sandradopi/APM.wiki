@@ -3,6 +3,7 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/Login.png" width="500px"/>
 </p>
+
 ## activity_organizer_profile.xml
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/PerfilOrg.png" width="500px"/>
