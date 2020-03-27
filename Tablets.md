@@ -5,6 +5,6 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
 </p>
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/PerfilOrg.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/dialog.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/dialog.png" width="300px"/>
 </p>
 
