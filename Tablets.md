@@ -9,6 +9,11 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/PerfilOrg.png" width="500px"/>
 </p>
 
+## activity_user_profile.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/userProfile_land.jpeg" width="500px"/>
+</p>
+
 ## dialog_organizer_info.xml
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/dialog.png" width="500px"/>
