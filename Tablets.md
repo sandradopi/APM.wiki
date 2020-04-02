@@ -55,3 +55,18 @@ En estas dos pantallas se han utilizado dos fragments: el fragment del mapa prov
 </p>
 
 En esta pantalla el único cambio que se ha realizado con respecto a la visualización en vertical es la disposición de los elementos: el fragmento del mapa, en lugar de situarse en la zona inferior de la pantalla, se sitúa en el margen derecho.
+
+## activity_event_info.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/event_info_land.jpeg" width="500px"/>
+</p>
+
+## activity_organizer_event_info.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/event_info_organiser_land.jpeg" width="500px"/>
+</p>
+
+## activity_finished_event_ingo.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/event_finalized_land.jpeg" width="500px"/>
+</p>
