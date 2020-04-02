@@ -26,7 +26,7 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
 </p>
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_tablet_landscape.png" width="500px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_tablet_landscape.png" width="700px"/>
 </p>
 
 
