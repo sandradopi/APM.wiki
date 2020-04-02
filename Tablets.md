@@ -5,6 +5,17 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/Login.png" width="500px"/>
 </p>
 
+## activity_greetings.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/greetings.png" width="500px"/>
+</p>
+
+## activity_genres.xml
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/genres1.png" width="500px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/genres2.png" width="500px"/>
+</p>
+
 ## activity_organizer_profile.xml
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/PerfilOrg.png" width="500px"/>
