@@ -37,3 +37,17 @@ En esta Actividad para poder utilizar los siguientes fragmentos se han tenido qu
 <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_ProximosConFragmento.jpg" width="300px"/>
  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/PerfilUsuario_PasadosConFragmento.png" width="300px"/>
 </p>
+
+## EventInfoActiviy.java
+
+Para poder añadir la información del evento como un fragmento:
+
+1. Se ha creado la clase EventoInfoFragment.java
+2. Y su correspondiente layout fragment_event_info.xml
+3. Se ha añadido este fragmento a la actividad Perfil Evento
+4. También se ha añadido a la vista en Landscape de la actividad Eventos Recomendados
+
+<p align="center">
+<img src="https://github.com/sandradopi/APM/blob/master/DOC//Landscapes/RecomendadosLandscape.png" width="300px"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
+</p>
