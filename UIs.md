@@ -229,7 +229,7 @@ Los usuarios también podrán acceder a un listado de eventos recomendados para 
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Transiciones/Recomendados.png" width="500px"/>
 </p>
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/recomendados.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/Recomendados.png" width="300px"/>
 </p>
 
 
