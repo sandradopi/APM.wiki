@@ -48,11 +48,11 @@ Para poder añadir la información del evento como un fragmento:
 4. También se ha añadido a la vista en Landscape de la actividad Eventos Recomendados
 
 <p align="center">
-<img src="https://github.com/sandradopi/APM/blob/master/DOC//Landscapes/RecomendadosLandscape.png" width="300px"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC//Landscapes/RecomendadosLandscape.png" />
 </p>
 
 <p align="center">
-<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png"/>
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
 </p>
 
 
