@@ -49,5 +49,10 @@ Para poder añadir la información del evento como un fragmento:
 
 <p align="center">
 <img src="https://github.com/sandradopi/APM/blob/master/DOC//Landscapes/RecomendadosLandscape.png" width="300px"/>
-<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png" width="300px"/>
 </p>
+
+<p align="center">
+<img src="https://github.com/sandradopi/APM/blob/master/DOC/UIs/perfil-evento.png"/>
+</p>
+
+
