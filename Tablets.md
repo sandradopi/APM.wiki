@@ -18,3 +18,19 @@ En este apartado se incluirán las pantallas que se han tenido que modificar par
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/dialog.png" width="500px"/>
 </p>
+
+
+## activity_search.xml (Tablet)
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_tablet_vertical.jpg" width="500px"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_tablet_landscape.jpg" width="500px"/>
+</p>
+
+
+## activity_search.xml (Móvil apaisado)
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_phone_landscape.jpg" width="500px"/>
+</p>
