@@ -37,3 +37,5 @@ En estas dos pantallas se han utilizado dos fragments: el fragment del mapa prov
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Landscapes/search_activity_phone_landscape.jpg" width="500px"/>
 </p>
+
+En esta pantalla el único cambio que se ha realizado con respecto a la visualización en vertical es la disposición de los elementos: el fragmento del mapa, en lugar de situarse en la zona inferior de la pantalla se sitúa en el margen derecho.
