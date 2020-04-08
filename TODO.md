@@ -11,3 +11,4 @@
 
 ### Bugs
  - Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
+ - Parece que CountDownLatch no funciona.
