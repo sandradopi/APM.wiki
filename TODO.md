@@ -4,3 +4,4 @@
  - Recuperación de datos de usuarios y organizador
  - Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - Autocomplete del buscador del mapa de eventos de Morano.
+ - Guardar datos más largos en el archivo JSON, como la biografía.
