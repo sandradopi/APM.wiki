@@ -1,6 +1,6 @@
-## Prioritario
+### Prioritario
  
-## General
+### General
 - Añadir en ajustes: cambiar los géneros del usuarios y localidades
  - Meter la foto del cartel del evento y meter el tipo de género del evento
  - Valorar el evento y meter estrellas en las valoraciones y en la media del evento.
