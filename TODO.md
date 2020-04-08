@@ -1,4 +1,5 @@
 ### Prioritario
+ - Carga de la información propia del evento cuando lo seleccionas de alguna de las listas donde se muestra.
  
 ### General
  - Meter la foto del cartel del evento y meter el tipo de género del evento
