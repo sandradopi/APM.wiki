@@ -12,6 +12,6 @@
  - Spinner al cargar los recomendados.
  - Modificar lo de la carga de recomendados para que en lugar de coger todos coja unos que cumplan unos ciertos requisitos. 
 
-### Bugs
+### _Bugs_
  - Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
  - Parece que CountDownLatch no funciona.
