@@ -8,3 +8,6 @@
  - Autocomplete del buscador del mapa de eventos de Morano.
  - Guardar datos más largos en el archivo JSON, como la biografía.
  - Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
+
+### Bugs
+ - Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
