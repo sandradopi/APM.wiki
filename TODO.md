@@ -1,5 +1,6 @@
 ### Prioritario
- - Carga de la información propia del evento cuando lo seleccionas de alguna de las listas donde se muestra.
+ - Carga de la información propia del evento cuando lo seleccionas de alguna de las listas donde se muestra (hecho solo parcialmente en eventos recomendados).
+ - Quitar todos los elementos estáticos y sustituirlos por los datos reales.
  
 ### General
  - Meter la foto del cartel del evento y meter el tipo de género del evento
