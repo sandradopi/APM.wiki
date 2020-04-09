@@ -10,7 +10,8 @@
  - Guardar datos más largos en el archivo JSON, como la biografía.
  - Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - Spinner al cargar los recomendados.
- - Modificar lo de la carga de recomendados para que en lugar de coger todos coja unos que cumplan unos ciertos requisitos. 
+ - Modificar lo de la carga de recomendados para que en lugar de coger todos coja unos que cumplan unos ciertos requisitos.
+ - La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo.
 
 ### _Bugs_
  - Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
