@@ -13,6 +13,7 @@
  - Spinner al cargar los recomendados.
  - Modificar lo de la carga de recomendados para que en lugar de coger todos coja unos que cumplan unos ciertos requisitos.
  - La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 17).
+ - Quitar cronómetro.
 
 ### _Bugs_
  - Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
