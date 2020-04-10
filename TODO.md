@@ -5,7 +5,8 @@
  - Deseleccionar Localidades.
  - Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
  - Completar la búsqueda de los eventos recomendados.
- - Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string.  
+ - Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string.
+ - AsyncTask (o algo así) para el mapa.
  
 ### General
  - Meter la foto del cartel del evento y meter el tipo de género del evento
@@ -14,9 +15,9 @@
  - Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - Autocomplete del buscador del mapa de eventos.
  - Guardar datos más largos en el archivo JSON, como la biografía.
- - Spinner al cargar los recomendados.
+ - Spinner (?) al cargar los recomendados.
  - Modificar lo de la carga de recomendados para que en lugar de coger todos coja unos que cumplan unos ciertos requisitos.
- - La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 17).
+ - La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19).
  - Quitar cronómetro.
 
 ### _Bugs_
