@@ -1,5 +1,5 @@
 ### Prioritario
- - *Quitar todos los elementos estáticos y sustituirlos por los datos reales.*
+ - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador.
  - _Morano_: Redactar lo de la wiki de AsyncTask para todas las llamadas a la base de datos con un ejemplo.
@@ -7,7 +7,7 @@
  - _Sandra_: Los datos que queden de EventInfo (ver OrganizerEventInfo).
  - _Sandra_: Añadir tabla de organizadores a la base de datos.
  - _Dani_: Modificar lo de recomendados en el EventDAO.
- - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19).
+ - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
  - _Dani_: Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
  - _Josefina_: Ajustes dinámicos.
  - _Josefina_: Deseleccionar Localidades.
@@ -15,11 +15,11 @@
 
 ### General
  - _Estela_: Meter la foto del cartel del evento y meter el tipo de género del evento
- - _Estela_: Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
+ - _Estela_: (Poco prioritario) Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
+ - _Estela_: Spinner (?) al cargar los recomendados.
  - _Manu_: Lo del mapa.
  - _Manu_: Quitar cronómetro.
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento.
- - _Estela_: Spinner (?) al cargar los recomendados.
 
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
