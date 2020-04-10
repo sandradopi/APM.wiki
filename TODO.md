@@ -14,9 +14,9 @@
  - _Josefina_: Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
 
 ### General
- - _Manu_: Lo del mapa.
  - _Estela_: Meter la foto del cartel del evento y meter el tipo de género del evento
  - _Estela_: Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
+ - _Manu_: Lo del mapa.
  - _Manu_: Quitar cronómetro.
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento.
  - _Estela_: Spinner (?) al cargar los recomendados.
