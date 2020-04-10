@@ -2,6 +2,10 @@
  - Carga de la información propia del evento cuando lo seleccionas de alguna de las listas donde se muestra (hecho solo parcialmente en eventos recomendados).
  - Quitar todos los elementos estáticos y sustituirlos por los datos reales.
  - Pensar si finalmente se van a dividir en dos tablas distintas organizadores y usuarios.
+ - Deseleccionar Localidades.
+ - Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
+ - Completar la búsqueda de los eventos recomendados.
+ - Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string.  
  
 ### General
  - Meter la foto del cartel del evento y meter el tipo de género del evento
