@@ -11,6 +11,7 @@
  - _Josefina_: Ajustes dinámicos.
  - _Josefina_: Deseleccionar Localidades.
  - _Josefina_: Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
+ - _Josefina_: Borrar rueda de ajustes y acceder solo mediante el menu.
 
 ### General
  - _Estela_: Meter la foto del cartel del evento y meter el tipo de género del evento
