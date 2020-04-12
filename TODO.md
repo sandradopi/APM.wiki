@@ -24,6 +24,7 @@
 ### Pendientes de modificación
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
+- Que siga logueada y no me mande crear otra cuenta cuando salgo de la app.
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
