@@ -3,8 +3,6 @@
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador.
  - _Morano_: Redactar lo de la wiki de AsyncTask para todas las llamadas a la base de datos con un ejemplo.
- - _Sandra_: Listados del usuario y del organizador.
- - _Sandra_: Los datos que queden de EventInfo (ver OrganizerEventInfo).
  - _Dani_: Modificar lo de recomendados en el EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
  - _Dani_: Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
@@ -14,7 +12,7 @@
  - _Josefina_: Borrar rueda de ajustes y acceder solo mediante el menu.
 
 ### General
- - _Estela_: Meter la foto del cartel del evento y meter el tipo de género del evento
+ - _Estela_: Meter la foto del cartel del evento, entrada para añadir descripción del evento y meter el tipo de género del evento.
  - _Estela_: (Poco prioritario) Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - _Estela_: Spinner (?) al cargar los recomendados.
  - _Manu_: Lo del mapa.
@@ -24,7 +22,6 @@
 ### Pendientes de modificación
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
-- Que siga logueada y no me mande crear otra cuenta cuando salgo de la app.
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
