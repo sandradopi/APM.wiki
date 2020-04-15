@@ -10,8 +10,8 @@
  - _Josefina_: Deseleccionar Localidades.
  - _Josefina_: Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
  - _Josefina_: Borrar rueda de ajustes y acceder solo mediante el menu.
-
  - Una vez que se crea un evento y se vuelva hacia atrás para volver al perfil, que se actualice la lista con el evento creado.
+ - *Por alguna razón extraña* NextEventFragmenOrg no se utiliza para la lista de eventos del organizador, si no que utiliza NextEventFragment. Mirar si es que simplemente no se usa y hay que cambiarla o si esta intercambiada con NextEventFragment y hay que cambiar el nombre de cada clase.
 
 ### General
  - _Estela_: Meter la foto del cartel del evento, entrada para añadir descripción del evento y meter el tipo de género del evento.
