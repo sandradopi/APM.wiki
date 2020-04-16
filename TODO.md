@@ -1,3 +1,6 @@
+s { text-decoration:none; }
+s { color: green }
+
 ### Prioritario
  - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
@@ -27,6 +30,6 @@
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
 *  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**
 
-<span style="color:green">Bugs solucionados</span>
+## ~~Bugs solucionados~~
 * **Recomendados sale lista vacía a alguno y a otros no**: esto sucedía a causa de la implementación de la comprobación; se ha pasado todo a comprobaciones con `contains`.
 *  Mirar pantalla tablet recomendados
