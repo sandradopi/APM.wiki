@@ -57,11 +57,9 @@ Para entender correctamente la aplicación de las tareas asíncronas a esta situ
 
 **Servicios**. Como capa de abstracción superior a los DAOs utilizamos servicios, que pueden hacer uso de distintos DAOs y contienen la lógica de las operaciones más complejas.
 
-Con los DAOs y los servicios, la mayor parte del flujo de ejecución para la comunicación con la base de datos es el siguiente: desde una actividad, cuando hay una necesidad de información o es necesaria una actualización de la misma, se hace una llamada a un servicio; después, este servicio se encarga de llamar a los métodos necesarios de uno o más DAOs, implementando la lógica de la petición o actualización, y devolver después el resultado a la actividad. Los DAOs, como punto de acceso a la base de datos, son los encargados de procesar la información de una forma adecuada, actualizando un cierto elemento o descargando la información de aquellos que se desee.
+Con los DAOs y los servicios, la mayor parte del flujo de ejecución para la comunicación con la base de datos es el siguiente: desde una actividad, cuando hay una necesidad de información o es necesaria una actualización de la misma, se hace una llamada a un servicio; después, este servicio se encarga de llamar a los métodos necesarios de uno o más DAOs (implementando la lógica de la petición o actualización) y devolver después el resultado a la actividad. Los DAOs, como punto de acceso a la base de datos, son los encargados de procesar la información de una forma adecuada, actualizando un cierto elemento o descargando la información de aquellos elementos que se desee.
 
-Un ejemplo de código que sigue esta lógica de funcionamiento es el código utilizado para añadir un usuario como asistente a un evento, que se muestra a continuación.
-
-Para hacer esto, lo primero que se utiliza es una tarea asíncrona, por los motivos anteriormente comentados. Esta tarea es la siguiente:
+Un ejemplo de código que sigue esta lógica de funcionamiento es el código utilizado para añadir un usuario como asistente a un evento (como se ha comentado, se podrían incluir más ejemplos, pero las ideas y el funcionamiento serían los mismos). Para realizar esta operación, lo primero que se utiliza es una tarea asíncrona, por los motivos anteriormente comentados. Esta tarea es la siguiente:
 ```Java
     AttendeeService attendeeService= new AttendeeService();
 
