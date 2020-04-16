@@ -4,7 +4,7 @@ s { color: green }
 ### Prioritario
  - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
- - _Morano_: Actividad de buscador.
+ - _Morano_: Actividad de buscador. Lo del mapa.
  - Comprobar fecha en recomendados del EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
  - _Josefina_: Deseleccionar Localidades.
@@ -15,7 +15,6 @@ s { color: green }
  - _Estela_: Meter la foto del cartel del evento, entrada para añadir descripción del evento y meter el tipo de género del evento.
  - _Estela_: (Poco prioritario) Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - _Estela_: Spinner (?) al cargar los recomendados.
- - _Manu_: Lo del mapa.
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 
 ### Pendientes de modificación
