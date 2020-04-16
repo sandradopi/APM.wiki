@@ -28,3 +28,4 @@
  -_Estela_: Mirar pantalla tablet recomendados
  -_Todos_: Recomendados sale lista vacía a alguno y a otros no
  -_Todos_: Peta al pulsar en generos en ajustes
+ -_Todos_: *COMO PASAR RECOMENDADOS PETA EN SETTINGS*
