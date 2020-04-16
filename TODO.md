@@ -28,3 +28,4 @@
 *  _Estela_: Mirar pantalla tablet recomendados
 * **Recomendados sale lista vacía a alguno y a otros no**
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
+*  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**
