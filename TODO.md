@@ -24,9 +24,9 @@
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
-*  _Estela_: Mirar pantalla tablet recomendados
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
 *  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**
 
 ### _Bugs_ solucionados
 * **Recomendados sale lista vacía a alguno y a otros no**: esto sucedía a causa de la implementación de la comprobación; se ha pasado todo a comprobaciones con `contains`.
+*  Mirar pantalla tablet recomendados
