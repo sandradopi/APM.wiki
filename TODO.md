@@ -26,3 +26,4 @@
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
  -_Estela_: Mirar pantalla tablet recomendados
+ -_Todos_: Recomendados sale lista vacía a alguno y a otros no
