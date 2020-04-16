@@ -47,4 +47,13 @@ El contexto en el que se utiliza es el siguiente, dentro de la clase `IOFiles`, 
 Esta función es llamada desde la actividad `SplashActivity` y desde las actividades de creación de cuenta `OrganizerLogActivity` y `UserLogActivity`.
 
 
-## Conexión con la base de datos para la recuperación o actualización de la información
+## Acceso a la base de datos para la recuperación o actualización de la información
+
+El segundo caso en el que hacemos uso de AsyncTasks es en el acceso a la base de datos Firebase (Realtime Database). Los motivos para ello son similares a los del caso anterior: como la resuperación o actualización de la información de la base de datos requiere transmitir datos a través de la red, y como puede haber algunas peticiones que impliquen un tiempo de tardanza significativo, se realiza la ejecución de estas peticiones en segundo plano, mostrando la información en el momento en el que esta esté disponible.
+
+Para entender correctamente la aplicación de las tareas asíncronas a esta situación, antes es necesario exponer aquí brevemente cuáles son la estructura y el proceso planteados, en nuestra aplicación, para comunicación con la base de datos.
+
+**_Data Transfer Objects_**. Para abstraer el funcionamiento concreto de la base de datos de las actividades de la aplicación, utilizamos DAOs (Data Transfer Objects). Estos objetos disponen de los métodos necesarios para recuperar la información necesaria en cada caso (p. ej. eventos recomendados) y devolverla de una forma adecuada, comprensible para las actividades (p. ej. objeto del tipo Event).
+
+**Servicios**. Como capa de abstracción superior a los DAOs utilizamos servicios, que pueden hacer uso de distintos DAOs y contienen la lógica de las operaciones más complejas.
+
