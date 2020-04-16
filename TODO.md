@@ -23,7 +23,7 @@ s { color: green }
 - Poder Editar un evento
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
- - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
+ - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
 
