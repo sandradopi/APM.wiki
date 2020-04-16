@@ -95,7 +95,7 @@ Para hacer esto, lo primero que se utiliza es una tarea asíncrona, por los moti
 ```
 Lo más relevante aquí es la llamada que se hace al servicio para añadir al usuario como asistente: `attendeeService.createAttendee(currentUser.getUid(), eventSelect.getId());`.
 
-Este método hace uso del DAO `AttendeeDAO`, y es el que se muestra aquí debajo:
+Este método hace uso del DAO `AttendeeDAO`, y es el que se muestra aquí abajo:
 ```Java
     public boolean createAttendee(String idUser, String idEvent) {
 
