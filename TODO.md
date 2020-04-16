@@ -26,7 +26,6 @@
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta.
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
  -_Estela_: Mirar pantalla tablet recomendados
- -_Todos_: Recomendados sale lista vacía a alguno y a otros no
- -_Todos_: Peta al pulsar en generos en ajustes
-
- -_Todos_: COMO PASAR RECOMENDADOS PETA EN SETTING
+ * Recomendados sale lista vacía a alguno y a otros no
+*  Peta al pulsar en generos en ajustes
+*  COMO PASAR RECOMENDADOS PETA EN SETTING
