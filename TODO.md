@@ -30,6 +30,6 @@ s { color: green }
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
 *  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**
 
-## ~~Bugs solucionados~~
+## _Bugs_ solucionados
 * **Recomendados sale lista vacía a alguno y a otros no**: esto sucedía a causa de la implementación de la comprobación; se ha pasado todo a comprobaciones con `contains`.
 *  Mirar pantalla tablet recomendados
