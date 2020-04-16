@@ -1,6 +1,3 @@
-s { text-decoration:none; }
-s { color: green }
-
 ### Prioritario
  - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
