@@ -7,7 +7,6 @@ s { color: green }
  - _Morano_: Actividad de buscador.
  - Comprobar fecha en recomendados del EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
- - _Dani_: Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
  - _Josefina_: Deseleccionar Localidades.
  - _Josefina_: Localidades no repetidas cuando se crea la cuenta.
  - Una vez que se crea un evento y se vuelva hacia atrás para volver al perfil, que se actualice la lista con el evento creado.
