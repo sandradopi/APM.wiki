@@ -5,9 +5,44 @@ En nuestra aplicación se utilizan las AsyncTasks para dos cuestiones principale
 
 Uno de los usos más comunes de las AsyncTasks es para la descarga de archivos. Este hecho se debe a que, si se hiciera una descarga en primer plano, el tiempo de respuesta de la aplicación dependería directamente de la velocidad de la red, algo que no es, en muchos casos, estable. Una velocidad lenta podría dar lugar a un «congelamiento» de la interfaz, es decir, a que no se visualizaran de forma inmediata las respuestas a las acciones del usuario, precisamente por estar la aplicación ocupada con la descarga. Por el contrario, cuando esta descarga se hace en segundo plano, se consigue que el usuario pueda continuar interactuando con la interfaz de forma normal, mostrando los datos en el momento en que estos están disponibles (se hayan descargado).
 
-Este enfoque es el que hemos aplicado para la **descarga de la foto de perfil del usuario**. Debido a que en la gran mayoría de las pantallas se muestra esta foto, hemos considerado conveniente, en lugar de descargarla todas las veces que fuera necesario, hacerlo únicamente al iniciar la aplicación, en la pantalla de carga o _splash screen_ (hemos considerado esta frecuencia para asegurar que si el usuario actualiza su foto de perfil, esta actualización se vea adecuadamente reflejada en la aplicación). Así, todas las situaciones posteriores en que sea necesario mostrar esta fotografía, esta será leída directamente del almacenamiento permanente.
+Este enfoque es el que hemos aplicado para la **descarga de la foto de perfil del usuario**. Debido a que en la gran mayoría de las pantallas se muestra esta foto, hemos considerado conveniente, en lugar de descargarla todas las veces que fuera necesario, hacerlo únicamente al crear una cuenta y al iniciar la aplicación, en la pantalla de carga o _splash screen_ (hemos considerado esta frecuencia para asegurar que si el usuario actualiza su foto de perfil, esta actualización se vea adecuadamente reflejada en la aplicación). Así, todas las situaciones posteriores en que sea necesario mostrar esta fotografía, esta será leída directamente del almacenamiento permanente.
 
-El código 
+El código utilizado para hacer la descarga es el siguiente:
+
+```Java
+public class BitmapDownloaderTask extends AsyncTask<String, Void, Bitmap> {
+
+    @Override
+    protected Bitmap doInBackground(String... urls) {
+        URL url = null;
+        Bitmap image = null;
+        try {
+            url = new URL(urls[0]);
+            image = BitmapFactory.decodeStream(url.openConnection().getInputStream());
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return image;
+    }
+}
+```
+
+El contexto en el que se utiliza es el siguiente:
+
+```Java
+    public static void downloadSaveBmp(Uri url, Context applicationContext) {
+        Bitmap bmp = null;
+        try {
+            bmp = new BitmapDownloaderTask().execute(url.toString()).get();
+        } catch (ExecutionException e) {
+            e.printStackTrace();
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        IOFiles.saveToInternalStorage(bmp, applicationContext);
+    }
+```
 
 
 ## Conexión con la base de datos
