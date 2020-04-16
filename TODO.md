@@ -14,7 +14,6 @@
  - _Estela_: (Poco prioritario) Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - _Estela_: Spinner (?) al cargar los recomendados.
  - _Manu_: Lo del mapa.
- - _Manu_: Quitar cronómetro. (done)
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 
 ### Pendientes de modificación
