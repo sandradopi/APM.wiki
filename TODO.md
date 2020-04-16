@@ -2,7 +2,6 @@
  - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador.
- - _Morano_: Redactar lo de la wiki de AsyncTask para todas las llamadas a la base de datos con un ejemplo.
  - _Dani_: Modificar lo de recomendados en el EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
  - _Dani_: Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
