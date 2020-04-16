@@ -27,5 +27,4 @@
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
  -_Estela_: Mirar pantalla tablet recomendados
 * **Recomendados sale lista vacía a alguno y a otros no**
-*  **Peta al pulsar en géneros en ajustes**
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
