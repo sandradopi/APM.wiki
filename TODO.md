@@ -27,6 +27,6 @@
 *  **COMO PASAR RECOMENDADOS PETA EN SETTING**
 *  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**
 
-### <span style="color:blue">_Bugs_ solucionados</span>
+### <span style="color:green">Bugs solucionados</span>
 * **Recomendados sale lista vacía a alguno y a otros no**: esto sucedía a causa de la implementación de la comprobación; se ha pasado todo a comprobaciones con `contains`.
 *  Mirar pantalla tablet recomendados
