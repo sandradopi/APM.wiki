@@ -3,6 +3,11 @@ En nuestra aplicación se utilizan las AsyncTasks para dos cuestiones principale
 
 ## Descarga de archivos
 
+Uno de los usos más comunes de las AsyncTasks es para la descarga de archivos. Este hecho se debe a que, si se hiciera una descarga en primer plano, el tiempo de respuesta de la aplicación dependería directamente de la velocidad de la red, algo que no es, en muchos casos, estable. Una velocidad lenta podría dar lugar a un «congelamiento» de la interfaz, es decir, a que no se visualizaran de forma inmediata las respuestas a las acciones del usuario, precisamente por estar la aplicación ocupada con la descarga. Cuando esta descarga se hace en segundo plano, se consigue que el usuario pueda seguir interactuando con la interfaz de forma normal, mostrando los datos cuando estos estén disponibles (se hayan descargado).
+
+```python
+a
+```
 
 
 
