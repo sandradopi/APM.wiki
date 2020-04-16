@@ -6,10 +6,7 @@
  - _Dani_: Modificar lo de recomendados en el EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
  - _Dani_: Al añadir las localizaciones, la flecha de siguiente se convierte en un punto pequeño raro.
- - _Josefina_: Ajustes dinámicos.
  - _Josefina_: Deseleccionar Localidades.
- - _Josefina_: Que al seleccionar localidades ya seleccionadas anteriormente que no aparezcan otra vez.
- - _Josefina_: Borrar rueda de ajustes y acceder solo mediante el menu.
  - Una vez que se crea un evento y se vuelva hacia atrás para volver al perfil, que se actualice la lista con el evento creado.
  - Por alguna razón extraña NextEventFragmenOrg no se utiliza para la lista de eventos del organizador, si no que utiliza NextEventFragment. Mirar si es que simplemente no se usa y hay que cambiarla o si esta intercambiada con NextEventFragment y hay que cambiar el nombre de cada clase.
 
