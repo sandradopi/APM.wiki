@@ -27,7 +27,7 @@ public class BitmapDownloaderTask extends AsyncTask<String, Void, Bitmap> {
 }
 ```
 
-El contexto en el que se utiliza es el siguiente, dentro de la clase IOFiles, que contiene algunas funciones necesarias para la manipulación de distintos archivos:
+El contexto en el que se utiliza es el siguiente, dentro de la clase `IOFiles`, que contiene algunas funciones necesarias para la manipulación de distintos archivos:
 
 ```Java
     public static void downloadSaveBmp(Uri url, Context applicationContext) {
@@ -43,6 +43,8 @@ El contexto en el que se utiliza es el siguiente, dentro de la clase IOFiles, qu
         IOFiles.saveToInternalStorage(bmp, applicationContext);
     }
 ```
+
+Esta función es llamada desde la actividad `SplashActivity` y desde las actividades de creación de cuenta `OrganizerLogActivity` y `UserLogActivity`.
 
 
 ## Conexión con la base de datos
