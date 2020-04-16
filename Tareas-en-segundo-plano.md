@@ -27,7 +27,7 @@ public class BitmapDownloaderTask extends AsyncTask<String, Void, Bitmap> {
 }
 ```
 
-El contexto en el que se utiliza es el siguiente:
+El contexto en el que se utiliza es el siguiente, dentro de la clase IOFiles, que contiene algunas funciones necesarias para la manipulación de distintos archivos:
 
 ```Java
     public static void downloadSaveBmp(Uri url, Context applicationContext) {
