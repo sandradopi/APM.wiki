@@ -2,7 +2,7 @@
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador. Lo del mapa.
  - Comprobar fecha en recomendados del EventDAO.
- - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
+ - **_Sandra_:**Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
  - IndexOn, se trae todos los recomendados (?)
  - Tabla fotos
 
