@@ -14,8 +14,8 @@
 * **_Estela:_** Poner bonico el dialogo de la info del organizador
 
 ### Pendientes de modificación
-- Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
-- Notificaciones
+-**_ Josefina: _**Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
+- **_Morano:_** Notificaciones
 
 ### _Bugs_
  - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
