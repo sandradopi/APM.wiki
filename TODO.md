@@ -4,7 +4,7 @@
  - Comprobar fecha en recomendados del EventDAO.
  - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
  - IndexOn, se trae todos los recomendados (?)
- - **_Sandra_**: Tabla fotos
+ - **_Sandra_**: Tabla fotos y cargar solo las fotos en eventInfo
 
 
 ### General
