@@ -14,8 +14,8 @@
 
 ### Pendientes de modificación
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
-**_Penita_** Notificaciones
-Spinner (?) al cargar los recomendados.
+* **_Penita_** Notificaciones
+* Spinner (?) al cargar los recomendados.
 
 ### _Bugs_
  - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
