@@ -1,5 +1,4 @@
 ### Prioritario
- - **Quitar todos los elementos estáticos y sustituirlos por los datos reales.**
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador. Lo del mapa.
  - Comprobar fecha en recomendados del EventDAO.
