@@ -1,6 +1,6 @@
 ### Prioritario
  - **_Manu_**: Actividad de buscador. Lo del mapa.
- - **_Sandra_**: Comprobar fecha en recomendados del EventDAO.
+ - **_Penita_**: Comprobar fecha en recomendados del EventDAO.
  - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
  - **_Sandra_**: Tabla fotos y cargar solo las fotos en eventInfo
 
