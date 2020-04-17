@@ -1,7 +1,6 @@
 ### Prioritario
- - _Morano_: AsyncTask (o algo así) para el mapa.
- - _Morano_: Actividad de buscador. Lo del mapa.
- - Comprobar fecha en recomendados del EventDAO.
+ - **_Manu_**: Actividad de buscador. Lo del mapa.
+ - **_Sandra_**: Comprobar fecha en recomendados del EventDAO.
  - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
  - IndexOn, se trae todos los recomendados (?)
  - **_Sandra_**: Tabla fotos y cargar solo las fotos en eventInfo
@@ -10,9 +9,9 @@
 ### General
  -  Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - Spinner (?) al cargar los recomendados.
- - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
-*  Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
--_Estela_: Poder Editar un evento
+ - **_Manu_**: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
+-**_Estela_**: Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
+-**_Estela_**: Poder Editar un evento
 
 ### Pendientes de modificación
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
