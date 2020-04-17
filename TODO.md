@@ -4,6 +4,7 @@
  - Comprobar fecha en recomendados del EventDAO.
  - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
  - IndexOn, se trae todos los recomendados (?)
+ - Tabla fotos
 
 
 ### General
