@@ -14,7 +14,7 @@
 * **_Estela:_** Poner bonico el dialogo de la info del organizador
 
 ### Pendientes de modificación
-**_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
+* **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 - **_Morano:_** Notificaciones
 
 ### _Bugs_
