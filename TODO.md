@@ -11,6 +11,7 @@
  - **_Manu_**: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 * **_Estela:_** Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
 * **_Estela:_** Poder Editar un evento
+ - **_Sandra_**: Poner bonico el dialogo de la info del organizador
 
 ### Pendientes de modificación
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
