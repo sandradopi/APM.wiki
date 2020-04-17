@@ -19,11 +19,4 @@
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.
-- _Manu_: Las estrellas se solapan con el título, hay que hacerlo responsive
- - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
-*  **COMO PASAR RECOMENDADOS PETA EN SETTING** || No pasar persistentInfo, jugar con el ciclo de vida
 *  Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
-
-## _Bugs_ solucionados
-* **Recomendados sale lista vacía a alguno y a otros no**: esto sucedía a causa de la implementación de la comprobación; se ha pasado todo a comprobaciones con `contains`.
-*  **APUNTARSE A EVENTOS RECOMENDADOS AÑADE EL EVENTO A LA LISTA RECOMENDADOS**. Parece que ya no sucede.
