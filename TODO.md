@@ -6,7 +6,7 @@
 
 
 ### General
- - **Morano**: Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
+* **_Manu_**: Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - **_Manu_**: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 * **_Estela:_** Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
 * **_Estela:_** Poder Editar un evento
@@ -20,6 +20,6 @@
 ### _Bugs_
  - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
 
-- **_Morano:_** Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.
+**- **_Morano:_** Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.**
 
 - **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores.
