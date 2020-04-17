@@ -10,8 +10,8 @@
  -  Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - Spinner (?) al cargar los recomendados.
  - **_Manu_**: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
--**_Estela_**: Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
--**_Estela_**: Poder Editar un evento
+* * _Estela:_ Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
+* **_Estela:_** Poder Editar un evento
 
 ### Pendientes de modificación
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
