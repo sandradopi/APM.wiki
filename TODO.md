@@ -4,7 +4,6 @@
  - _Morano_: Actividad de buscador. Lo del mapa.
  - Comprobar fecha en recomendados del EventDAO.
  - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
- - _Josefina_: Deseleccionar Localidades.
 
 ### General
  - _Estela_: meter el tipo de género del evento como un select con los mismos géneros que da la opcián de seleccionar al principio.
