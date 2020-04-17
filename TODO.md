@@ -3,7 +3,8 @@
  - _Morano_: AsyncTask (o algo así) para el mapa.
  - _Morano_: Actividad de buscador. Lo del mapa.
  - Comprobar fecha en recomendados del EventDAO.
- - _Dani_: Modificar la clase de añadir evento. (Modificar la actividad de creación de Evento para utilizar el Tipo Date y no el tipo string). La fecha y la hora con LocalDateTime parece necesitar API 26 mínimo (actual: 19). **FOTO!!!!**.
+ - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
+
 
 ### General
  - _Estela_: meter el tipo de género del evento como un select con los mismos géneros que da la opcián de seleccionar al principio.
@@ -14,7 +15,6 @@
 ### Pendientes de modificación
 - No se está cogiendo/descargando la foto de perfil para los organizadores.
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
-- Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
 - Poder Editar un evento
 ### _Bugs_
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
