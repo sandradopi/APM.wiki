@@ -8,7 +8,7 @@
  - Una vez que se crea un evento y se vuelva hacia atrás para volver al perfil, que se actualice la lista con el evento creado.
 
 ### General
- - _Estela_: Meter la foto del cartel del evento, entrada para añadir descripción del evento y meter el tipo de género del evento.
+ - _Estela_: meter el tipo de género del evento como un select con los mismos géneros que da la opcián de seleccionar al principio.
  - _Estela_: (Poco prioritario) Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy.
  - _Estela_: Spinner (?) al cargar los recomendados.
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
@@ -19,7 +19,6 @@
 - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
 - Poder Editar un evento
 ### _Bugs_
- - La aplicación peta a veces al darle a Géneros y Localizaciones en ajustes.
  - _Morano_: Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes).
  - _Manu_: Si se cierra sesión en la aplicación, al volver a entrar, redirige a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.
  - _Estela_: El mes al seleccionar al crear un evento es un mes menos del que es realmente
