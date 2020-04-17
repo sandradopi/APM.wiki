@@ -15,6 +15,7 @@
  - _Manu_: Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 
 ### Pendientes de modificación
+- No se está cogiendo/descargando la foto de perfil para los organizadores.
 - Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 - Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
 - Poder Editar un evento
