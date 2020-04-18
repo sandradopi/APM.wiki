@@ -19,6 +19,8 @@
 
 ### _Bugs_
 
+ - La aplicación peta al poner el móvil en apaisado en la vista de perfil de organizador.
+
 
 ## _Bugs_ solucionados
 
