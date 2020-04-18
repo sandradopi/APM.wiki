@@ -19,10 +19,10 @@
 
 ### _Bugs_
 
- - La aplicación peta al poner el móvil en apaisado en la vista de perfil de organizador.
-
 
 ## _Bugs_ solucionados
+
+ - La aplicación peta al poner el móvil en apaisado en la vista de perfil de organizador.
 
  - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
 
