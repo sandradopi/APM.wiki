@@ -20,9 +20,8 @@
 ### _Bugs_
  - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
 
-- **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
-
-
 ## _Bugs_ solucionados
+
+- **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
 
 * **_**Morano: Si se cierra sesión en la aplicación, al volver a entrar, no tiene que ir a crear una nueva cuenta. Hay que comprobar si ese usuario ya se ha dado de alta con ese correo (o ID, no estoy seguro) en la aplicación alguna vez en el momento de darle a usuario/organizador.**_**
