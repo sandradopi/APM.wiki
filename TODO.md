@@ -19,9 +19,11 @@
 
 ### _Bugs_
 
-- **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
+ - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación.
 
 ## _Bugs_ solucionados
+
+- **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
 
  - La aplicación peta al poner el móvil en apaisado en la vista de perfil de organizador.
 
