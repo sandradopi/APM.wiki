@@ -20,6 +20,7 @@
 ### _Bugs_
 
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación.
+ - A veces hay un error de malformación de JSON.
 
 ## _Bugs_ solucionados
 
