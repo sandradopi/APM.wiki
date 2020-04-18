@@ -18,9 +18,11 @@
 * Spinner (?) al cargar los recomendados.
 
 ### _Bugs_
- - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
+
 
 ## _Bugs_ solucionados
+
+ - **_Morano_:** Hacer que al darle hacia atrás en el menú se marque la opción correcta (no la de la pantalla de la cual vienes). 
 
 - **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
 
