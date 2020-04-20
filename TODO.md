@@ -2,7 +2,6 @@
  - **_Manu_**: Actividad de buscador. Lo del mapa.
  - **_Penita_**: Comprobar fecha en recomendados del EventDAO.
  - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
- - **_Sandra_**: Tabla fotos y cargar solo las fotos en eventInfo
 
 
 ### General
@@ -21,6 +20,7 @@
 
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación.
  - A veces hay un error de malformación de JSON.
+- Modificar pantallas landscapes y tablets
 
 ## _Bugs_ solucionados
 
