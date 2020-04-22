@@ -25,7 +25,7 @@
 
 ## Ideas
  - Se podrían descargar las imágenes a una carpeta local y guardar en lo objeto del JSON la ruta.
- - Utilziar JSON en lugar de SharedP.
+ - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas).
 
 ## _Bugs_ solucionados
 
