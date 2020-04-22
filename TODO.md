@@ -25,7 +25,8 @@
 
 ## Ideas
  - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
- - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas).
+ - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas). -> Ahora mirar lo de [ROOM](https://developer.android.com/training/data-storage/room/index.html)
+ - Abrir directamente Google Maps para seleccionar la ubicación.
 
 ## _Bugs_ solucionados
 
