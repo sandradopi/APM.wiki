@@ -21,7 +21,7 @@
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación.
  - A veces hay un error de malformación de JSON.
  - Modificar pantallas landscapes y tablets
- - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados.
+ - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados. (?)
 
 ## _Bugs_ solucionados
 
