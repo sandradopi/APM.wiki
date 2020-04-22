@@ -24,7 +24,7 @@
  - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados. (?)
 
 ## Ideas
- - Se podrían descargar las imágenes a una carpeta local y guardar en lo objeto del JSON la ruta.
+ - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
  - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas).
 
 ## _Bugs_ solucionados
