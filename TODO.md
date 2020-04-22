@@ -23,6 +23,10 @@
  - Modificar pantallas landscapes y tablets
  - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados. (?)
 
+## Ideas
+ - Se podrían descargar las imágenes a una carpeta local y guardar en lo objeto del JSON la ruta.
+ - Utilziar JSON en lugar de SharedP.
+
 ## _Bugs_ solucionados
 
 - **_Morano:_** No se está cogiendo/descargando la foto de perfil para los organizadores en el momento después de crearlo.
