@@ -13,6 +13,7 @@
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * **_Penita_** Notificaciones
 * Spinner (?) al cargar los recomendados.
+* Notificaciones on/off en ajustes. Guardar en generaluser?
 
 ### _Bugs_
 
