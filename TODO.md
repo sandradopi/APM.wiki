@@ -19,6 +19,9 @@
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
  - Modificar pantallas landscapes y tablets
  - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados. (?)
+ - Cambiar boton importar foto cuando ya se ha importado
+ - Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
+
 
 ## Ideas
  - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
