@@ -1,7 +1,4 @@
 ### Prioritario
- - **_Penita_**: Comprobar fecha en recomendados del EventDAO.
- - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
-
 
 ### General
 * **_Josefina:_** Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
