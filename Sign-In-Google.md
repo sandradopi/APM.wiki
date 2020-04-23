@@ -51,6 +51,7 @@ mAuth = FirebaseAuth.getInstance();
     }
 
 ```
+* Después de iniciar sesión correctamente se muestra la IU autenticada:
  ```Java
  private void firebaseAuthWithGoogle(GoogleSignInAccount acct) {
         AuthCredential credential = GoogleAuthProvider.getCredential(acct.getIdToken(), null);
