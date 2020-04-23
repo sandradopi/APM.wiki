@@ -12,3 +12,16 @@
 ```Java
   mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
 ```
+* Agregaremos el botón de inicio de sesión de google.
+```Java
+ <com.google.android.gms.common.SignInButton
+                android:id="@+id/sign_in_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="#00AFBFD0"
+                android:orientation="vertical"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"/>
+```
