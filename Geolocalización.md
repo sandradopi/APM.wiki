@@ -11,7 +11,9 @@ Del mismo modo que para el caso de uso anterior, en la creación de eventos es n
 
 **_Búsqueda de eventos_**.  
 
-Para la búsqueda de eventos, una vez más, se hace uso de una actividad con mapa. En concreto, se cargan de base de datos los eventos creados y se sitúan como "markers" sobre el mapa.
+Para la búsqueda de eventos, una vez más, se hace uso de una actividad con mapa. En concreto, se cargan de base de datos los eventos creados y se sitúan como "markers" sobre el mapa.  
+  
+A continuación se explican de manera concisa los aspectos más técnicos.
 
 ## Obtener ubicación en creación de perfil de organizador
 
