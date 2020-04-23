@@ -52,7 +52,7 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
 
 ```
 ### Actualización de la IU
-* Después de iniciar sesión correctamente se muestra la IU autenticada:
+Después de iniciar sesión correctamente se muestra la IU autenticada:
  ```Java
  private void firebaseAuthWithGoogle(GoogleSignInAccount acct) {
         AuthCredential credential = GoogleAuthProvider.getCredential(acct.getIdToken(), null);
@@ -81,7 +81,7 @@ private void updateUI(FirebaseUser currentUser) {
         }
     }
 ```
-* Se ha creado la tarea asíncrona `CheckUserTask`, que se va a encargar de cargar la información necesaria dependiendo de quién inicie sesión:
+Se ha creado la tarea asíncrona `CheckUserTask`, que se va a encargar de cargar la información necesaria dependiendo de quién inicie sesión:
 1. Si es un usuario nuevo, la página que se le mostrará es la de crear una cuenta nueva `GreetingsActivity`.
 2. Si es la de un usuario, se llamará al método asíncrono `RecoverUserTask` para recuperar los eventos a los que está apuntado y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD. Se le mostrará la página `UserProfileActivity`.
 3. Si es la de un organizador, se llamará al método asíncrono `RecoverOrganizerTask` para recuperar los eventos creados por él y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD. Se le mostrará la página `OrganizerProfileActivity`.
