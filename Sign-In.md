@@ -52,6 +52,22 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
 
 ```
 ### Facebook
+* Para usar el SDK del inicio de sesión con Facebook establecemos como dependencia en Maven la siguiente línea:
+ ```Java
+ implementation 'com.facebook.android:facebook-login:[5,6)' 
+
+* Editaremos los recursos y el manifiesto añadiendo las siguientes líneas a `strings.xml` y `AndroidManifest.xml`:
+ ```Java
+    <string name="facebook_app_id">134346024586492</string>
+```
+ ```Java   
+<uses-permission android:name="android.permission.INTERNET" />
+```
+ ```Java   
+ <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id" />
+```
 ### Actualización de la IU
 Después de iniciar sesión correctamente se muestra la IU autenticada:
  ```Java
