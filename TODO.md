@@ -6,7 +6,6 @@
 
 
 ### General
-* ****_Manu:_** Tanto en creación de perfil de organizadores como en creación de eventos actividad de mapa para escoger preguntando al organizador si en la creación de evento quiere usar su localización. Que el mapa empiece en la localización donde estoy. (Done -> solo falta añadir la posibilidad de usar el buscador)**
 * **_Josefina:_** Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 * **_Estela:_** Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
 * **_Estela:_** Poder Editar un evento
@@ -19,15 +18,14 @@
 
 ### _Bugs_
 
- - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación.
- - A veces hay un error de malformación de JSON.
+ - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
  - Modificar pantallas landscapes y tablets
  - Al apuntarse un evento y después desapuntarse este no aparece de nuevo en recomendados. (?)
 
 ## Ideas
  - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
  - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas). -> Ahora mirar lo de [ROOM](https://developer.android.com/training/data-storage/room/index.html)
- - Utilizar Geocoder para todo «a mano».
+
 
 ## _Bugs_ solucionados
 
