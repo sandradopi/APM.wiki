@@ -7,3 +7,8 @@
                 .requestEmail()
                 .build();
 ```
+* Luego crearemos también en el método `onCreate` un `mGoogleSignInClient` con las opciones que se especificó.
+
+```Java
+  mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
+```
