@@ -72,3 +72,11 @@ mAuth = FirebaseAuth.getInstance();
     }
 
 ```
+ ```Java
+private void updateUI(FirebaseUser currentUser) {
+        if (currentUser != null) {
+            IOFiles.downloadProfilePicture(currentUser, getApplicationContext());
+            new CheckUserTask().execute(currentUser);
+        }
+    }
+```
