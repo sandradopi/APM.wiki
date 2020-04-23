@@ -7,10 +7,11 @@
                 .requestEmail()
                 .build();
 ```
-* Luego crearemos también en el método `onCreate` un `mGoogleSignInClient` con las opciones que se especificó.
+* Luego crearemos también en el método `onCreate` un `mGoogleSignInClient` con las opciones que se especificó y la inicialización de la instancia de Firebase.
 
 ```Java
-  mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
+mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
+mAuth = FirebaseAuth.getInstance();
 ```
 * Agregaremos el botón de inicio de sesión de google.
 ```Java
