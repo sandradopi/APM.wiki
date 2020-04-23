@@ -70,18 +70,84 @@ El método para obtener la última localización es invocado una vez que el usua
                     }
                 }
                 geoUtils = new GeoUtils(this, Locale.getDefault());
-                // Calls to Google API must be asynchronous: we cannot block UI mainloop
                 createLocationRequest();
                 getLastLocation();
             }
         }
     }
-
-
 ```
 
 Este segundo método se utiliza para pedir la última localización conocida, a través de un "OnCompleteListener". En el momento en que éste reciba la respuesta satisfactoria con la localización, guardará su valor y lo mostrará por pantalla.
 
-
+```Java
+   FusedLocationProviderClient mFusedLocationClient = LocationServices.getFusedLocationProviderClient(this);
+```
+Esta última línea es la primera que ha de ser llamada para inicializar el cliente de los Google Play Services que es utilizado en métodos anteriores para pedir la última localización conocida.
 
 ## Obtener localización en creación de eventos
+Como se ha comentado antes, la ubicación por defecto de un nuevo evento es la ubicación del organizador de dicho evento. Si el organizador desea cambiar la ubicación, podrá hacerlo pulsando el botón "Explorar en el mapa".
+
+```Java
+   // Send control back to organizer log activity with the new location value
+        submit_location.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent pickedLocation = new Intent();
+                pickedLocation.putExtra("pickedAddress", selectedAddress);
+                setResult(RESULT_OK, pickedLocation);
+                finish();
+            }
+        });
+```
+Esta funcionalidad está disponible también en la vista para registrarse como organizador.  
+  
+Finalmente, mencionar la clase "GeoUtils" utilizada en varios puntos del código anterior. Dicha clase hace uso de varios métodos de la clase "Geocoder", haciendo su uso transparente para aquellos módulos que los utilizan. En concreto, dispone de distintos métodos para obtener información de localización a partir de nombres o coordenadas:  
+
+```Java
+   public class GeoUtils {
+
+    private static final String TAG = "Geolocation Utils";
+    private Context context;
+    private Locale locale;
+
+    public GeoUtils(Context context, Locale locale) {
+        this.context = context;
+        this.locale = locale;
+    }
+
+    public Address getAddressFromLocation(Location location) {
+        Address address = new Address(this.locale);
+        try {
+            Geocoder geocoder = new Geocoder(this.context, this.locale);
+            address =  geocoder.getFromLocation(location.getLatitude(), location.getLongitude(), 1).get(0);
+            return address;
+        } catch (IOException exception) {
+            Log.w(TAG, exception.toString());
+            return address;
+        }
+    }
+
+    public Address getAddressFromLocationName(String locationName) {
+        Address address = new Address(this.locale);
+        try {
+            Geocoder geocoder = new Geocoder(this.context, this.locale);
+            address =  geocoder.getFromLocationName(locationName, 1).get(0);
+            return address;
+        } catch (IOException exception) {
+            Log.w(TAG, exception.toString());
+            return address;
+        }
+    }
+
+    public static String getAddressString(Address fullAddress) {
+        String address = fullAddress.getAddressLine(0);
+        String city = fullAddress.getLocality();
+        String country = fullAddress.getCountryName();
+        String postalCode = fullAddress.getPostalCode();
+        String street = fullAddress.getThoroughfare();
+        String streetNumber = fullAddress.getSubThoroughfare();
+        return address; // street + ", " + streetNumber + ", " + postalCode + ", " + city + ", " + country;
+    }
+
+}
+```
