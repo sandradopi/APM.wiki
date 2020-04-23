@@ -12,7 +12,17 @@ Del mismo modo que para el caso de uso anterior, en la creación de eventos es n
 **_Búsqueda de eventos_**.  
 
 Para la búsqueda de eventos, una vez más, se hace uso de una actividad con mapa. En concreto, se cargan de base de datos los eventos creados y se sitúan como "markers" sobre el mapa.  
-  
+ 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/geo/geo1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/geo/geo2.jpeg" width="300px"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/geo/geo3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/geo/geo4.jpeg" width="300px"/>
+</p>
+
 A continuación se explican de manera concisa los aspectos más técnicos.
 
 ## Obtener ubicación en creación de perfil de organizador
