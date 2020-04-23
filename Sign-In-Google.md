@@ -80,6 +80,6 @@ private void updateUI(FirebaseUser currentUser) {
     }
 ```
 * Se ha creado la tarea asíncrona `CheckUserTask`, que se va a encargar de cargar la información necesaria dependiendo de quién inicie sesión:
-*Si es un usuario nuevo, la página que se le mostrará es la de crear una cuenta nueva `GreetingsActivity`.
-*Si es la de un usuario, se llamará al método asíncrono `RecoverUserTask` para recuperar los eventos a los que está apuntado y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD y se le mostrará la página `UserProfileActivity`.
-*Si es la de un organizador, se llamará al método asíncrono `RecoverOrganizerTask` para recuperar los eventos creados por él y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD y se le mostrará la página `OrganizerProfileActivity`.
+1. Si es un usuario nuevo, la página que se le mostrará es la de crear una cuenta nueva `GreetingsActivity`.
+2. Si es la de un usuario, se llamará al método asíncrono `RecoverUserTask` para recuperar los eventos a los que está apuntado y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD y se le mostrará la página `UserProfileActivity`.
+3. Si es la de un organizador, se llamará al método asíncrono `RecoverOrganizerTask` para recuperar los eventos creados por él y todos sus datos personales para crear el JSON que se está utilizando para almacenamiento local y reducir al mínimo las llamadas a la BD y se le mostrará la página `OrganizerProfileActivity`.
