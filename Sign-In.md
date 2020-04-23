@@ -54,11 +54,11 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
 ### Facebook
 * Para usar el SDK del inicio de sesión con Facebook establecemos como dependencia en Maven la siguiente línea:
  ```Java
- implementation 'com.facebook.android:facebook-login:[5,6)' 
+implementation 'com.facebook.android:facebook-login:[5,6)' 
 ```
 * Editaremos los recursos y el manifiesto añadiendo las siguientes líneas a `strings.xml` y `AndroidManifest.xml`:
- ```Java
-    <string name="facebook_app_id">134346024586492</string>
+```Java
+<string name="facebook_app_id">134346024586492</string>
 ```
  ```Java   
 <uses-permission android:name="android.permission.INTERNET" />
@@ -67,6 +67,56 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
  <meta-data
             android:name="com.facebook.sdk.ApplicationId"
             android:value="@string/facebook_app_id" />
+```
+* Asociaremos el nombre de nuestro paquete y la clase predeterminada con nuestra app.
+* Proporcionaremos los hashes de clave de desarrollo y activación para la app.
+* Incorporaremos el botón de inicio de sesión de Facebook:
+ ```Java   
+  <com.facebook.login.widget.LoginButton
+                android:id="@+id/login_button_facebook"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/btn_facebook"
+                facebook:com_facebook_login_text="Continuar con Facebook"
+                facebook:com_facebook_logout_text="Continuar con Facebook"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginEnd="24dp"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp" />
+```
+* En el método `OnCreate` crearemos un administrador de devolución de llamadas que se encargue de las respuestas del inicio de sesión y personalizaremos las propiedades del botón. Si el inicio de sesión se realiza correctamente, el parámetro `LoginResult` tendrá el nuevo objeto `AccessToken` y los permisos concedidos o rechazados más recientemente.:
+ ```Java   
+        mCallbackManager = CallbackManager.Factory.create();
+        LoginButton loginButton = findViewById(R.id.login_button_facebook);
+        loginButton.setPermissions("email", "public_profile");
+        loginButton.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                handleFacebookAccessToken(loginResult.getAccessToken());
+            }
+```
+* Si la autenticación se ha llevado a cabo correctamente, se comenzará con la actualización de la UI:
+```Java  
+private void handleFacebookAccessToken(AccessToken token) {
+        AuthCredential credential = FacebookAuthProvider.getCredential(token.getToken());
+        mAuth.signInWithCredential(credential)
+                .addOnCompleteListener(this, new OnCompleteListener<AuthResult>() {
+                    @Override
+                    public void onComplete(@NonNull Task<AuthResult> task) {
+                        if (task.isSuccessful()) {
+                            FirebaseUser user = mAuth.getCurrentUser();
+                            updateUI(user);
+                        } else {
+                            Toast.makeText(LoginActivity.this, "Authentication failed.",
+                                    Toast.LENGTH_SHORT).show();
+                            updateUI(null);
+                        }
+
+                    }
+                });
+    }
 ```
 ### Actualización de la IU
 Después de iniciar sesión correctamente se muestra la IU autenticada:
