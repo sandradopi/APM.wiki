@@ -17,4 +17,15 @@ A continuación se explican de manera concisa los aspectos más técnicos.
 
 ## Obtener ubicación en creación de perfil de organizador
 
+Para obtener la ubicación se ha hecho uso del API de Google Play Services. En concreto, se han utilizado los siguientes métodos:
+
+```Java
+    private void createLocationRequest() {
+        mLocationRequest = new LocationRequest();
+        mLocationRequest.setInterval(UPDATE_INTERVAL_IN_MILISECONDS);
+        mLocationRequest.setFastestInterval(FASTEST_UPDATE_INTERVAL_IN_MILISECONDS);
+        mLocationRequest.setPriority(LocationRequest.PRIORITY_HIGH_ACCURACY);
+    }
+```
+
 ## Obtener localización en creación de eventos
