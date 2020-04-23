@@ -55,7 +55,7 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
 * Para usar el SDK del inicio de sesión con Facebook establecemos como dependencia en Maven la siguiente línea:
  ```Java
  implementation 'com.facebook.android:facebook-login:[5,6)' 
-
+```
 * Editaremos los recursos y el manifiesto añadiendo las siguientes líneas a `strings.xml` y `AndroidManifest.xml`:
  ```Java
     <string name="facebook_app_id">134346024586492</string>
