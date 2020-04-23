@@ -1,6 +1,4 @@
 ### Prioritario
- - **_Manu_**: Buscador en el mapa de creación de eventos y perfiles de organizador. (en proceso)
-- **_Morano_**: Buscador en el mapa de buscar eventos. (en proceso)
  - **_Penita_**: Comprobar fecha en recomendados del EventDAO.
  - **_Sandra_**: Los eventos próximos y pasados son los mismos, están sin filtrar por fecha.
 
