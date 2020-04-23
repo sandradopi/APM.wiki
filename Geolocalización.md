@@ -27,5 +27,61 @@ Para obtener la ubicación se ha hecho uso del API de Google Play Services. En c
         mLocationRequest.setPriority(LocationRequest.PRIORITY_HIGH_ACCURACY);
     }
 ```
+Este método se utiliza para hacer una petición al API de Google para hacer la primera petición de localización.
+
+```Java
+    private void getLastLocation() {
+        mFusedLocationClient.getLastLocation().addOnCompleteListener(this, new OnCompleteListener<Location>() {
+            @Override
+            public void onComplete(@NonNull Task<Location> task) {
+                if (task.isSuccessful() && task.getResult() != null) {
+                    lastLocation = task.getResult();
+                    completeAddress = geoUtils.getAddressFromLocation(lastLocation);
+                    location.setText(completeAddress.getLocality());
+                } else {
+                    Log.w(TAG, task.getException());
+                }
+            }
+        });
+    }
+```
+
+El método para obtener la última localización es invocado una vez que el usuario ha dado los permisos que se le han requerido, o si ya se disponía de dichos permisos y es valor de la variable "useMyLocation" es true:
+
+```Java
+    private void requestPermissions() {
+        String[] permissions = {ACCESS_FINE_LOCATION};
+        if (ContextCompat.checkSelfPermission(this.getApplicationContext(),
+                ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+            startLocationPermissionsRequest();
+        }
+    }  
+    
+    @Override
+    public void onRequestPermissionsResult(int requestCode, @NonNull String[] permissions, @NonNull int[] grantResults) {
+
+        if (requestCode == LOCATION_PERMISSION_CODE) {
+
+            // If grantResults lenght is > 0 is that something was granted
+            if (grantResults.length > 0) {
+                for (int item : grantResults) {
+                    if (item == PackageManager.PERMISSION_DENIED) {
+                        return;
+                    }
+                }
+                geoUtils = new GeoUtils(this, Locale.getDefault());
+                // Calls to Google API must be asynchronous: we cannot block UI mainloop
+                createLocationRequest();
+                getLastLocation();
+            }
+        }
+    }
+
+
+```
+
+Este segundo método se utiliza para pedir la última localización conocida, a través de un "OnCompleteListener". En el momento en que éste reciba la respuesta satisfactoria con la localización, guardará su valor y lo mostrará por pantalla.
+
+
 
 ## Obtener localización en creación de eventos
