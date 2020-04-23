@@ -51,6 +51,7 @@ mGoogleSignInClient = GoogleSignIn.getClient(this, gso);
     }
 
 ```
+### Facebook
 ### Actualización de la IU
 Después de iniciar sesión correctamente se muestra la IU autenticada:
  ```Java
