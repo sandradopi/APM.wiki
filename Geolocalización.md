@@ -27,7 +27,7 @@ Para obtener la ubicación se ha hecho uso del API de Google Play Services. En c
         mLocationRequest.setPriority(LocationRequest.PRIORITY_HIGH_ACCURACY);
     }
 ```
-Este método se utiliza para hacer una petición al API de Google para hacer la primera petición de localización.
+**_createLocationRequest_**. Este método se utiliza para hacer una petición al API de Google para hacer la primera petición de localización.
 
 ```Java
     private void getLastLocation() {
@@ -46,7 +46,7 @@ Este método se utiliza para hacer una petición al API de Google para hacer la 
     }
 ```
 
-El método para obtener la última localización es invocado una vez que el usuario ha dado los permisos que se le han requerido, o si ya se disponía de dichos permisos y es valor de la variable "useMyLocation" es true:
+**getLastLocation**. Este segundo método se utiliza para pedir la última localización conocida, a través de un "OnCompleteListener". En el momento en que éste reciba la respuesta satisfactoria con la localización, guardará su valor y lo mostrará por pantalla.
 
 ```Java
     private void requestPermissions() {
@@ -77,14 +77,14 @@ El método para obtener la última localización es invocado una vez que el usua
     }
 ```
 
-Este segundo método se utiliza para pedir la última localización conocida, a través de un "OnCompleteListener". En el momento en que éste reciba la respuesta satisfactoria con la localización, guardará su valor y lo mostrará por pantalla.
+**requestPermissions**. El método para obtener la última localización es invocado una vez que el usuario ha dado los permisos que se le han requerido, o si ya se disponía de dichos permisos y es valor de la variable "useMyLocation" es true.
 
 ```Java
    FusedLocationProviderClient mFusedLocationClient = LocationServices.getFusedLocationProviderClient(this);
 ```
-Esta última línea es la primera que ha de ser llamada para inicializar el cliente de los Google Play Services que es utilizado en métodos anteriores para pedir la última localización conocida.
+Esta última línea es la primera que ha de ser llamada para inicializar el cliente (FusedLocationProviderClient) de los Google Play Services que es utilizado en métodos anteriores para pedir la última localización conocida.
 
-## Obtener localización en creación de eventos
+## Obtener la localización en creación de eventos
 Como se ha comentado antes, la ubicación por defecto de un nuevo evento es la ubicación del organizador de dicho evento. Si el organizador desea cambiar la ubicación, podrá hacerlo pulsando el botón "Explorar en el mapa".
 
 ```Java
