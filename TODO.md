@@ -4,10 +4,11 @@
 ### Movidas del mapa
 * **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * **_Morano_:** Filtros de búsqueda con opciones pre marcadas
-* **_Manu_:** Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
-* **_Morano_:** Que salga la provincia en location
-* **_Manu_:** Ir a mi ubicación al abrir el mapa
 * **_Morano_:** Me pide gps y no hace nada, no me va al sitio
+* **_Morano_:** Que salga la provincia en location
+* **_Manu_:** Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
+* **_Manu_:** Ir a mi ubicación al abrir el mapa
+
 
 ### General
 * **_Penita_** Notificaciones
