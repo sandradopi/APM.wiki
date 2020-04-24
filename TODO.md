@@ -5,6 +5,7 @@
 * **_Estela:_** Poder Editar un evento
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
+* SharedPreference con ROOM
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
