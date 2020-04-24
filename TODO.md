@@ -16,6 +16,7 @@
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
 * SharedPreference con ROOM
+* Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
