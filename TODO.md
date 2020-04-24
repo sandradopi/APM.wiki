@@ -7,7 +7,7 @@
 * **_Manu_:** Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
 * **_Morano_:** Que salga la provincia en location
 * **_Manu_:** Ir a mi ubicación al abrir el mapa
-* **_Manu_:** Me pide gps y no hace nada, no me va al sitio
+* **_Morano_:** Me pide gps y no hace nada, no me va al sitio
 
 ### General
 * **_Penita_** Notificaciones
