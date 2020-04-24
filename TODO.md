@@ -28,10 +28,6 @@
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * Spinner al cargar los recomendados.
 * Cargarse notificaciones boton y el del menu
-
-
-### _Bugs_
- - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
- - Cambiar boton importar foto cuando ya se ha importado
+* Cambiar botón importar foto cuando ya se ha importado
 
 
