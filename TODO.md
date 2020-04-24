@@ -1,4 +1,5 @@
 ### Prioritario
+* SI CIERRAS SESIÓN Y VUELVES A ABRIRLA QUE APAREZCAN LOS EVENTOS
 ### Movidas del mapa
 * Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * Filtros de búsqueda con opciones pre marcadas
@@ -12,7 +13,6 @@
 
 ### General
 * **_Penita_** Notificaciones
-* Siempre entra cuando cierras la app primero en Organizador
 * **_Estela:_** Poder Editar un evento
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
