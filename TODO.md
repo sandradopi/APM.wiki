@@ -1,12 +1,13 @@
 ### Prioritario
 
 ### General
-* **_Josefina:_** Valorar el evento y meter estrellas en las valoraciones y en la media del evento. (falta la lógica de crear y añadir la valoración).
 * **_Estela:_** Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
 * **_Estela:_** Poder Editar un evento
 * **_Estela:_** Poner bonico el dialogo de la info del organizador
 
 ### Pendientes de modificación
+* **_Josefina:_** Meter estrellitas en la lista de valoraciones?
+* **_Josefina:_** Una valoración por usuario. Editable?
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * **_Penita_** Notificaciones
 * Spinner (?) al cargar los recomendados.
