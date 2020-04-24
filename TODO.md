@@ -5,15 +5,17 @@
 * Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
 * Botones de las ubicaciones, en crear organizado y crear evento
 * Donde estás en el toolbar
+* Que salga la provincia en location
+* Ir a mi ubicación al abrir el mapa
+* Me pide gps y no hace nada, no me va al sitio
+* Arreglar La Coruña y A Coruña
 
 ### General
 * **_Penita_** Notificaciones
-* **_Penita_** Me pide gps y no hace nada, no me va al sitio
 * **_Estela:_** Poder Editar un evento
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
 * SharedPreference con ROOM
-
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
@@ -22,7 +24,7 @@
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * Spinner al cargar los recomendados.
 * Cargarse notificaciones boton y el del menu
-* Ir a mi ubicación al abrir el mapa
+
 
 ### _Bugs_
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
