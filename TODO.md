@@ -4,6 +4,7 @@
 * **_Estela:_** Mirar pantalla tablet recomendados, que liste bien y cuando pulses salga el fragmento
 * **_Estela:_** Poder Editar un evento
 * **_Estela:_** Poner bonico el dialogo de la info del organizador
+Revisar pantallas landscape y tablet TODAS
 
 ### Pendientes de modificación
 * **_Josefina:_** Meter estrellitas en la lista de valoraciones?
