@@ -12,6 +12,7 @@
 
 ### General
 * **_Penita_** Notificaciones
+* Siempre entra cuando cierras la app primero en Organizador
 * **_Estela:_** Poder Editar un evento
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
