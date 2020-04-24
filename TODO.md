@@ -15,7 +15,7 @@
 * **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
 * **_Morano:_** Donde estás en el toolbar
-* **_Sandra:_* Cambiar botón importar foto cuando ya se ha importado
+* **_Sandra:_** Cambiar botón importar foto cuando ya se ha importado
 * **_Estela:_** Spinner al cargar los recomendados.
 
 
