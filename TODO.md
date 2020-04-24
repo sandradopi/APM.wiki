@@ -12,12 +12,12 @@
 ### General
 * **_Penita_** Notificaciones
 * **_Sandra:_** Poder editar un evento
-* **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
-* **_Morano:_** Donde estás en el toolbar
 * **_Sandra:_** Cambiar botón importar foto cuando ya se ha importado
+* **_Morano:_** Donde estás en el toolbar
 * **_Estela:_** Spinner al cargar los recomendados.
-
+* **_Estela:_** Cargarse notificaciones boton y el apartado del menu de notificaciones
+* **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
@@ -25,7 +25,7 @@
 * **_Josefina:_** Una valoración por usuario. Editable
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * **_Josefina:_** Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
-* **_Estela:_** Cargarse notificaciones boton y el apartado del menu de notificaciones
+
 
 
 
