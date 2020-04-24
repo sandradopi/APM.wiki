@@ -6,6 +6,7 @@
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
 * SharedPreference con ROOM
+* Eventos de mi alrededor
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
