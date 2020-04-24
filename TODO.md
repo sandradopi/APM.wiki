@@ -1,12 +1,19 @@
 ### Prioritario
+### Movidas del mapa
+* Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
+* Filtros de búsqueda con opciones pre marcadas
+* Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
+* Botones de las ubicaciones, en crear organizado y crear evento
+* Donde estás en el toolbar
 
 ### General
 * **_Penita_** Notificaciones
+* **_Penita_** Me pide gps y no hace nada, no me va al sitio
 * **_Estela:_** Poder Editar un evento
 * Revisar pantallas landscape y tablet TODAS
 * Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
 * SharedPreference con ROOM
-* Eventos de mi alrededor
+
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
@@ -20,7 +27,7 @@
 ### _Bugs_
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
  - Cambiar boton importar foto cuando ya se ha importado
- - Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
+
 
 ## Ideas
  - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
