@@ -7,7 +7,6 @@
 * Filtros de búsqueda con opciones pre marcadas
 * Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
 * Botones de las ubicaciones, en crear organizado y crear evento
-* Donde estás en el toolbar
 * Que salga la provincia en location
 * Ir a mi ubicación al abrir el mapa
 * Me pide gps y no hace nada, no me va al sitio
@@ -15,11 +14,11 @@
 
 ### General
 * **_Penita_** Notificaciones
-* **_Estela:_** Poder Editar un evento
+* **_Sandra:_** Poder editar un evento
 * Revisar pantallas landscape y tablet TODAS
-* Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
-* SharedPreference con ROOM
-* Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
+* **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
+* Donde estás en el toolbar
+
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
@@ -29,5 +28,7 @@
 * Spinner al cargar los recomendados.
 * Cargarse notificaciones boton y el del menu
 * Cambiar botón importar foto cuando ya se ha importado
+* Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
+
 
 
