@@ -1,5 +1,7 @@
 ### Prioritario
-* SI CIERRAS SESIÓN Y VUELVES A ABRIRLA QUE APAREZCAN LOS EVENTOS
+*** SI CIERRAS SESIÓN Y VUELVES A ABRIRLA QUE APAREZCAN LOS EVENTOS**
+*** Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas). -> Ahora mirar lo de [ROOM]**
+
 ### Movidas del mapa
 * Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * Filtros de búsqueda con opciones pre marcadas
@@ -31,10 +33,5 @@
 ### _Bugs_
  - Lo de los SharedPreferences a veces funciona mal, y hace que se tenga que reinstalar la aplicación. (?)
  - Cambiar boton importar foto cuando ya se ha importado
-
-
-## Ideas
- - Se podrían descargar las imágenes a una carpeta local y guardar en el objeto del JSON la ruta.
- - Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas). -> Ahora mirar lo de [ROOM](https://developer.android.com/training/data-storage/room/index.html)
 
 
