@@ -1,5 +1,5 @@
 ### Prioritario
-* **_Morano y Sandra:_** **Utilizar JSON en lugar de SharedP (ahora mismo peta al no actualizar el JSON con el nuevo Login de elegir cuentas). -> Ahora mirar lo de [ROOM]**
+* **_Morano y Sandra:_** **WIKI ALMACENAMIENTO CON DIAGRAMA DE LAS TABLAS Y GOOGLE PLAY SUBIR**
 
 ### Movidas del mapa
 * **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
@@ -15,7 +15,6 @@
 * **_Penita_** Notificaciones
 * **_Sandra:_** Poder editar un evento
 * **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
-* **_Sandra:_** Cambiar botón importar foto cuando ya se ha importado
 * **_Morano:_** Donde estás en el toolbar
 * **_Estela:_** Spinner al cargar los recomendados.
 * **_Estela:_** Cargarse notificaciones boton y el apartado del menu de notificaciones
