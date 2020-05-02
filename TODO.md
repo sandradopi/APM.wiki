@@ -27,7 +27,9 @@
 * **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
 * **_Josefina:_** Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
 
-
+### Bugs
+* En recomendados hay eventos pasados
+* "Cerrar sesión" en organizador no funciona
 
 
 
