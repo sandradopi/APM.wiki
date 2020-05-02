@@ -5,8 +5,6 @@
 * **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * **_Morano_:** Filtros de búsqueda con opciones pre marcadas
 * **_Morano_:** Me pide gps y no hace nada, no me va al sitio
-* **_Morano_:** Que salga la provincia en location
-* **_Morano_:** Quitar el boton de la ubicacion y poner la dirección como en text tambien en la creacion de evento (solo esta en la creacion del organizador ahora)
 * **_Manu_:** Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
 * **_Manu_:** Ir a mi ubicación al abrir el mapa
 
