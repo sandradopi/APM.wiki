@@ -5,8 +5,6 @@
 * **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
 * **_Morano_:** Me pide GPS y no hace nada, no me va al sitio: añadir acceso a los ajustes para activar el GPS.
-* **_Manu_:** Al pulsar en un sitio en el mapa, salir y entrar que el marcador aparezca donde pulse antes
-* **_Manu_:** Ir a mi ubicación al abrir el mapa (DONE)
 
 
 ### General
