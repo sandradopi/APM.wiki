@@ -15,6 +15,7 @@
 * **_Estela:_** Cargarse notificaciones boton y el apartado del menu de notificaciones
 * **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * Pasar todos los textos al archivo `strings.xml`.
+* Aforo ilimitado
 
 ### Pendientes de modificación
 * **_Josefina:_** Que no deje valorar al organizador 
