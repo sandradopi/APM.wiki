@@ -13,7 +13,7 @@ En esta aplicación será necesario almacenar:
 * Eventos a los que se ha apuntado el usuario
 * Valoraciones de los usuarios una vez a tenido lugar el evento
 
-Para esta aplicación serán necesarias las siguientes principales entidades:
+Para ello será necesario gestionar las siguientes entidades:
 <p align="center">
  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/Captura de pantalla 2020-05-04 a las 17.14.09.png" width="800px"/>
 </p>
