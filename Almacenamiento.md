@@ -5,10 +5,9 @@ En este apartado se comentará acerca de las herramientas utilizadas para el alm
 Primero tuvimos que agregar Firebase mediante Firebase console, creando un proyecto de Firebase y conectándolo a la aplicación. Luego agregamos el archivo de de configuración de Firebase para Android en la aplicación y añadimos el complemento de google-services y la dependencia para el SDK principal de Firebase a nuestros archivos de Gradle.
 
 ### Entidades
-Para esta aplicación serán necesarias las siguientes entidades bases:
+Para esta aplicación serán necesarias las siguientes principales entidades:
 <p align="center">
  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/Captura de pantalla 2020-05-04 a las 17.14.09.png" width="800px"/>
-
 </p>
 
 ### DAOs
