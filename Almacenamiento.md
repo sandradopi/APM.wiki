@@ -7,7 +7,7 @@ Primero tuvimos que agregar Firebase mediante Firebase console, creando un proye
 ### Entidades
 Para esta aplicación serán necesarias las siguientes entidades bases:
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/Captura de pantalla 2020-05-04 a las 17.14.09.png" width="600px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/Captura de pantalla 2020-05-04 a las 17.14.09.png" width="800px"/>
 
 </p>
 
