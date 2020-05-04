@@ -6,7 +6,7 @@ Primero tuvimos que agregar Firebase mediante Firebase console, creando un proye
 
 ### Entidades
 En esta aplicación será necesario almacenar:
-* Usuario
+* Usuarios
 * Organizadores
 * Eventos creados por los organizadores
 * Cartel del evento creado
