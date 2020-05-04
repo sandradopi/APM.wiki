@@ -27,7 +27,8 @@
 
 ### Bugs
 * En recomendados hay eventos pasados
-* "Cerrar sesión" en organizador no funciona
+* "Cerrar sesión" en organizador no funciona (?)
+* Al cerrar sesión en organizador y volver a entrar no se ven los eventos creados.
 
 
 
