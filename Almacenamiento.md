@@ -6,6 +6,10 @@ Primero tuvimos que agregar Firebase mediante Firebase console, creando un proye
 
 ### Entidades
 Para esta aplicación serán necesarias las siguientes entidades bases:
+<p align="center">
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/Captura de pantalla 2020-05-04 a las 17.14.09.png" width="300px"/>
+
+</p>
 
 ### DAOs
 Para poder realizar las operaciones sobre la base de datos Firebase desde nuestra aplicación, se ha optado por la generación de un DAO general para todas las operaciones CRUD que son comunes para todas nuestras clases, y un DAO específico para cada entidad para aquellos métodos que son de una entidad en concreto. Esta clase se llama `GenericDAO`, y en ella tenemos los métodos `insert`,`modify`,`findById`,`update` y `delete`. A mayores tenemos un método `getTable` que se encarga de ir a buscar a Firebase la tabla que le corresponde según el objeto con el que estemos tratando. El `tableName` viene definido en en el DAO específico de la entidad, por ejemplo, en el caso que se expone abajo, en el `PhotoDAO` le indicamos que se trata de la tabla en Firebase llamada "photos":
