@@ -28,7 +28,7 @@
 ### Bugs
 * En recomendados hay eventos pasados
 * "Cerrar sesión" en organizador no funciona (?)
-* Cuando se eliminan eventos de la base de datos se siguen mostrando en la aplicación.
+* Cuando se eliminan eventos de la base de datos se siguen mostrando en la aplicación. (?)
 
 
 
