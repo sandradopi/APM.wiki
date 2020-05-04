@@ -4,6 +4,9 @@ En este apartado se comentará acerca de las herramientas utilizadas para el alm
 ## Firebase
 Primero tuvimos que agregar Firebase mediante Firebase console, creando un proyecto de Firebase y conectándolo a la aplicación. Luego agregamos el archivo de de configuración de Firebase para Android en la aplicación y añadimos el complemento de google-services y la dependencia para el SDK principal de Firebase a nuestros archivos de Gradle.
 
+### Entidades
+Para esta aplicación serán necesarias las siguientes entidades bases:
+
 ### DAOs
 Para poder realizar las operaciones sobre la base de datos Firebase desde nuestra aplicación, se ha optado por la generación de un DAO general para todas las operaciones CRUD que son comunes para todas nuestras clases, y un DAO específico para cada entidad para aquellos métodos que son de una entidad en concreto. Esta clase se llama `GenericDAO`, y en ella tenemos los métodos `insert`,`modify`,`findById`,`update` y `delete`. A mayores tenemos un método `getTable` que se encarga de ir a buscar a Firebase la tabla que le corresponde según el objeto con el que estemos tratando. El `tableName` viene definido en en el DAO específico de la entidad, por ejemplo, en el caso que se expone abajo, en el `PhotoDAO` le indicamos que se trata de la tabla en Firebase llamada "photos":
 ```Java
