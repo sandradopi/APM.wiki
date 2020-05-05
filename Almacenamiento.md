@@ -26,3 +26,59 @@ FirebaseDatabase.getInstance().getReference(tableName)
 ```Java
 public PhotoDAO() { super(Photo.class, "photos"); }
 ```
+### Ejemplo
+A continuación se va a mostrar un acceso a la BD para realizar una operación. En este ejemplo se va a plasmar como se ha realizado la operación de apuntarse a un evento. Para ello desde la actividad `EventInfoActivity` se realiza la tarea asíncrona `Subscribe`, donde principalmente nos vamos a centrar en la llamada `createAttendee`.
+```Java
+ private class Subscribe extends AsyncTask<Void, Void, Void> {
+        @Override
+        protected Void doInBackground(Void... voids) {
+            Event eventSelect;
+            eventSelect  = persistentUserInfo.getEventRecommended(eventSelectId);
+            attendeeService.createAttendee(currentUser.getUid(), eventSelect.getId());
+            persistentUserInfo.addEvent(getApplicationContext(),eventSelect);
+            persistentUserInfo.deleteRecommendedEvent(getApplicationContext(), eventSelect);
+
+            return null;
+        }
+    }
+```
+Luego en `AttendeeService` tenemos el método `createAttendee`, donde se creará el attendee, que es la relación entre usuario y evento, en definitiva, un asistente, y hacemos la llamada al método `insert` que hereda el AttendeeDAO` del `GenericDAO`.
+```Java
+public boolean createAttendee(String idUser, String idEvent) {
+
+        Attendee attendee = new Attendee(
+                idUser,
+                idEvent
+        );
+
+        try {
+            attendeeDAO.insert(attendee);
+        } catch (DuplicatedInstanceException e) {
+            Log.e(TAG, "tried to insert an existing id");
+            return false;
+        }
+
+        return true;
+    }
+```
+En este método se recuperará la referencia a la tabla, verificamos si tiene id, si tiene comprobamos si existe, y si existe, no lo puede insertar, en caso contrario se inserta en la BD. En el caso de no tener un id preestablecido, se le asigna un nuevo id y se inserta en la BD.
+```Java
+public String insert (T entity) throws DuplicatedInstanceException {
+        DatabaseReference table = getTable();
+        if (entity.hasId()) {
+            try {
+                findById(entity.getId());
+                throw new DuplicatedInstanceException();
+            } catch (InstanceNotFoundException e) {
+                table.child(entity.getId()).setValue(entity);
+                return entity.getId();
+            }
+        }
+        else {
+            String newId = table.push().getKey();
+            entity.setId(newId);
+            table.child(newId).setValue(entity);
+            return newId;
+        }
+    }
+```
