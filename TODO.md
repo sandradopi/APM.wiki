@@ -1,6 +1,5 @@
 ### Prioritario
 * **_Morano y Sandra:_** **WIKI ALMACENAMIENTO CON DIAGRAMA DE LAS TABLAS Y GOOGLE PLAY SUBIR**
-* Recomendados no funciona correctamente porque en location ya no se muestra la provincia, sino toda la dirección, hay que cambiarlo para que use CompleteAdress>province.
 
 ### Movidas del mapa
 * **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
