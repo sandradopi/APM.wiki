@@ -2,9 +2,8 @@
 * **_Morano y Sandra:_** **WIKI ALMACENAMIENTO CON DIAGRAMA DE LAS TABLAS Y GOOGLE PLAY SUBIR**
 
 ### Movidas del mapa
-* **_Morano_:** Eventos de mi alrededor y cuando quitas zoom que vayan apareciendo más
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
-* **_Morano_:** Me pide GPS y no hace nada, no me va al sitio: añadir acceso a los ajustes para activar el GPS.
+* **_Morano_:** Me pide GPS y no hace nada, no me va al sitio: añadir acceso a los ajustes para activar el GPS. Ya implementado, solo falta añadirlo allí donde sea necesario.
 * **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también.
 
 
