@@ -16,6 +16,7 @@
 * Pasar todos los textos al archivo `strings.xml`.
 * Aforo ilimitado
 * Ordenar por fecha eventos pasados y próximos.
+* En recomendados mostrar la imagen del evento en la izquierda y no el icono por defecto.
 
 ### Bugs
 * En recomendados hay eventos pasados
@@ -25,7 +26,8 @@
 * No se edita bien el evento
 * Notificacion endless
 * Añadir toolbar a event info, mapa y resto
-* Quitar titulo reomendados
+* Quitar titulo recomendados
+
 
 
 
