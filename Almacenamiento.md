@@ -42,7 +42,7 @@ A continuación se va a mostrar un acceso a la BD para realizar una operación. 
         }
     }
 ```
-Luego en `AttendeeService` tenemos el método `createAttendee`, donde se creará el attendee, que es la relación entre usuario y evento, en definitiva, un asistente, y hacemos la llamada al método `insert` que hereda el AttendeeDAO` del `GenericDAO`.
+Luego en `AttendeeService` tenemos el método `createAttendee`, donde se creará el attendee, que es la relación entre usuario y evento, en definitiva, un asistente, y hacemos la llamada al método `insert` que hereda el `AttendeeDAO` del `GenericDAO`.
 ```Java
 public boolean createAttendee(String idUser, String idEvent) {
 
