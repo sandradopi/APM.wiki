@@ -24,7 +24,7 @@
 * No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta.
 * No se edita bien el evento
 * Notificacion endless
-* Añadir toolbar a event info y resto
+* Añadir toolbar a event info, mapa y resto
 
 
 ### Dudas (Morano)
