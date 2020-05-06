@@ -17,13 +17,6 @@
 * Pasar todos los textos al archivo `strings.xml`.
 * Aforo ilimitado
 
-### Pendientes de modificación
-* **_Josefina:_** Que no deje valorar al organizador 
-* **_Josefina:_** Meter estrellitas en la lista de valoraciones
-* **_Josefina:_** Una valoración por usuario. Editable
-* **_Josefina:_** Todos los eventos pasados están como no_rated por que está sin hacer tema valoraciones
-* **_Josefina:_** Quitar dialogo información, valoraciones del organizador y meter estrellitas organizador
-
 ### Bugs
 * En recomendados hay eventos pasados
 * "Cerrar sesión" en organizador no funciona (?)
