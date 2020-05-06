@@ -1,6 +1,5 @@
 ### Prioritario
 * **_Morano y Sandra:_** **WIKI ALMACENAMIENTO CON DIAGRAMA DE LAS TABLAS Y GOOGLE PLAY SUBIR**
-* Error en NextEvents y así por NullPointerException.
 
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
