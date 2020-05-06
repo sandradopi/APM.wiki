@@ -12,10 +12,10 @@
 * **_Sandra:_** Poder editar un evento
 * **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
 * **_Estela:_** Spinner al cargar los recomendados.
-* **_Estela:_** Cargarse notificaciones boton y el apartado del menu de notificaciones
 * **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * Pasar todos los textos al archivo `strings.xml`.
 * Aforo ilimitado
+* Ordenar por fecha eventos pasados y próximos.
 
 ### Bugs
 * En recomendados hay eventos pasados
