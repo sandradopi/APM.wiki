@@ -25,6 +25,8 @@
 * No se edita bien el evento
 * Notificacion endless
 * Añadir toolbar a event info, mapa y resto
+* Quitar titulo reomendados
+
 
 
 ### Dudas (Morano)
