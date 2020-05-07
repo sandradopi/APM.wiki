@@ -109,7 +109,7 @@ Se han creado distintas clases para separar las funcionalidades de "User" y "Org
 diagrama se muestra, para una de estas clases, los datos que se ha decidido guardar.
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/DiagramPersistent.jpg" width="800px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/DiagramPersistent.jpg" width="500px"/>
 </p>
 
 Para trabajar con este tipo de almacenamiento utilizamos Gson, que es una librería Java de código abierto que nos permite convertir facilmente objetos Java a y desde JSON.
