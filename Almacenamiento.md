@@ -108,6 +108,10 @@ Se utiliza este tipo de almacenamiento para reducir las llamadas a la base de da
 Se han creado distintas clases para separar las funcionalidades de "User" y "Organizer". En el siguiente
 diagrama se muestra, para una de estas clases, los datos que se ha decidido guardar.
 
+<p align="center">
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/DiagramPersistent.jpg" width="800px"/>
+</p>
+
 Para trabajar con este tipo de almacenamiento utilizamos Gson, que es una librería Java de código abierto que nos permite convertir facilmente objetos Java a y desde JSON.
 
 A continuación veremos un ejemplo de escritura y otro de lectura para este tipo de almacenamiento.
