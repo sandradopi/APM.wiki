@@ -103,3 +103,35 @@ SharedPreferences preferences = getSharedPreferences("PREFERENCES", MODE_PRIVATE
 ```
 
 ### JSONs
+
+Se utiliza este tipo de almacenamiento para reducir las llamadas a la base de datos. Para esto, guardamos en un archivo JSON distintos tipos de datos que son requeridos a menudo por la aplicación, como por ejemplo, la lista de eventos a los que está apuntado un usuario.
+Se han creado distintas clases para separar las funcionalidades de "User" y "Organizer". En el siguiente
+diagrama se muestra, para una de estas clases, los datos que se ha decidido guardar.
+
+Para trabajar con este tipo de almacenamiento utilizamos Gson, que es una librería Java de código abierto que nos permite convertir facilmente objetos Java a y desde JSON.
+
+A continuación veremos un ejemplo de escritura y otro de lectura para este tipo de almacenamiento.
+
+```Java
+    public static PersistentUserInfo getPersistentUserInfo(Context context) {
+        Gson gson = new Gson();
+        PersistentUserInfo persistentUserInfo = null;
+        try {
+            persistentUserInfo = gson.fromJson(new FileReader(context.getFilesDir().getPath() + "persistent_info.json"), PersistentUserInfo.class);
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();
+        }
+        return persistentUserInfo;
+    }
+```
+
+```Java
+    public static void setPersistentUserInfo(Context context, PersistentUserInfo persistentUserInfo) {
+        try (Writer writer = new FileWriter(context.getFilesDir().getPath() + "persistent_info.json")) {
+            Gson gson = new GsonBuilder().create();
+            gson.toJson(persistentUserInfo, writer);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+```
