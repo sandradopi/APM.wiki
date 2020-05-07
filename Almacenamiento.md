@@ -105,8 +105,7 @@ SharedPreferences preferences = getSharedPreferences("PREFERENCES", MODE_PRIVATE
 ### JSONs
 
 Se utiliza este tipo de almacenamiento para reducir las llamadas a la base de datos. Para esto, guardamos en un archivo JSON distintos tipos de datos que son requeridos a menudo por la aplicación, como por ejemplo, la lista de eventos a los que está apuntado un usuario.
-Se han creado distintas clases para separar las funcionalidades de "User" y "Organizer". En el siguiente
-diagrama se muestra, para una de estas clases, los datos que se ha decidido guardar.
+Se han creado distintas clases, llamadas PersistentUserInfo y PersistentOrganizerInfo, para separar las funcionalidades de "User" y "Organizer", respectivamente. En el siguiente diagrama se muestra, para una de estas clases, los datos que se ha decidido guardar.
 
 <p align="center">
  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Almacenamiento/DiagramPersistent.jpg" width="500px"/>
