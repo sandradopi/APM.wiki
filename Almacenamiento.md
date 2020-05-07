@@ -92,7 +92,7 @@ Se utilizará esta interfaz para guardar los datos más básicos del usuario. Ex
 En nuestro caso, utilizamos esta interfaz para guardar los siguientes datos. Respecto al usuario de firebase, se guardará el id, el email y el nombre. Además, se guardará el nombre completo, el email y el nombre de usuario introducidos por el usuario en la propia aplicación. Por último, se guarda un parámetro para diferenciar el tipo de cuenta: "user" u "organizer".
 
 Las modificaciones de estos valores deben pasar por un objeto Editor para asegurar que se mantengan en un estado consistente.
-Un ejemplo de la modificación de estos campos se puede ver al guardar los ajustes de un usuario.
+Un ejemplo de la modificación de estos campos se puede ver en el siguiente ejemplo, que corresponde a la función de guardar los cambios en los ajustes de un usuario.
 ```Java
 SharedPreferences preferences = getSharedPreferences("PREFERENCES", MODE_PRIVATE);
             SharedPreferences.Editor editor = preferences.edit();
