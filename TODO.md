@@ -17,6 +17,7 @@
 * Aforo ilimitado
 * Ordenar por fecha eventos pasados y próximos.
 * En recomendados mostrar la imagen del evento en la izquierda y no el icono por defecto.
+* Revisar estrellas organizador. Creo que no se setea el valor.
 
 ### Bugs
 * En recomendados hay eventos pasados
