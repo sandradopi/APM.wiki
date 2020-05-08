@@ -2,14 +2,13 @@
 * Ciclo de vida
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
-* **_Morano_:** Me pide GPS y no hace nada, no me va al sitio: añadir acceso a los ajustes para activar el GPS. Ya implementado, solo falta añadirlo allí donde sea necesario.
-* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también.
+* **_Morano_:** Me pide GPS y no me va a mi ubicación. Añadir acceso a los ajustes para activar el GPS en buscador, crear evento y crear organizador.
+* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
 
 
 ### General
 * **_Penita_** Notificaciones
 * Pasar todos los textos al archivo `strings.xml`.
-* Aforo ilimitado
 * Ordenar por fecha eventos pasados y próximos.
 * En recomendados mostrar la imagen del evento en la izquierda y no el icono por defecto.
 * Revisar estrellas organizador. Creo que no se setea el valor.
