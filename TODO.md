@@ -12,7 +12,7 @@
 ### General
 * **_Penita_** Notificaciones
 * **_Penita_:** En recomendados hay eventos pasados
-* **_Josefina_:**Pasar todos los textos al archivo `strings.xml`.
+* **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
 * **_Sandra_:** Ordenar por fecha eventos pasados y próximos.
 * **_Morano_:** Añadir toolbar a event info
 
