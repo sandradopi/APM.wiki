@@ -3,12 +3,12 @@
 **Nombre del Equipo:** FindMyRhythm
 
 **Miembros, roles y funcionalidades:**
-1. Sandra Dopico Cantarero -> CEO
-2. Juan Manuel Rey Escobar -> Responsable UX
-3. José Morano Sánchez -> Responsable de Social Media y APIs
-4. Daniel Pena Docampo -> CTO
-5. Estela Surís Graña -> Responsable de sensórica y geolocalización
-6. Josefina Noya Vecino -> Responsable de BD
+1. Sandra Dopico Cantarero -> CEO (Responsable de Social Media)
+2. Juan Manuel Rey Escobar -> Responsable de sensórica, geolocalización y APIs
+3. José Morano Sánchez -> CTO 
+4. Daniel Pena Docampo -> Responsable de BD
+5. Estela Surís Graña -> Responsable UX
+6. Josefina Noya Vecino -> Responsable UX
 
 **Descripción breve del proyecto y funcionalidades básicas:**
 
