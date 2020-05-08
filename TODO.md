@@ -1,35 +1,32 @@
 ### Prioritario
-* Ciclo de vida
+* **_Josefina, Estela, Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado y formularios) 
+* **_Sandra_:** No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta. Cambiar dialogo de cuando solo tienes una cuenta con crear cuenta contraria, la que tienes y boton de cancelar y si tienes 2 cuentas quitar el no
+* **_Manu_:** Fotos wiki no se ven y la wiki de sensorica
+
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
 * **_Morano_:** Me pide GPS y no me va a mi ubicación. Añadir acceso a los ajustes para activar el GPS en buscador, crear evento y crear organizador.
-* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
+
 
 
 ### General
 * **_Penita_** Notificaciones
-* Pasar todos los textos al archivo `strings.xml`.
-* Ordenar por fecha eventos pasados y próximos.
-* En recomendados mostrar la imagen del evento en la izquierda y no el icono por defecto.
-* Revisar estrellas organizador. Creo que no se setea el valor.
-* Mensaje de no tiene recomendados
-* Volver a la lista original de recomendados (?)
+* **_Penita_:** En recomendados hay eventos pasados
+* **_Manu_:**Pasar todos los textos al archivo `strings.xml`.
+* **_Sandra_:** Ordenar por fecha eventos pasados y próximos.
+* **_Morano_:** Añadir toolbar a event info, mapa y resto
 
 ### Bugs
-* En recomendados hay eventos pasados
-* "Cerrar sesión" con facebook no funciona (?)
-* Cuando se eliminan eventos de la base de datos se siguen mostrando en la aplicación. (?)
-* No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta.
-* No se edita bien el evento
-* Notificacion endless
-* Añadir toolbar a event info, mapa y resto
-* Se desloguea al darle hacia atrás una vez logueado
-* Scroll en EnventInfo
+* **_Josefina_:** Revisar estrellas organizador. Creo que no se setea el valor.
+* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
+* **_Sandra_:** Scroll descripción evento
+* **_Morano_:**"Cerrar sesión" con facebook no funciona (?)
+* **_Estela_:**  No se edita bien el evento
+* **_Estela_:** Scroll en EnventInfoOrganicer, EventInfo y EventInfoFineshed en las descripciones
 
 
-### Dudas (Morano)
+### Próximos
+* Cuando se eliminan eventos de la base de datos se siguen mostrando en la aplicación.
+* En recomendados mostrar la imagen del evento y no el icono por defecto en recomendados y perfil.
 * No veo la utilidad de guardar los recomendados en el Persistent si total llamamos cada vez que entramos en Recomendados. En EventInfoActivity miraría siempre si está disponible en Persistent y si no obtenerlo de la base de datos, sin hacer la comprobación de recomendado. Sería mejor que devolviera una excepción en lugar de nulo si no lo encuenta: InstanceNotFoundException.
-
-
-
 
