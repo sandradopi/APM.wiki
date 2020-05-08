@@ -14,6 +14,7 @@
 * En recomendados mostrar la imagen del evento en la izquierda y no el icono por defecto.
 * Revisar estrellas organizador. Creo que no se setea el valor.
 * Mensaje de no tiene recomendados
+* Volver a la lista original de recomendados (?)
 
 ### Bugs
 * En recomendados hay eventos pasados
