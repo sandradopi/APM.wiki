@@ -19,7 +19,7 @@
 ### Bugs
 * **_Josefina_:** Revisar estrellas organizador. Creo que no se setea el valor.
 * **_Josefina_:** Estrellas estela
-* **_Morano_:**"Cerrar sesión" con facebook no funciona (?)
+* **_Morano_:**"Cerrar sesión" con facebook no funciona (?): Falta probarlo
 * **_Estela_:**  No se edita bien el evento
 * **_Estela_:** Scroll en EnventInfoOrganicer, EventInfo y EventInfoFineshed en las descripciones
 
