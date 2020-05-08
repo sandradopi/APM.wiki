@@ -9,8 +9,6 @@
 
 ### General
 * **_Penita_** Notificaciones
-* **_Sandra:_** Poder editar un evento
-* **_Sandra:_** Que se ponga el logo por defecto en la imagen y no obligue a añadir foto
 * **_Estela:_** Spinner al cargar los recomendados.
 * **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * Pasar todos los textos al archivo `strings.xml`.
