@@ -1,12 +1,11 @@
 ### Prioritario
-* **_Josefina, Estela, Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado y formularios) 
+* **_Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado ) 
 * **_Sandra_:** No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta. Cambiar dialogo de cuando solo tienes una cuenta con crear cuenta contraria, la que tienes y boton de cancelar y si tienes 2 cuentas quitar el no
 * **_Manu_:** Fotos wiki no se ven y la wiki de sensorica
 
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
 * **_Morano_:** Me pide GPS y no me va a mi ubicación. Añadir acceso a los ajustes para activar el GPS en buscador, crear evento y crear organizador.
-
 
 
 ### General
