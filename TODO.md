@@ -1,7 +1,8 @@
 ### Prioritario
+* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
 * **_Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado ) 
-* **_Sandra_:** No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta. Cambiar dialogo de cuando solo tienes una cuenta con crear cuenta contraria, la que tienes y boton de cancelar y si tienes 2 cuentas quitar el no
 * **_Manu_:** Fotos wiki no se ven y la wiki de sensorica
+* **_Sandra_:** No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta. Cambiar dialogo de cuando solo tienes una cuenta con crear cuenta contraria, la que tienes y boton de cancelar y si tienes 2 cuentas quitar el no
 
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
@@ -11,14 +12,13 @@
 ### General
 * **_Penita_** Notificaciones
 * **_Penita_:** En recomendados hay eventos pasados
-* **_Manu_:**Pasar todos los textos al archivo `strings.xml`.
+* **_Josefina_:**Pasar todos los textos al archivo `strings.xml`.
 * **_Sandra_:** Ordenar por fecha eventos pasados y próximos.
-* **_Morano_:** Añadir toolbar a event info, mapa y resto
+* **_Morano_:** Añadir toolbar a event info
 
 ### Bugs
 * **_Josefina_:** Revisar estrellas organizador. Creo que no se setea el valor.
-* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
-* **_Sandra_:** Scroll descripción evento
+* **_Josefina_:** Estrellas estela
 * **_Morano_:**"Cerrar sesión" con facebook no funciona (?)
 * **_Estela_:**  No se edita bien el evento
 * **_Estela_:** Scroll en EnventInfoOrganicer, EventInfo y EventInfoFineshed en las descripciones
