@@ -25,6 +25,7 @@
 * Notificacion endless
 * Añadir toolbar a event info, mapa y resto
 * Se desloguea al darle hacia atrás una vez logueado
+* Scroll en EnventInfo
 
 
 ### Dudas (Morano)
