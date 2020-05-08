@@ -8,8 +8,6 @@
 
 ### General
 * **_Penita_** Notificaciones
-* **_Estela:_** Spinner al cargar los recomendados.
-* **_Estela:_** Revisar TODAS las pantallas landscape y tablet que estén todas bien con las nuevas interfaces
 * Pasar todos los textos al archivo `strings.xml`.
 * Aforo ilimitado
 * Ordenar por fecha eventos pasados y próximos.
