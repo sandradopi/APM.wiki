@@ -1,5 +1,5 @@
 ### Prioritario
-
+* Ciclo de vida
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
 * **_Morano_:** Me pide GPS y no hace nada, no me va al sitio: añadir acceso a los ajustes para activar el GPS. Ya implementado, solo falta añadirlo allí donde sea necesario.
