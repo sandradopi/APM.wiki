@@ -18,7 +18,7 @@
 
 ### Bugs
 * En recomendados hay eventos pasados
-* "Cerrar sesión" en organizador no funciona (?)
+* "Cerrar sesión" con facebook no funciona (?)
 * Cuando se eliminan eventos de la base de datos se siguen mostrando en la aplicación. (?)
 * No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta.
 * No se edita bien el evento
