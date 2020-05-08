@@ -14,7 +14,7 @@
 * **_Penita_:** En recomendados hay eventos pasados
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
 * **_Sandra_:** Ordenar por fecha eventos pasados y próximos.
-* **_Morano_:** Añadir toolbar a event info
+* **_Morano_:** Añadir toolbar a event info (?): Ya la tiene, pero sin acceso a los elementos del menú.
 
 ### Bugs
 * **_Josefina_:** Revisar estrellas organizador. Creo que no se setea el valor.
