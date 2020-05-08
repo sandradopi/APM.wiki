@@ -24,6 +24,7 @@
 * No se edita bien el evento
 * Notificacion endless
 * Añadir toolbar a event info, mapa y resto
+* Se desloguea al darle hacia atrás una vez logueado
 
 
 ### Dudas (Morano)
