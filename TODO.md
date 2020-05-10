@@ -2,7 +2,7 @@
 * **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.
 * **_Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado ) 
 * **_Manu_:** Fotos wiki no se ven y la wiki de sensorica
-* **_Sandra_:** No actualización de los datos de un usuario cuando este decide sobrescribir su cuenta. Cambiar dialogo de cuando solo tienes una cuenta con crear cuenta contraria, la que tienes y boton de cancelar y si tienes 2 cuentas quitar el no
+
 
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
