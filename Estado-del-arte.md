@@ -12,11 +12,11 @@ En caso de ser organizador de eventos permite:
 * Ver estadísticas de asistencia y ventas
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1501.PNG" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1500.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventbrite/IMG_1501.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventbrite/IMG_1500.PNG" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1504.PNG" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventbrite/IMG_1505.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventbrite/IMG_1504.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventbrite/IMG_1505.PNG" width="300px"/>
 </p>
 
 **2. TicketMaster:**
@@ -26,11 +26,11 @@ En caso de ser organizador de eventos permite:
 * Activación de notificaciones con cuenta atrás para la salida a la venta de entradas
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1507.PNG" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1506.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/ticketmaster/IMG_1507.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/ticketmaster/IMG_1506.PNG" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1508.PNG" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/ticketmaster/IMG_1509.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/ticketmaster/IMG_1508.PNG" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/ticketmaster/IMG_1509.PNG" width="300px"/>
 </p>
 
 **3. Wegow Conciertos:**
@@ -44,14 +44,14 @@ En caso de ser organizador de eventos permite:
 * Gestiona la venta de entradas
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image1.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image2.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image2.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image3.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image4.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image4.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image5.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/wegow/Image6.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image5.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/wegow/Image6.jpeg" width="300px"/>
 </p>
 
 **4. Stubhub: entradas de eventos:**
@@ -61,14 +61,14 @@ En caso de ser organizador de eventos permite:
 * Compra y venta de entradas
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image1.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image2.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image2.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image3.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image4.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image4.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image5.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/stubhub/Image6.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image5.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/stubhub/Image6.jpeg" width="300px"/>
 </p>
 
 **5. EventSeeker:**
@@ -80,13 +80,13 @@ En caso de ser organizador de eventos permite:
 * Creación de un calendario personalizado en base a gustos y localización
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker1.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker2.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventseeker/seeker1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventseeker/seeker2.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker3.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker4.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventseeker/seeker3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventseeker/seeker4.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventseeker/seeker5.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventseeker/seeker5.jpeg" width="300px"/>
 </p>
 
 **6. All Events in City:**
@@ -98,11 +98,11 @@ En caso de ser organizador de eventos permite:
 * Compra de tickets inmediata
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city1.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city2.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventscity/city1.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventscity/city2.jpeg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city3.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/eventscity/city4.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventscity/city3.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/eventscity/city4.jpeg" width="300px"/>
 </p>
 
 **7. Bandsintown:**
@@ -130,13 +130,13 @@ En caso de ser organizador de eventos permite:
 * Vincular aplicación con otras cuentas de otras aplicaciones o con la biblioteca del teléfono, de forma que se encuentren artistas a los que poder tener en cuenta. 
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Busqueda_Lugar.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Artistas.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Conciertos_Lugar.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Menu_Configuracion.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Publicaciones.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/bandsintown/Bandsintown_Ubicacion.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Busqueda.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Busqueda_Lugar.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Artistas.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Conciertos_Lugar.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Menu_Configuracion.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Publicaciones.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/bandsintown/Bandsintown_Ubicacion.png" width="300px"/>
 </p>
 
 **8. Songkick**
@@ -157,11 +157,11 @@ En caso de ser organizador de eventos permite:
 * Visualizar los eventos de un artista.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Artists.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Concerts.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Locations.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Locations_menu.png" width="300px"/><br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/songkick/Songkick_Plans.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/songkick/Songkick_Artists.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/songkick/Songkick_Concerts.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/songkick/Songkick_Locations.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/songkick/Songkick_Locations_menu.png" width="300px"/><br>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/songkick/Songkick_Plans.png" width="300px"/>
 </p>
 
 **9. DICE: Entradas a conciertos**
@@ -179,14 +179,14 @@ datos recogidos de Spotify.
 * Indicar asistencia a eventos, con posibilidad de especificar si ésta es individual o en grupo.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-intro.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-main.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-intro.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-main.jpg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-location.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-spotify.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-location.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-spotify.jpg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-search.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/dice/dice-event.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-search.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/dice/dice-event.jpg" width="300px"/>
 </p>
 
 
@@ -203,11 +203,11 @@ datos recogidos de Spotify.
 * Sugerir artistas, eventos o localizaciones no disponibles en la aplicación ("feedback" de los usuarios).
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-main.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-list.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/streo/streo-main.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/streo/streo-list.jpg" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-upcoming.jpg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/streo/streo-menu.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/streo/streo-upcoming.jpg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/streo/streo-menu.jpg" width="300px"/>
 </p>
 
 **11. Xceed:**
@@ -222,13 +222,13 @@ datos recogidos de Spotify.
 * Sistema de notificaciones.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/popular.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/mapa.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Xceed/popular.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Xceed/mapa.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/genero.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/busqueda.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Xceed/genero.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Xceed/busqueda.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Xceed/favorito.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Xceed/favorito.png" width="300px"/>
 </p>
 
 **12. Orquestas de Galicia:**
@@ -240,15 +240,15 @@ datos recogidos de Spotify.
 * Información sobre el ranking de las orquestas siguiendo un sistema de puntos
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/principal1.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/principal2.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/principal1.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/principal2.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/calendario.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/mapa.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/calendario.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/mapa.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/lista.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/fichajes.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/lista.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/fichajes.png" width="300px"/>
   <br>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/ranking.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Orquestas%20de%20galicia/videos.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/ranking.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/EstadoArte/Orquestas%20de%20galicia/videos.png" width="300px"/>
 </p>
