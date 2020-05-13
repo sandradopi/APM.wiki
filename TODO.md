@@ -1,7 +1,7 @@
 ### Prioritario
 * ~~**_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.~~
 * **_Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado ) y cuando pulsas sobre un evento pasado y le das hacia atras vuelve al perfil con el tab seleccionado el de proximos no en la lista de pasados
-* **_Manu_:** Fotos wiki no se ven y la wiki de sensorica
+* **_Manu_:** ~~Fotos wiki no se ven~~ y la wiki de sensorica
 
 
 ### Movidas del mapa
