@@ -49,3 +49,8 @@ Finalmente, en el momento que el sensor detecte un cambio en la iluminación, en
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/oscuro.png" width="300px"/>
   
 </p>
+
+### GPS
+La base del GPS es la triangulación por satélite. Para triangular, el GPS precisa de distintas métricas proporcionadas por distintos sensores incorporados en los dispositivos, como sensores de posición, giroscopios y acelerómetros.  
+
+En el caso de __FindMyRythm__, existen diversas funcionalidades que implican geolocalización (obtención de la ubicación de un organizador, ubicación de los eventos en el mapa, etc). Para obtener dicha información, la aplicación no hace uso de los sensores directamente, sino que se sirve del API de Fused Location Provider. 
