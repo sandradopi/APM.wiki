@@ -45,7 +45,7 @@ Finalmente, en el momento que el sensor detecte un cambio en la iluminación, en
     }
 ```
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/claro.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/oscuro.ong" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/claro" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/oscuro" width="300px"/>
   
 </p>
