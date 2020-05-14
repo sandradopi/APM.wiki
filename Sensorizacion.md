@@ -1,2 +1,2 @@
 ### Sensor de Iluminación
-Para nuestra aplicación se ha decidido añadir un sensor de iluminación en el apartado 'Buscador' del usuario.
+Para nuestra aplicación se ha decidido añadir un sensor de iluminación en el apartado del menú `Buscador` iniciando sesión en la aplicación como un usuario. De esta manera, si se posee un bajo nivel de iluminación, el mapa del buscador de eventos se pondrá en modo noche, favoreciendo así su correcta visualización. Para ello se han realizado los siguientes cambios en la clase `SearchEventsActivity`:
