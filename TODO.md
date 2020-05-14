@@ -2,7 +2,9 @@
 * ~~**_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación.~~
 * ~~**_Manu_:** Ciclo de vida (Se desloguea al darle hacia atrás una vez logueado ).~~
 * **_Manu_:** Cuando pulsas sobre un evento pasado y le das hacia atras vuelve al perfil con el tab seleccionado el de proximos no en la lista de pasados.
+* **_Manu_:** Cuando se inicia la app y va al perfil, si das hacia atras vuelve a la splash activity
 * **_Manu_:** ~~Fotos wiki no se ven~~ y la wiki de sensorica
+* No puede haber eventos pasados en el mapa.
 
 
 ### Movidas del mapa
