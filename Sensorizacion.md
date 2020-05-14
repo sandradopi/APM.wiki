@@ -21,29 +21,26 @@ Luego registramos un SensorEventListener para el sensor indicado en el método `
         sensorManager.unregisterListener(this);
     }
 ```
-```Java
+
 Finalmente, en el momento que el sensor detecte un cambio en la iluminación, en el caso de que la cantidad de luz sea poca se cambiará el estilo del mapa y se utilizará el modo oscuro, en caso contrario, se dejará el estilo del mapa estandar.
-  @Override
+ ```Java
+ @Override
     public void onSensorChanged(SensorEvent sensorEvent) {
         float amountOfLight = sensorEvent.values[0];
-        if(sensorEvent.sensor.getType() == Sensor.TYPE_LIGHT){
 
+        if(sensorEvent.sensor.getType() == Sensor.TYPE_LIGHT){
             if((amountOfLight > 20000)){
                 if(mMap!=null){
                     boolean success = mMap.setMapStyle(
                             MapStyleOptions.loadRawResourceStyle(
-                                    this, R.raw.style_json_default));
-                }
-
+                                    this, R.raw.style_json_default));}
             }else{
                 if(mMap!=null){
                 boolean success = mMap.setMapStyle(
                         MapStyleOptions.loadRawResourceStyle(
                                 this, R.raw.style_json));
                 }
-
             }
-
         }
     }
 ```
