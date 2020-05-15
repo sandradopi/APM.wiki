@@ -8,7 +8,6 @@
 
 ### Movidas del mapa
 * **_Morano_:** Filtros de búsqueda con opciones premarcadas
-* ~~**_Morano_:** Me pide GPS y no me va a mi ubicación. Añadir acceso a los ajustes para activar el GPS en buscador, crear evento y crear organizador.~~
 * **_Morano_:** Agrupar el código para crear marcadores en una función.
 
 
