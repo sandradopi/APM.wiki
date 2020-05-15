@@ -1,5 +1,5 @@
 ### Prioritario
-* **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación. (La Coruña)
+* **_Manu_:** **La Coruña y A Coruña!!!! Al crear perfil y eventos**
 * **_Manu_:** Ciclo de vida: Cuando pulsas sobre un evento pasado y le das hacia atrás vuelve al perfil con el tab seleccionado el de próximos no en la lista de pasados.
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atrás vuelve a la splash activity
 * **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil y sigo dando atrás y vuelve a ajustes
