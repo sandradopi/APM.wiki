@@ -7,7 +7,7 @@
 * Toast en ingles a la hora de crear usuarios
 * Evitar modificar el correo
 * Buscar en el mapa Coruña en crear organizador casca
-* Cuando no acabas de crearte el organizador casca
+* Cuando no acabas de crearte el organizador casca "java.lang.NullPointerException: Attempt to invoke virtual method 'boolean java.lang.String.equals(java.lang.Object)' on a null object reference"
 
 
 ### Movidas del mapa
