@@ -5,6 +5,7 @@
 * **_Manu_:** Cuando se inicia la app y va al perfil, si das hacia atras vuelve a la splash activity
 * ~~**_Manu_:** Fotos wiki no se ven y la wiki de sensorica~~
 * No puede haber eventos pasados en el mapa.
+* La Coruña
 
 
 ### Movidas del mapa
