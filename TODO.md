@@ -4,7 +4,7 @@
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atras vuelve a la splash activity
 * No puede haber eventos pasados en el mapa.
 * Organizador el problema es que al crearlo no se me busca la localizacion de organizacion, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0
-
+* No modifica la fecha del evento y cuando edite fecha aparezca marcada en el dialog de la fecha la fecha que tenia
 
 
 
