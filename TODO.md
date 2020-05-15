@@ -2,6 +2,7 @@
 * **_Manu_:** Añadir la lógica de solicitar localización para el perfil de usuario también, búsqueda de tu ubicación. (La Coruña)
 * **_Manu_:** Ciclo de vida: Cuando pulsas sobre un evento pasado y le das hacia atras vuelve al perfil con el tab seleccionado el de proximos no en la lista de pasados.
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atras vuelve a la splash activity
+* **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil
 * No puede haber eventos pasados en el mapa.
 * Organizador el problema es que al crearlo no se me busca la localizacion de organizacion, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 * Toast en ingles a la hora de crear usuarios
