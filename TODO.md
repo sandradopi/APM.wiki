@@ -5,6 +5,7 @@
 * No puede haber eventos pasados en el mapa.
 * Organizador el problema es que al crearlo no se me busca la localizacion de organizacion, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0
 * Toast en ingles a la hora de crear usuarios
+* Evitar modificar el correo
 
 
 
