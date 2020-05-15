@@ -14,7 +14,7 @@
 
 
 ### General
-* **_Penita_** Notificaciones
+* **_Penita_:** Notificaciones
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
 
 ### Bugs
