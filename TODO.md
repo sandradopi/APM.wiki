@@ -22,7 +22,7 @@
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
 
 ### Bugs
-* **_Estela_:**  * No modifica la fecha del evento y cuando edite fecha aparezca marcada en el dialog de la fecha la fecha que tenia
+* **_Estela_:**  No modifica la fecha del evento y cuando edite fecha aparezca marcada en el dialog de la fecha la fecha que tenia
 * **_Estela_:** Scroll en EnventInfoOrganicer, EventInfo y EventInfoFineshed
 
 
