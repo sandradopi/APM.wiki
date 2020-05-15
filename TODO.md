@@ -3,7 +3,7 @@
 * **_Manu_:** Ciclo de vida: Cuando pulsas sobre un evento pasado y le das hacia atras vuelve al perfil con el tab seleccionado el de proximos no en la lista de pasados.
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atras vuelve a la splash activity
 * No puede haber eventos pasados en el mapa.
-* Organizador el problema es que al crearlo no se me busca la localizacion de organizacion, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0
+* Organizador el problema es que al crearlo no se me busca la localizacion de organizacion, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 * Toast en ingles a la hora de crear usuarios
 * Evitar modificar el correo
 * Buscar en el mapa Coruña en crear organizador casca
