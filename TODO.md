@@ -7,6 +7,7 @@
 * Toast en ingles a la hora de crear usuarios
 * Evitar modificar el correo
 * Buscar en el mapa Coruña en crear organizador casca
+* Cuando no acabas de crearte el organizador casca
 
 
 ### Movidas del mapa
