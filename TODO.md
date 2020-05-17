@@ -3,13 +3,11 @@
 * **_Manu_:** Ciclo de vida: Cuando pulsas sobre un evento pasado y le das hacia atrás vuelve al perfil con el tab seleccionado el de próximos no en la lista de pasados.
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atrás vuelve a la splash activity
 * **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil y sigo dando atrás y vuelve a ajustes
-* **_Morano_:** **No puede haber eventos pasados en el mapa.**
 * **_Penita_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 * **_Sandra_:** USARME DE COMODÍN, CUANDO ACABE MI PARTE OS AVISO Y AYUDO
 
 ### Movidas del mapa
-* **_Morano_:** Filtros de búsqueda con opciones premarcadas
-* **_Morano_:** Agrupar el código para crear marcadores en una función.
+* **_Morano_:** Filtros de búsqueda con opciones premarcadas (añadir más filtros).
 
 ### General
 * **_Penita_:** Notificaciones
