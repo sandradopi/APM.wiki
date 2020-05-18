@@ -7,7 +7,7 @@
 * **_Sandra_:** USARME DE COMODÍN, CUANDO ACABE MI PARTE OS AVISO Y AYUDO
 
 ### Movidas del mapa
-* **_Morano_:** Filtros de búsqueda con opciones premarcadas (añadir más filtros).
+* **_Morano_:** Falta añadir filtro de rango de fechas.
 
 ### General
 * **_Penita_:** Notificaciones
