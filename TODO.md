@@ -8,6 +8,7 @@
 
 ### Movidas del mapa
 * **_Morano_:** Falta añadir filtro de rango de fechas.
+* Aligerar método onSensorChanged.
 
 ### General
 * **_Penita_:** Notificaciones
