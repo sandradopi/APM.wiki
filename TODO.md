@@ -12,8 +12,6 @@
 ### General
 * **_Penita_:** Notificaciones
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
-* **_Josefina_:** Quitar de `strings.xml` los parametros de Intents.
-* **_Josefina_:** Toast en ingles a la hora de crear usuarios
 * **_Estela_:** Evitar modificar el correo
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
 
