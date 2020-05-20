@@ -7,6 +7,7 @@
 * **_Sandra_:** USARME DE COMODÍN, CUANDO ACABE MI PARTE OS AVISO Y AYUDO
 
 ### Movidas del mapa
+* EL MAPA DE LA INFO DE LOS EVENTOS EN LANDSCAPE ESTA VACIO (?)
 * **_Morano_:** Falta añadir filtro de rango de fechas.
 * Los eventos que están en el mismo lugar se superponen y solo se ve uno (forzar que se vea el más cercano en el tiempo? mostrar el texto de todos en uno solo?)
 * Detalle menor: no mostrar nada cuando se usan los valores de precio por defecto en el diálogo de filtros.
@@ -14,12 +15,9 @@
 ### General
 * **_Penita_:** Notificaciones
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
-* **_Estela_:** Evitar modificar el correo
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
 
 ### Bugs
-* **_Estela_:**  No modifica la fecha del evento y cuando edite fecha aparezca marcada en el dialog de la fecha la fecha que tenia
-* **_Estela_:** Scroll en EnventInfoOrganicer, EventInfo y EventInfoFineshed
 
 
 
