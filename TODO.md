@@ -9,6 +9,7 @@
 ### Movidas del mapa
 * **_Morano_:** Falta añadir filtro de rango de fechas.
 * Aligerar método onSensorChanged.
+* Los eventos que están en el mismo lugar se superponen y solo se ve uno (forzar que se vea el más cercano en el tiempo? mostrar el texto de todos en uno solo?)
 
 ### General
 * **_Penita_:** Notificaciones
