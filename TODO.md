@@ -9,6 +9,7 @@
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atrás vuelve a la splash activity
 * **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil y sigo dando atrás y vuelve a ajustes
 #### Otros
+* Colores: material design (gris oscuro como primario y violeta como secundario) (?)
 * Recorte de las imágenes para mantener la proporción, mantener su tamaño original (?)
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
 
