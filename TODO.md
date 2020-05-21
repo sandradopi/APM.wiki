@@ -21,7 +21,7 @@
 
 ### UX
 
-* Recorte de las imágenes para mantener la proporción, mantener su tamaño original ?
+* Recorte de las imágenes para mantener la proporción, mantener su tamaño original (?)
 
 
 ### Próximos
