@@ -19,6 +19,10 @@
 ### Bugs
 
 
+### UX
+
+* Recorte de las imágenes para mantener la proporción, mantener su tamaño original ?
+
 
 ### Próximos
 * **_Sandra_:** No veo la utilidad de guardar los recomendados en el Persistent si total llamamos cada vez que entramos en Recomendados. En EventInfoActivity miraría siempre si está disponible en Persistent y si no obtenerlo de la base de datos, sin hacer la comprobación de recomendado. Sería mejor que devolviera una excepción en lugar de nulo si no lo encuentra InstanceNotFoundException.
