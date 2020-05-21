@@ -14,7 +14,6 @@
 ### General
 * **_Penita_:** Notificaciones
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
-* **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
 
 ### Bugs
 
@@ -22,6 +21,7 @@
 ### UX
 
 * Recorte de las imágenes para mantener la proporción, mantener su tamaño original (?)
+* **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
 
 
 ### Próximos
