@@ -7,7 +7,6 @@
 * **_Sandra_:** USARME DE COMODÍN, CUANDO ACABE MI PARTE OS AVISO Y AYUDO
 
 ### Movidas del mapa
-* EL MAPA DE LA INFO DE LOS EVENTOS EN LANDSCAPE ESTA VACIO (?)
 * **_Morano_:** Falta añadir filtro de rango de fechas.
 * Los eventos que están en el mismo lugar se superponen y solo se ve uno (forzar que se vea el más cercano en el tiempo? mostrar el texto de todos en uno solo?)
 * Detalle menor: no mostrar nada cuando se usan los valores de precio por defecto en el diálogo de filtros.
