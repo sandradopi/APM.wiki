@@ -30,5 +30,3 @@
 * En recomendados mostrar la imagen del evento y no el icono por defecto en recomendados y perfil.
 * Eliminar cuenta
 
-## Dudas
-* ¿Habría que poner el mismo locale siempre? Si los móviles tienen distinto locale guardarán la info de ubicación de distinta forma, algo que quizás afecte a la hora de interpretar las direcciones.
