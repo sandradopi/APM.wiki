@@ -10,13 +10,9 @@
 * **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil y sigo dando atrás y vuelve a ajustes
 #### Otros
 * Colores: _Material Design_ (gris oscuro como primario y violeta como secundario) (?)
-* Recorte de las imágenes para mantener la proporción, mantener su tamaño original (?)
+* **Sandra**: Mensaje de lo ideal es que tuviera estas proporciones a la hora de subida de la imagen.
+* **Dani**: Foto de proporciones modo reajustar
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design
-
-
-## Movidas del mapa
-* Los eventos que están en el mismo lugar se superponen y solo se ve uno (forzar que se vea el más cercano en el tiempo? mostrar el texto de todos en uno solo?)
-* Detalle menor: no mostrar nada cuando se usan los valores de precio por defecto en el diálogo de filtros.
 
 ## General
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
