@@ -1,6 +1,6 @@
 ## Prioritario
 * **_Manu_:** **La Coruña y A Coruña!!!! Al crear perfil y eventos**
-* **_Penita_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
+* **_Morano_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 
 ## UX
 #### Ciclo de vida
