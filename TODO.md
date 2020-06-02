@@ -1,5 +1,5 @@
 ## Prioritario
-* **_Manu_:** **La Coruña y A Coruña!!!! Al crear perfil y eventos**
+* **_Manu y entre todos_:** **La Coruña y A Coruña!!!! Al crear perfil y eventos** **IMPORTANTE!!!!**
 * **_Morano_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 * **_Morano_:** Ordenar eventos solapaos
 
