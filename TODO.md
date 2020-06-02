@@ -14,6 +14,6 @@
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design. (Que todo este gris oscuro como primario y violeta como secundario)
 
 ## General
-* **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
+* **_Josefina y Sandra_:** Pasar todos los textos al archivo `strings.xml`.
 
 
