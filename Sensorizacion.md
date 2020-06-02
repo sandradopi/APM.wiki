@@ -7,7 +7,9 @@ Primero accedemos al dispositivo sensors mediante SensorManager. Luego obtenemos
     light = sensorManager.getDefaultSensor(Sensor.TYPE_LIGHT);
 
 ```
+
 Luego registramos un SensorEventListener para el sensor indicado en el método `onResume()` y lo desregistramos en el método `onPause()`.
+
 ```Java
 @Override
     protected void onResume() {
