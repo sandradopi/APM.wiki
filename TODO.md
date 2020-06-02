@@ -19,7 +19,6 @@
 * Detalle menor: no mostrar nada cuando se usan los valores de precio por defecto en el diálogo de filtros.
 
 ## General
-* **_Penita_:** Notificaciones
 * **_Josefina_:** Pasar todos los textos al archivo `strings.xml`.
 
 
