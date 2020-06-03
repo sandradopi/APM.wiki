@@ -48,6 +48,6 @@ En varias ocasiones se utilizan listas, que son una forma sencilla y clara de mo
 Con respecto a los botones, editamos su estilo dependiendo del estado. Un ejemplo sería un usuario que está apuntado a un evento. Estos cambios de estilo nos permiten indicar información sin necesidad de que el usuario lea el contenido.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/apuntarse.png" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/UX/apuntado.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/apuntarse.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/UX/apuntado.jpeg" width="300px"/>
 </p>
