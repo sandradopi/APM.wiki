@@ -50,7 +50,7 @@ Aprovechando algunas ventajas que tienen los dispositivos móviles, como el sens
 En varias ocasiones se utilizan listas, que son una forma sencilla y clara de mostrar una gran cantidad de contenido al usuario sin saturarlo.
 
 <p align="center">
-  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/recomendados.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/Recomendados.jpeg" width="300px"/>
 </p>
 
 Con respecto a los botones, editamos su estilo dependiendo del estado. Un ejemplo sería un usuario que está apuntado a un evento. Estos cambios de estilo nos permiten indicar información sin necesidad de que el usuario lea el contenido.
