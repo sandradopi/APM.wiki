@@ -27,9 +27,13 @@ Por otro lado se ha tenido en cuenta el tamaño de las pantallas. Para que la ap
 
 Los textos utilizados son simples y concisos, de forma que sea más sencillo su uso para el usuario. En muchas ocasiones se han acompañado de iconos. Estos iconos se han seleccionado para que el usuario los considere intuitivos y habituales. Todos ellos se tratan de imágenes vectoriales, para evitar su mala percepción en los diferentes tamaños de pantalla.
 
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/menu.jpeg" width="300px"/>
+</p>
+
 Con respecto a la navegabilidad, en general se sigue una estructura jerárquica permitiendo al usuario en todo momento volver a la pantalla anterior. Se puede realizar mediante la flecha en la parte superior izquierda o, en caso de contenerlo, el botón por defecto del dispositivo. Esta estructura tiene algunas excepciones como: no se permite volver a la pantalla de login sin cerrar sesión o volver a la edición de un evento una vez guardado.
 
-Como es habitual en usuario jóvenes, el uso de la aplicación se puede ver interrumpido. para ello se ha tenido el ciclo de vida de cada actividad. Un ejemplo serían los formularios, que en caso de minimizar la aplicación y volver al formulario más tarde, los datos ya introducidos se mantienen.
+Como es habitual en usuario jóvenes, el uso de la aplicación se puede ver interrumpido. Para ello se ha tenido el ciclo de vida de cada actividad. Un ejemplo serían los formularios, que en caso de minimizar la aplicación y volver al formulario más tarde, los datos ya introducidos se mantienen.
 
 
 
@@ -44,6 +48,10 @@ Se ha creado un tema en [styles](https://github.com/sandradopi/APM/blob/master/A
 Aprovechando algunas ventajas que tienen los dispositivos móviles, como el sensor de luz, se han utilizado temas oscuros, que mejoran la experiencia del usuario. 
 
 En varias ocasiones se utilizan listas, que son una forma sencilla y clara de mostrar una gran cantidad de contenido al usuario sin saturarlo.
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/recomendados.jpeg" width="300px"/>
+</p>
 
 Con respecto a los botones, editamos su estilo dependiendo del estado. Un ejemplo sería un usuario que está apuntado a un evento. Estos cambios de estilo nos permiten indicar información sin necesidad de que el usuario lea el contenido.
 
