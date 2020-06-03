@@ -9,7 +9,6 @@
 * **_Manu_:** Ciclo de vida: Cuando se inicia la app y va al perfil, si das hacia atrás vuelve a la splash activity
 * **_Manu_:** Ciclo de vida: Cierro sesión, le doy para atrás y vuelvo al perfil y sigo dando atrás y vuelve a ajustes
 #### Otros
-* **Sandra**: Mensaje de lo ideal es que tuviera estas proporciones a la hora de subida de la imagen.
 * **Dani**: Foto de proporciones modo reajustar
 * **_Estela y Josefina_:** UX, la wiki y seguir los principios de material design. (Que todo este gris oscuro como primario y violeta como secundario)
 
