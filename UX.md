@@ -1,6 +1,12 @@
 El diseño de la aplicación se centra en nuestro público objetivo, gente joven. Por ello se han escogido colores vivos y alegres, iconos familiares y creaciones de usuario con cuentas en Google o Facebook.
 Además, el login con Google y Facebook nos permite reutilizar sus datos para facilitar el uso de nuestros formularios de creación de usuario.
 
+Con el fin de darle un toque personal y único, se ha diseño un logo específico para la aplicación. Su diseño está inspirado en el contexto de la aplicación, intentado simular ondas acústicas y con colores acordes al tema principal de la app.
+
+<p align="center">
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/Logotipos/find_my_rhytm_logo.png" width="200px"/>
+</p>
+
 La mayoría de usuarios móviles actuales utilizan sus aplicaciones con una mano. Basándonos en esto se han tomado ciertas decisiones:
 
 * Los diálogos se muestran en el centro de la pantalla. 
