@@ -49,5 +49,5 @@ Con respecto a los botones, editamos su estilo dependiendo del estado. Un ejempl
 
 <p align="center">
   <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/apuntarse.jpeg" width="300px"/>
-  <img src="https://github.com/sandradopi/APM/blob/master/UX/apuntado.jpeg" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/apuntado.jpeg" width="300px"/>
 </p>
