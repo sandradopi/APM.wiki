@@ -20,7 +20,7 @@ Como es habitual en usuario jóvenes, el uso de la aplicación se puede ver inte
 
 
 
---Material Design-
+## Material Design
 
 Se ha creado un tema en [styles](https://github.com/sandradopi/APM/blob/master/APP/app/src/main/res/values/styles.xml) para personalizar el estilo de la aplicación. Para mantener una coherencia entre todas las actividades se ha creado este tema en base a una [paleta](https://www.materialpalette.com/colors) de colores. A esta paleta se le han añadido colores básicos como negro, blanco o gris.
 
