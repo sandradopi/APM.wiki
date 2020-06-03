@@ -6,13 +6,13 @@ La mayoría de usuarios móviles actuales utilizan sus aplicaciones con una mano
 * Los diálogos se muestran en el centro de la pantalla. 
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/dialog.jpeg" width="800px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/dialog.jpeg" width="300px"/>
 </p>
 
 * Los botones o zonas de pantalla con más interacción con el usuario se encuentran en la zona inferior de la misma.
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/WhatsApp Image 2020-06-03 at 18.52.36.jpeg" width="800px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/WhatsApp Image 2020-06-03 at 18.52.36.jpeg" width="300px"/>
 </p>
 
 * Las pantallas principales se diseñan pensando en su usabilidad, permitiendo al usuario deslizar, sin necesidad de seleccionar botones.
@@ -20,7 +20,7 @@ La mayoría de usuarios móviles actuales utilizan sus aplicaciones con una mano
 Al contrario, para el caso de las pantallas en landscape, se diseñan pensando en su uso con dos manos: se divide el espacio en dos zonas, una para interactuar con la mano izquierda y otra para hacerlo con la derecha.
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/landscape.jpeg" width="800px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/landscape.jpeg" width="300px"/>
 </p>
 
 Por otro lado se ha tenido en cuenta el tamaño de las pantallas. Para que la aplicación fuera cómoda para los usuarios con pantallas pequeñas se han utilizado técnicas como el Micro reflow. Esta técnica permite que mostremos los elementos de listas en un tamaño reducido. 
@@ -38,10 +38,16 @@ Como es habitual en usuario jóvenes, el uso de la aplicación se puede ver inte
 Se ha creado un tema en [styles](https://github.com/sandradopi/APM/blob/master/APP/app/src/main/res/values/styles.xml) para personalizar el estilo de la aplicación. Para mantener una coherencia entre todas las actividades se ha creado este tema en base a una [paleta](https://www.materialpalette.com/colors) de colores. A esta paleta se le han añadido colores básicos como negro, blanco o gris.
 
 <p align="center">
- <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/paleta.PNG" width="800px"/>
+ <img src="https://github.com/sandradopi/APM/blob/master/DOC/UX/paleta.PNG" width="300px"/>
 </p>
 
 Aprovechando algunas ventajas que tienen los dispositivos móviles, como el sensor de luz, se han utilizado temas oscuros, que mejoran la experiencia del usuario. 
+
+<p align="center">
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/estandar.png" width="300px"/>
+  <img src="https://github.com/sandradopi/APM/blob/master/DOC/Sensorica/oscuro.png" width="300px"/>
+  
+</p>
 
 En varias ocasiones se utilizan listas, que son una forma sencilla y clara de mostrar una gran cantidad de contenido al usuario sin suturarlo.
 
