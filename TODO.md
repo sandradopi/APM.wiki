@@ -1,5 +1,5 @@
 ## Prioritario
-* **_Manu y entre todos_:** **La Coruña y A Coruña!!!! Al crear perfil y eventos** **IMPORTANTE!!!!**
+* **_Manu y entre todos_:** ~**La Coruña y A Coruña!!!! Al crear perfil y eventos** **IMPORTANTE!!!!**~
 * **_Morano_:** Ordenar eventos solapaos
 
 #### Otros
