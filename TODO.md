@@ -1,7 +1,6 @@
 ## Prioritario
 * **_Manu y entre todos_:** ~**La Coruña y A Coruña!!!! Al crear perfil y eventos** **IMPORTANTE!!!!**~
 * Cuando cierras sesión, limpias la aplicación y la vuelves a abrir apareces con sesión iniciada.
-* Spinner al subir imagen.
 * Fecha cumpleaños sin edit text, con dialogos
 
 ## _Bugs_ aparentemente solucionados
