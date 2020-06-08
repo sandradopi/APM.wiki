@@ -1,7 +1,8 @@
 ## Prioritario
 * **_Manu y entre todos_:** ~**La Coruña y A Coruña!!!! Al crear perfil y eventos** **IMPORTANTE!!!!**~
 * **_Morano_:** Ordenar eventos solapaos
-* Me ha petado la aplicación al subir una imagen (tamaño?)
+* Me ha petado la aplicación al subir una imagen (tamaño?).
+* El número de asistentes no se muestra bien.
 
 #### Otros
 * **Dani**: Foto de proporciones modo reajustar
