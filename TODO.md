@@ -6,3 +6,4 @@
 
 ## _Bugs_ aparentemente solucionados
 * **_Dani_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
+* Fecha cumpleaños sin edit text, con dialogos
