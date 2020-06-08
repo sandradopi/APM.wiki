@@ -8,9 +8,6 @@
 * **Dani**: Foto de proporciones modo reajustar
 
 
-## General
-* **_Josefina y Sandra_:** Pasar todos los textos al archivo `strings.xml`.
-
 ## _Bugs_ aparentemente solucionados
 * **_Morano_:** Organizador el problema es que al crearlo no se me busca la localización de organización, exploramos en el mapa y peta "AdressFatalException" -> Adresses = 0 SI **NO TENGO LOCALIZACION ACTIVADA PETA**
 
